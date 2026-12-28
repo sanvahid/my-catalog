@@ -55,7 +55,7 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 </section>
 <div class="filters">
 <select id="sort"><option value="new">جدیدترین اضافه‌شده</option><option value="az">نام انگلیسی: A تا Z</option><option value="za">نام انگلیسی: Z تا A</option><option value="sizeAsc">حجم: کم به زیاد</option><option value="sizeDesc">حجم: زیاد به کم</option></select>
-<select id="platformFilter"><option value="">همه پلتفرم‌ها</option><option value="PS5">PS5</option><option value="PS4">PS4</option><option value="PS4 / PS5">PS4 و PS5</option><option value="Xbox">Xbox</option></select>
+<select id="platformFilter"><option value="">همه پلتفرم‌ها</option><option value="PS5">PS5</option><option value="PS4">PS4</option><option value="PS4PS5">PS4 و PS5</option><option value="Xbox">Xbox</option></select>
 <select id="genreFilter"><option value="">همه ژانرها</option></select>
 <select id="coopFilter"><option value="">همه حالت‌های بازی</option><option value="1">فقط یک نفره</option><option value="2">فقط دو نفره آفلاین</option></select>
 <button class="secondary" id="resetFiltersBtn">↺ پاک‌کردن فیلترها</button><button class="secondary" id="gridBtn">▦ شبکه‌ای</button><button class="secondary" id="listBtn">☰ فهرستی</button>
@@ -78,6 +78,7 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <fieldset class="platform-picker"><legend>پلتفرم بازی (چند انتخابی)</legend>
 <label class="platform-choice"><input type="checkbox" name="platformChoice" value="PS4"> PS4</label>
 <label class="platform-choice"><input type="checkbox" name="platformChoice" value="PS5"> PS5</label>
+<label class="platform-choice"><input type="checkbox" name="platformChoice" value="Xbox"> Xbox</label>
 
 </fieldset>
 <fieldset class="platform-picker genre-picker"><legend>ژانر بازی (امکان انتخاب چند مورد)</legend>
@@ -367,7 +368,7 @@ async function render(){
  const genres=[...GENRE_OPTIONS,...new Set(games.flatMap(g=>canonicalGenres(g.genre)).filter(x=>!GENRE_OPTIONS.includes(x)))];
  const old=$('genreFilter').value; $('genreFilter').innerHTML='<option value="">همه ژانرها</option>'+genres.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join(''); $('genreFilter').value=genres.includes(old)?old:'';
  genre=$('genreFilter').value;
- games=games.filter(g=>{const plats=String(g.platform||'').split(/\s*\/\s*|,|،/).map(x=>x.trim().toUpperCase());const platformMatch=!platform||(platform==='PS4 / PS5'?(plats.includes('PS4')&&plats.includes('PS5')):platform==='Xbox'?plats.some(x=>x.includes('XBOX')):plats.includes(platform.toUpperCase()));return [g.name,g.genre,g.platform,g.description,...(g.tags||[])].join(' ').toLocaleLowerCase('fa').includes(q)&&(!genre||canonicalGenres(g.genre).includes(genre))&&platformMatch&&(!coop||Number(g.players||1)===Number(coop));});
+  games=games.filter(g=>{const raw=String(g.platform||'').toUpperCase();const plats=raw.split(/\s*\/\s*|,|،|\s+AND\s+/).map(x=>x.trim()).filter(Boolean);const has4=plats.some(x=>x==='PS4')||/\bPS4\b/.test(raw);const has5=plats.some(x=>x==='PS5')||/\bPS5\b/.test(raw);const hasXbox=/XBOX/.test(raw);const platformMatch=!platform||(platform==='PS4PS5'?(has4||has5):platform==='Xbox'?hasXbox:platform==='PS4'?has4:platform==='PS5'?has5:false);return [g.name,g.genre,g.platform,g.description,...(g.tags||[])].join(' ').toLocaleLowerCase('fa').includes(q)&&(!genre||canonicalGenres(g.genre).includes(genre))&&platformMatch&&(!coop||Number(g.players||1)===Number(coop));});
  let sort=$('sort').value; games.sort((a,b)=>{if(sort==='az')return a.name.localeCompare(b.name,'en',{numeric:true,sensitivity:'base'});if(sort==='za')return b.name.localeCompare(a.name,'en',{numeric:true,sensitivity:'base'});if(sort==='sizeAsc'||sort==='sizeDesc'){let av=Number(a.volumeGB),bv=Number(b.volumeGB),am=Number.isFinite(av)&&av>0,bm=Number.isFinite(bv)&&bv>0;if(!am&&!bm)return a.name.localeCompare(b.name,'fa');if(!am)return 1;if(!bm)return -1;return sort==='sizeAsc'?av-bv:bv-av;}return (Number(b.created)||0)-(Number(a.created)||0);});
  $('count').textContent=`${games.length} بازی`;
  let root=$('catalog');root.className=currentView;
@@ -560,13 +561,14 @@ $('importFile').onchange=async e=>{
 
 async function initializePlatGame(){
  await openDB();await seedCatalog();await seedPS5Catalog();await migrateCoop();
- // پلتفرم‌های قابل نمایش: PS4، PS5 و Xbox؛ بازی‌های مشترک PS4/PS5 با هر دو فیلتر دیده می‌شوند.
+ consumeAuthFragment();await refreshAdmin();
+ const loaded=await loadRemoteCatalog();
+ // Merge the embedded Xbox catalog after remote loading so Xbox records are restored and retained.
+ await seedXboxCatalog();
  const current=await allGames(),supported=[];
  for(const game of current){const platform=normalizePlatformText(game.platform);if(!platform)continue;game.platform=platform;supported.push(game);}
  await replaceAllGames(supported);
- consumeAuthFragment();await refreshAdmin();
- const loaded=await loadRemoteCatalog();
- if(!loaded&&isAdmin){try{await persistRemoteCatalog()}catch(err){console.warn('Initial GitHub sync:',err.message)}}
+ if(isAdmin){try{await persistRemoteCatalog()}catch(err){console.warn('Initial GitHub sync:',err.message)}}
  await render();
 }
 initializePlatGame().catch(err=>{console.error(err);alert('بارگذاری کاتالوگ ناموفق بود. اتصال اینترنت یا ذخیره‌سازی مرورگر را بررسی کن.')});
