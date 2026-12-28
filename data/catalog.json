@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:08:30.514Z",
+  "updatedAt": "2026-12-28T23:08:53.576Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2307,7 +2307,9 @@
       ],
       "description": "ماجرایی دونفره و داستان‌محور؛ دو بازیکن باید با همکاری و هماهنگی مسیر فرار و ادامه داستان را پیش ببرند.",
       "cover": "./images/a-way-out-1798499309924.jpg",
-      "created": 1799999999999
+      "created": 1799999999999,
+      "coverLookup": "A Way Out",
+      "xboxListed": true
     },
     {
       "id": "list:20",
