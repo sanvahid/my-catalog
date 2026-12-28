@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:28:32.339Z",
+  "updatedAt": "2026-12-28T23:45:04.943Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4434,7 +4434,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202508/2716/5025acd99f5610ee48e1f3fec0bda07c23a898c83bedbbf8.png",
+      "cover": "./images/ps4/age-of-empires-ii-definitive-edition.webp",
       "coverLookup": "Age of Empires II: Definitive Edition",
       "created": 1798498412545,
       "source": "xbox-list",
@@ -4455,7 +4455,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202508/2017/868fe759ff18014c41a11f3bd05994ac693c3ce86416a257.png",
+      "cover": "./images/ps4/age-of-empires-iv-anniversary-edition.webp",
       "coverLookup": "Age of Empires IV: Anniversary Edition",
       "created": 1798498412545,
       "source": "xbox-list",
@@ -4497,7 +4497,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202305/2420/c3daf3037feb797d9e71b81618e3b5ff3ff1f9609db5a4a2.png",
+      "cover": "./images/ps4/alan-wake-2.webp",
       "coverLookup": "Alan Wake 2",
       "created": 1798498412543,
       "source": "xbox-list",
@@ -4578,7 +4578,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/rnd/202107/0115/D5IIJwm65MLMPENwWzzO7rjd.png",
+      "cover": "./images/ps4/among-us.webp",
       "coverLookup": "Among Us",
       "created": 1798498412539,
       "source": "xbox-list",
@@ -4599,7 +4599,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202612/0815/3e65df9f8862fd9a32fd59012909e42ba79125d05b5153a8.png",
+      "cover": "./images/ps4/aniimo.webp",
       "coverLookup": "Aniimo",
       "created": 1798498412539,
       "source": "xbox-list",
@@ -4620,7 +4620,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202212/2100/86FSwVvbdGoeNhuBTEacjX0W.png",
+      "cover": "./images/ps4/anno-1800-console-edition.webp",
       "coverLookup": "Anno 1800 Console Edition",
       "created": 1798498412537,
       "source": "xbox-list",
@@ -4661,7 +4661,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202510/2416/cd0d25d0c9ed2f762493c7d64513d9cb9e38b537c4787b05.png",
+      "cover": "./images/ps4/aphelion.webp",
       "coverLookup": "Aphelion",
       "created": 1798498412537,
       "source": "xbox-list",
@@ -4722,7 +4722,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Armyoftwo_game_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cover": "./images/ps4/army-of-two.webp",
       "coverLookup": "Army of Two",
       "created": 1798498412535,
       "source": "xbox-list",
@@ -4763,7 +4763,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202401/1110/770bc4374605a43bf550afee091b6a05e416c239a7d73db3.png",
+      "cover": "./images/ps4/as-dusk-falls.webp",
       "coverLookup": "As Dusk Falls",
       "created": 1798498412534,
       "source": "xbox-list",
@@ -4784,7 +4784,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202603/2410/3e7d67f09bf3ea2962ecb373ce75f533a7235a25a944fb12.png",
+      "cover": "./images/ps4/asphalt-legends.webp",
       "coverLookup": "Asphalt Legends",
       "created": 1798498412533,
       "source": "xbox-list",
@@ -4905,7 +4905,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/cfn/11307CAVb6PKW1_jL2Gj7_DMT213GQ2_B3T1LD8EYfEURMqkMCC4r9FcuK4yrMe8VZSyQQlUTnPSK-uwqbqQ2jeUpvY80LGF.png",
+      "cover": "./images/ps4/astroneer.webp",
       "coverLookup": "ASTRONEER",
       "created": 1798498412522,
       "source": "xbox-list",
@@ -4966,7 +4966,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202401/2218/d8c5d5861249cd80a300efb723450f56d0347e4345e2eb80.png",
+      "cover": "./images/ps4/balatro.webp",
       "coverLookup": "Balatro",
       "created": 1798498412520,
       "source": "xbox-list",
@@ -5007,7 +5007,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202508/1322/ed38f43e59207b000be12dd171ef864936a85d323b736a8a.png",
+      "cover": "./images/ps4/ball-x-pit.webp",
       "coverLookup": "BALL x PIT",
       "created": 1798498412519,
       "source": "xbox-list",
@@ -5048,7 +5048,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Banjo_Kazooie_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cover": "./images/ps4/banjo-kazooie.webp",
       "coverLookup": "Banjo-Kazooie",
       "created": 1798498412516,
       "source": "xbox-list",
@@ -5069,7 +5069,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Banjo_Kazooie_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cover": "./images/ps4/banjo-kazooie-n-n-b.webp",
       "coverLookup": "Banjo Kazooie: N n B",
       "created": 1798498412517,
       "source": "xbox-list",
@@ -5150,7 +5150,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/CUSA02387_00/yPcidjzAxcqSZTYUbwAQiU4IZQg8BLz3.png",
+      "cover": "./images/ps4/battlefield-1-revolution.webp",
       "coverLookup": "Battlefield 1 Revolution",
       "created": 1798498412513,
       "source": "xbox-list",
@@ -5171,7 +5171,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202305/2515/0ca4a6fb1b87996a9f8b79fc16a8c99dcd24bcf5b99813e6.png",
+      "cover": "./images/ps4/battlefield-2042.webp",
       "coverLookup": "Battlefield 2042",
       "created": 1798498412512,
       "source": "xbox-list",
@@ -5192,7 +5192,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB00723_00/Ane8uRGmQAlCieM9O8I73s0BZLqkwMpo.png",
+      "cover": "./images/ps4/battlefield-3.webp",
       "coverLookup": "Battlefield 3",
       "created": 1798498412512,
       "source": "xbox-list",
@@ -5213,7 +5213,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/CUSA00049_00/ICcPzCS2XUjvKTCFJ6VIXpZrqF99NUSG.png",
+      "cover": "./images/ps4/battlefield-4.webp",
       "coverLookup": "Battlefield 4",
       "created": 1798498412511,
       "source": "xbox-list",
@@ -5234,7 +5234,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202507/2514/606363ddf40fc2a7ec23f78f5310de1d41008d316dc2c98d.png",
+      "cover": "./images/ps4/battlefield-6.webp",
       "coverLookup": "Battlefield 6",
       "created": 1798498412510,
       "source": "xbox-list",
@@ -5255,7 +5255,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/CUSA00633_00/0QQBJ1FGXrPYxf5SdUqTi91uhjDtBgTz.png",
+      "cover": "./images/ps4/battlefield-hardline.webp",
       "coverLookup": "Battlefield Hardline",
       "created": 1798498412509,
       "source": "xbox-list",
@@ -5296,7 +5296,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202603/2622/90ec8c84dd460708d922d6693ef8c61b3b0443db0b636b23.png",
+      "cover": "./images/ps4/beast-of-reincarnation.webp",
       "coverLookup": "Beast of Reincarnation",
       "created": 1798498412510,
       "source": "xbox-list",
@@ -5399,7 +5399,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ben_10_reboot_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cover": "./images/ps4/ben-10-power-trip.webp",
       "coverLookup": "Ben 10: Power Trip",
       "created": 1798498412508,
       "source": "xbox-list",
@@ -5441,7 +5441,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202602/0517/280079d3bbc39eb79d684720efaf323cfc3dfb1ff22f9dbd.png",
+      "cover": "./images/ps4/black-jacket.webp",
       "coverLookup": "Black Jacket",
       "created": 1798498412507,
       "source": "xbox-list",
@@ -5482,7 +5482,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202511/2710/c00db97ec086f19a44694dad1ce202c4d09d816c2f9dc80f.png",
+      "cover": "./images/ps4/blazblue-entropy-effect-x.webp",
       "coverLookup": "BlazBlue Entropy Effect X",
       "created": 1798498412506,
       "source": "xbox-list",
@@ -5523,7 +5523,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://upload.wikimedia.org/wikipedia/commons/d/de/Blinx_the_Time_Sweeper.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cover": "./images/ps4/blinx-the-time-sweeper.webp",
       "coverLookup": "BLiNX: The Time Sweeper",
       "created": 1798498412505,
       "source": "xbox-list",
@@ -5544,7 +5544,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202102/0120/GaCEHHGXfXuQ1D5htqbHNF12.png",
+      "cover": "./images/ps4/blizzard-arcade-collection.webp",
       "coverLookup": "Blizzard Arcade Collection",
       "created": 1798498412504,
       "source": "xbox-list",
@@ -5565,7 +5565,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202605/1117/a3b70b85c392e4812610e67755fd47caa2d9288cd3941538.png",
+      "cover": "./images/ps4/blood-dungeon.webp",
       "coverLookup": "Blood Dungeon",
       "created": 1798498412503,
       "source": "xbox-list",
@@ -5586,7 +5586,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202502/1222/155cec2bad7676df9a1aa7e96cdd9f363e117c1650a43c34.png",
+      "cover": "./images/ps4/blue-prince.webp",
       "coverLookup": "Blue Prince",
       "created": 1798498412503,
       "source": "xbox-list",
@@ -5647,7 +5647,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202010/2323/p50N4PBK9rNanGYKFecTvac5.png",
+      "cover": "./images/ps4/borderlands-3.webp",
       "coverLookup": "Borderlands 3",
       "created": 1798498412500,
       "source": "xbox-list",
@@ -5668,7 +5668,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202510/1523/3297e5ebcf92c147c5e92f0763d0c6ce734250166c70818e.png",
+      "cover": "./images/ps4/bounty-star.webp",
       "coverLookup": "Bounty Star",
       "created": 1798498412500,
       "source": "xbox-list",
@@ -5689,7 +5689,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202612/0921/aad5d2d5a7110a5bade91fc1d789bc1a2c0c96cce3ca8a1f.png",
+      "cover": "./images/ps4/brawlhalla.webp",
       "coverLookup": "Brawlhalla",
       "created": 1798498412499,
       "source": "xbox-list",
@@ -5730,7 +5730,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP2154/CUSA01963_00/rgjV7wL7ianlhVPXVi6X0dRmWfYRePWI.png",
+      "cover": "./images/ps4/broken-age.webp",
       "coverLookup": "Broken Age",
       "created": 1798498412498,
       "source": "xbox-list",
@@ -5751,7 +5751,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202312/0811/e982b374d2f2a9bc21aeaa04e26b244fbe64251dc91a9e46.png",
+      "cover": "./images/ps4/brotato.webp",
       "coverLookup": "Brotato",
       "created": 1798498412497,
       "source": "xbox-list",
@@ -5932,7 +5932,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202505/2012/859fbe6063efde941c29356864ac833b7dc3db8f343b43c6.png",
+      "cover": "./images/ps4/call-of-the-elder-gods.webp",
       "coverLookup": "Call of the Elder Gods",
       "created": 1798498412487,
       "source": "xbox-list",
@@ -5953,7 +5953,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202305/3114/2402ddcf04160744b5d09f4cb554a1e9f0e0d3a5a499256c.png",
+      "cover": "./images/ps4/call-of-the-wild-the-angler.webp",
       "coverLookup": "Call of the Wild: The Angler",
       "created": 1798498412487,
       "source": "xbox-list",
@@ -5974,7 +5974,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202107/1208/25pE8tZhyfg9FXIL9fwurS52.png",
+      "cover": "./images/ps4/car-mechanic-simulator-2021.webp",
       "coverLookup": "Car Mechanic Simulator 2021",
       "created": 1798498412486,
       "source": "xbox-list",
@@ -5995,7 +5995,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202609/2506/487ce062bc4387d64a967966727451cc0efe2beb14d52e1a.png",
+      "cover": "./images/ps4/chained-beasts.webp",
       "coverLookup": "Chained Beasts",
       "created": 1798498412485,
       "source": "xbox-list",
@@ -6016,7 +6016,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202209/2120/ehjm6hO0Ev16eyznwED7lAjw.png",
+      "cover": "./images/ps4/chivalry-2.webp",
       "coverLookup": "Chivalry 2",
       "created": 1798498412484,
       "source": "xbox-list",
@@ -6097,7 +6097,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202604/0913/b2ba97c91b539d3173c16e34cf66a31a6150b88650cce041.png",
+      "cover": "./images/ps4/cloverpit.webp",
       "coverLookup": "CloverPit",
       "created": 1798498412481,
       "source": "xbox-list",
@@ -6138,7 +6138,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202204/2008/J8tdXQc59EDwrIgeHySj1yHf.png",
+      "cover": "./images/ps4/construction-simulator.webp",
       "coverLookup": "Construction Simulator",
       "created": 1798498412480,
       "source": "xbox-list",
@@ -6159,7 +6159,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP2092/CUSA00226_00/Vfrfz4OMPteHG8Sg6HyVnfP98MtyZ165.png",
+      "cover": "./images/ps4/contrast.webp",
       "coverLookup": "Contrast",
       "created": 1798498412479,
       "source": "xbox-list",
@@ -6180,7 +6180,7 @@
         "#XboxGame"
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202008/2111/hvVTsd8akckaGtN2eZ3yIuwc.png",
+      "cover": "./images/ps4/control-ultimate-edition.webp",
       "coverLookup": "Control Ultimate Edition",
       "created": 1798498412478,
       "source": "xbox-list",
@@ -6201,7 +6201,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202309/2712/3464184ecaf05d6f5de1cf4dfc3fa5d30cf5d044c05c221c.png",
+      "cover": "./images/ps4/cooking-simulator.webp",
       "coverLookup": "Cooking Simulator",
       "created": 1798498412478,
       "source": "xbox-list",
@@ -6222,7 +6222,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP1005/NPEB00284_00/2ngx6NB7QfTMDSsouuZA7fDw16JdQ8Kr.png",
+      "cover": "./images/ps4/costume-quest.webp",
       "coverLookup": "Costume Quest",
       "created": 1798498412477,
       "source": "xbox-list",
@@ -6243,7 +6243,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP1012/NPEB02163_00/5lMlnlr0ERfWnxJlvzg9C9PnS33YTyju.png",
+      "cover": "./images/ps4/costume-quest-2.webp",
       "coverLookup": "Costume Quest 2",
       "created": 1798498412477,
       "source": "xbox-list",
@@ -6304,7 +6304,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pollock_to_Hussey.jpg/960px-Pollock_to_Hussey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "cover": "./images/ps4/cricket-26-the-official-game-of-the-ashes.webp",
       "coverLookup": "Cricket 26 - The Official Game of the Ashes",
       "created": 1798498412473,
       "source": "xbox-list",
@@ -6325,7 +6325,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202508/2905/0a3fc6d3f858e52566fe0390b13387a29243ddeecc70293f.png",
+      "cover": "./images/ps4/crimson-desert.webp",
       "coverLookup": "Crimson Desert",
       "created": 1798498412472,
       "source": "xbox-list",
@@ -6366,7 +6366,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB00575_00/dmtj17x9GebX4wAp1whC71f5QBkf0MCA.png",
+      "cover": "./images/ps4/crysis.webp",
       "coverLookup": "Crysis",
       "created": 1798498412471,
       "source": "xbox-list",
@@ -6387,7 +6387,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB00653_00/3ceUxsmdLbEkDeVkfkUVqYmBgBp44PwS.png",
+      "cover": "./images/ps4/crysis-2.webp",
       "coverLookup": "Crysis 2",
       "created": 1798498412470,
       "source": "xbox-list",
@@ -6408,7 +6408,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/rnd/202110/1316/rIy0L0Kcna1MHuT5D5lWwsAW.png",
+      "cover": "./images/ps4/crysis-3.webp",
       "coverLookup": "Crysis 3",
       "created": 1798498412469,
       "source": "xbox-list",
@@ -6449,7 +6449,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202506/1715/3441b62cd05c46b21dab1daa92e99cb44df3883fa01c84c2.png",
+      "cover": "./images/ps4/date-everything.webp",
       "coverLookup": "Date Everything!",
       "created": 1798498412467,
       "source": "xbox-list",
@@ -6470,7 +6470,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202006/1014/ORrwkbfh9B1OwfQbPGLBsgs7.png",
+      "cover": "./images/ps4/dayz.webp",
       "coverLookup": "DayZ",
       "created": 1798498412466,
       "source": "xbox-list",
@@ -6491,7 +6491,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202606/0900/8c3730e67487d2e227eab0f277b2ec2482a8715ae7084e8a.png",
+      "cover": "./images/ps4/dead-by-daylight.webp",
       "coverLookup": "Dead by Daylight",
       "created": 1798498412465,
       "source": "xbox-list",
@@ -6512,7 +6512,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202208/1012/V6WJkRhfNIQ3ePfAmrLSfGng.png",
+      "cover": "./images/ps4/dead-island-2.webp",
       "coverLookup": "Dead Island 2",
       "created": 1798498412465,
       "source": "xbox-list",
@@ -6554,7 +6554,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB00049_00/RTKNIgSvVtSsaT33OexLwcbFjPBoGkhL.png",
+      "cover": "./images/ps4/dead-space.webp",
       "coverLookup": "Dead Space",
       "created": 1798498412463,
       "source": "xbox-list",
@@ -6575,7 +6575,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB00551_00/6oYEO8A1q3BzjGUMOp4MGz4mRYxqRCpa.png",
+      "cover": "./images/ps4/dead-space-2.webp",
       "coverLookup": "Dead Space 2",
       "created": 1798498412462,
       "source": "xbox-list",
@@ -6617,7 +6617,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB01146_00/419CBRx8SZkfuaIWT8TwQ5nZUWR1D76v.png",
+      "cover": "./images/ps4/dead-space-3.webp",
       "coverLookup": "Dead Space 3",
       "created": 1798498412461,
       "source": "xbox-list",
@@ -6659,7 +6659,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202603/1715/264475cead5168484ca808f941d78dee2890bbd1adbffb67.png",
+      "cover": "./images/ps4/death-howl.webp",
       "coverLookup": "Death Howl",
       "created": 1798498412460,
       "source": "xbox-list",
@@ -6701,7 +6701,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202106/2214/Trdth4yKbz45CVH7VGCT1INp.png",
+      "cover": "./images/ps4/death-stranding-director-s-cut.webp",
       "coverLookup": "DEATH STRANDING DIRECTOR'S CUT",
       "created": 1798498412459,
       "source": "xbox-list",
@@ -6762,7 +6762,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202007/2913/wcgJXG9S9tWOJAqgVc3AmNzm.png",
+      "cover": "./images/ps4/descenders.webp",
       "coverLookup": "Descenders",
       "created": 1798498412456,
       "source": "xbox-list",
@@ -6864,7 +6864,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202608/0418/6b48a85d57bb22556326cfabacbeb381dc7c1a3a75217f07.png",
+      "cover": "./images/ps4/dice-a-million.webp",
       "coverLookup": "Dice A Million",
       "created": 1798498412453,
       "source": "xbox-list",
@@ -6905,7 +6905,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202102/1214/gcMVHVG82HnDo0A6WHl6WR6H.png",
+      "cover": "./images/ps4/disco-elysium-the-final-cut.webp",
       "coverLookup": "Disco Elysium - The Final Cut",
       "created": 1798498412450,
       "source": "xbox-list",
@@ -6926,7 +6926,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202009/2918/1UfdyQmXpeSdoFE104sNkLd4.png",
+      "cover": "./images/ps4/dishonored-2.webp",
       "coverLookup": "Dishonored 2",
       "created": 1798498412450,
       "source": "xbox-list",
@@ -6967,7 +6967,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202009/2920/mUjmWOusNIcAENORucmAnj1k.png",
+      "cover": "./images/ps4/dishonored-definitive-edition.webp",
       "coverLookup": "Dishonored Definitive Edition",
       "created": 1798498412449,
       "source": "xbox-list",
@@ -6988,7 +6988,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202204/0521/AE2i8UIeHoeCre6lo47PnnfL.png",
+      "cover": "./images/ps4/disney-dreamlight-valley.webp",
       "coverLookup": "Disney Dreamlight Valley",
       "created": 1798498412448,
       "source": "xbox-list",
@@ -7049,7 +7049,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202608/2114/879c6c477909f6c1ad40b6aec954bc6ddfa577895f8962ca.png",
+      "cover": "./images/ps4/dome-keeper.webp",
       "coverLookup": "Dome Keeper",
       "created": 1798498412446,
       "source": "xbox-list",
@@ -7070,7 +7070,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202009/2804/3EPNHf0OrAOLlm5v5jhXk2e5.png",
+      "cover": "./images/ps4/doom-3.webp",
       "coverLookup": "DOOM 3",
       "created": 1798498412444,
       "source": "xbox-list",
@@ -7091,7 +7091,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202009/2405/HTPmcFGygxyELKsmy8cKBRHy.png",
+      "cover": "./images/ps4/doom-64.webp",
       "coverLookup": "DOOM 64",
       "created": 1798498412443,
       "source": "xbox-list",
@@ -7132,7 +7132,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202010/0114/ERNPc4gFqeRDG1tYQIfOKQtM.png",
+      "cover": "./images/ps4/doom-eternal-standard-edition.webp",
       "coverLookup": "DOOM Eternal Standard Edition",
       "created": 1798498412442,
       "source": "xbox-list",
@@ -7253,7 +7253,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202507/0410/3a22059105bf1cdb9cf0461c43b65f94def2913ee323498d.png",
+      "cover": "./images/ps4/dreamworks-gabby-s-dollhouse-ready-to-party.webp",
       "coverLookup": "DreamWorks Gabby’s Dollhouse: Ready to Party",
       "created": 1798498412439,
       "source": "xbox-list",
@@ -7274,7 +7274,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202301/1712/N67SrtQhAeoOQbSqku6vdpDM.png",
+      "cover": "./images/ps4/dredge.webp",
       "coverLookup": "DREDGE",
       "created": 1798498412438,
       "source": "xbox-list",
@@ -7355,7 +7355,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202404/2512/d37a8e36cd19ffa6ee05894a8712e9d05c9591bd4eb9424e.png",
+      "cover": "./images/ps4/dying-light.webp",
       "coverLookup": "Dying Light",
       "created": 1798498412436,
       "source": "xbox-list",
@@ -7376,7 +7376,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202408/2112/53bb3272acee41261191c35a5ad15736775c417bd3160be4.png",
+      "cover": "./images/ps4/ea-sports-college-football-25.webp",
       "coverLookup": "EA SPORTS College Football 25",
       "created": 1798498412434,
       "source": "xbox-list",
@@ -7397,7 +7397,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202507/0314/f2481238d1b0fb8cdd7fb2e80da8d40265f33fb0b4f874b5.png",
+      "cover": "./images/ps4/ea-sports-college-football-26.webp",
       "coverLookup": "EA SPORTS College Football 26",
       "created": 1798498412434,
       "source": "xbox-list",
@@ -7418,7 +7418,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202503/2520/f3c135f8ebdc50b782c6f5f02b27130b499e22847f05aee6.png",
+      "cover": "./images/ps4/ea-sports-fc-25.webp",
       "coverLookup": "EA SPORTS FC 25",
       "created": 1798498412433,
       "source": "xbox-list",
@@ -7439,7 +7439,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202608/0314/d0cc38456ebe67005ebea2709f52a3d2f6780985b6403219.png",
+      "cover": "./images/ps4/ea-sports-fc-26.webp",
       "coverLookup": "EA SPORTS FC 26",
       "created": 1798498412432,
       "source": "xbox-list",
@@ -7460,7 +7460,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202505/2813/91b39d9b05c4a3284df3a6ef5b34768e3bd4301d354e1a85.png",
+      "cover": "./images/ps4/ea-sports-madden-nfl-26.webp",
       "coverLookup": "EA SPORTS Madden NFL 26",
       "created": 1798498412431,
       "source": "xbox-list",
@@ -7481,7 +7481,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202310/2010/d2276a905c3cdf00b93124d6948ab310defb5aeea0abd39f.png",
+      "cover": "./images/ps4/ea-sports-pga-tour.webp",
       "coverLookup": "EA SPORTS PGA TOUR",
       "created": 1798498412430,
       "source": "xbox-list",
@@ -7502,7 +7502,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202409/2522/206c27c9cdc627372195e75bd4fe393d23f35d3c4737940d.png",
+      "cover": "./images/ps4/ea-sports-wrc.webp",
       "coverLookup": "EA SPORTS WRC",
       "created": 1798498412429,
       "source": "xbox-list",
@@ -7523,7 +7523,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202601/2010/a49223a06f77581c72b7aac7a3738a540cf56998b8ad6671.png",
+      "cover": "./images/ps4/easy-delivery-co.webp",
       "coverLookup": "Easy Delivery Co.",
       "created": 1798498412429,
       "source": "xbox-list",
@@ -7564,7 +7564,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202607/0900/4bb37cd393e87447885094229733a1689aa418fb13690568.png",
+      "cover": "./images/ps4/echo-weaver.webp",
       "coverLookup": "Echo Weaver",
       "created": 1798498412427,
       "source": "xbox-list",
@@ -7585,7 +7585,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202508/1214/a812f4000ca468e789552037ed1f11b79be607a079f6adcd.png",
+      "cover": "./images/ps4/egging-on.webp",
       "coverLookup": "Egging On",
       "created": 1798498412426,
       "source": "xbox-list",
@@ -7606,7 +7606,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/rnd/202010/0709/62EPRGVMMzeUMdvC140nDFpO.png",
+      "cover": "./images/ps4/elite-dangerous-standard-edition.webp",
       "coverLookup": "Elite Dangerous Standard Edition",
       "created": 1798498412424,
       "source": "xbox-list",
@@ -7627,7 +7627,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202612/1412/dc6c3dccea7647783fb274da299e3d8f6d47d88682efe91b.png",
+      "cover": "./images/ps4/enlisted.webp",
       "coverLookup": "Enlisted",
       "created": 1798498412424,
       "source": "xbox-list",
@@ -7648,7 +7648,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202609/0820/4f7ec21bb53d0c215a99be256d5b226d382d05479a591d85.png",
+      "cover": "./images/ps4/escape-academy-2-back-2-school.webp",
       "coverLookup": "Escape Academy 2: Back 2 School",
       "created": 1798498412423,
       "source": "xbox-list",
@@ -7669,7 +7669,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202510/0315/bf5d3fa4aea4c21af0412ccc13e67b7a1c577619f2737e91.png",
+      "cover": "./images/ps4/escape-simulator.webp",
       "coverLookup": "Escape Simulator",
       "created": 1798498412422,
       "source": "xbox-list",
@@ -7690,7 +7690,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202605/1210/cb750c3d22769dc9b93b0ea019851df9f224bb9d80d657d1.png",
+      "cover": "./images/ps4/escape-the-backrooms.webp",
       "coverLookup": "Escape the Backrooms",
       "created": 1798498412422,
       "source": "xbox-list",
@@ -7711,7 +7711,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202412/1619/7991725d9f383185fb3896bb4922a93bd967f0f055ae7ac2.png",
+      "cover": "./images/ps4/eternal-strands.webp",
       "coverLookup": "Eternal Strands",
       "created": 1798498412421,
       "source": "xbox-list",
@@ -7732,7 +7732,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202404/0814/6337d7fda029c89f7d02de0825db21fdd8ab46d36cbcc82c.png",
+      "cover": "./images/ps4/f1-24.webp",
       "coverLookup": "F1 24",
       "created": 1798498412420,
       "source": "xbox-list",
@@ -7753,7 +7753,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202505/1521/44c15449fbe9485987e27e2fa2c86008a7b4a89d9ab7e0a8.png",
+      "cover": "./images/ps4/f1-25.webp",
       "coverLookup": "F1 25",
       "created": 1798498412419,
       "source": "xbox-list",
@@ -7794,7 +7794,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Fable_II_cover_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cover": "./images/ps4/fable-ii.webp",
       "coverLookup": "Fable II",
       "created": 1798498412418,
       "source": "xbox-list",
@@ -7836,7 +7836,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202408/0721/00dd43384a1ed60cd7453428dd5c6897b35b013d4b98965d.png",
+      "cover": "./images/ps4/fall-guys.webp",
       "coverLookup": "Fall Guys",
       "created": 1798498412416,
       "source": "xbox-list",
@@ -7857,7 +7857,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/cfn/11307wjqUquntcrHHdvB-FVD2l54SfnlaXwcMuWP791jyTooHtZM2M6g0WarLkzvRkBYOJQBT_vTsk2eoEORGvEi_SUqumH5.png",
+      "cover": "./images/ps4/fallout-3.webp",
       "coverLookup": "Fallout 3",
       "created": 1798498412416,
       "source": "xbox-list",
@@ -7878,7 +7878,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP1003/CUSA12054_00/EMZiZJLyMgGJMkapO4L2ISORc8IiPGJ5.png",
+      "cover": "./images/ps4/fallout-76.webp",
       "coverLookup": "Fallout 76",
       "created": 1798498412414,
       "source": "xbox-list",
@@ -7920,7 +7920,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202109/2807/05hPdxRVrx089lEtsoa45Yus.png",
+      "cover": "./images/ps4/far-cry-3-blood-dragon-classic-edition.webp",
       "coverLookup": "Far Cry 3 Blood Dragon Classic Edition",
       "created": 1798498412413,
       "source": "xbox-list",
@@ -7941,7 +7941,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA00462_00/eWb8JxERVXKknf0yXpNCELiNyS0onpwH.png",
+      "cover": "./images/ps4/far-cry-4.webp",
       "coverLookup": "Far Cry 4",
       "created": 1798498412412,
       "source": "xbox-list",
@@ -7962,7 +7962,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/rnd/202106/1514/xqoTYwf0S55ro6fwcIIY1KI4.png",
+      "cover": "./images/ps4/farcry-6.webp",
       "coverLookup": "FARCRY 6",
       "created": 1798498412409,
       "source": "xbox-list",
@@ -7983,7 +7983,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202406/1221/5e7b5321408d56da66ffbb45abae3d2f812b0a1dd03cee5d.png",
+      "cover": "./images/ps4/farming-simulator-25.webp",
       "coverLookup": "Farming Simulator 25",
       "created": 1798498412408,
       "source": "xbox-list",
@@ -8045,7 +8045,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB00959_00/g3VY0KgMYbFOI0E6ez0w6WvnouA8A5qt.png",
+      "cover": "./images/ps4/feeding-frenzy.webp",
       "coverLookup": "Feeding Frenzy",
       "created": 1798498412406,
       "source": "xbox-list",
@@ -8066,7 +8066,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB00959_00/g3VY0KgMYbFOI0E6ez0w6WvnouA8A5qt.png",
+      "cover": "./images/ps4/feeding-frenzy-2.webp",
       "coverLookup": "Feeding Frenzy 2",
       "created": 1798498412405,
       "source": "xbox-list",
@@ -8108,7 +8108,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0082/ULES00986_00/XfzPtpt5w8067OP4ajyJ9TBSa9S3goto.png",
+      "cover": "./images/ps4/final-fantasy.webp",
       "coverLookup": "FINAL FANTASY",
       "created": 1798498412403,
       "source": "xbox-list",
@@ -8129,7 +8129,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0082/ULES00987_00/g2cRppEz3YMtoIg4NnCrG3wv8sioAjnf.png",
+      "cover": "./images/ps4/final-fantasy-ii.webp",
       "coverLookup": "FINAL FANTASY II",
       "created": 1798498412403,
       "source": "xbox-list",
@@ -8171,7 +8171,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202301/1210/zdLJoydjp1f5WrCPNcmNL49U.png",
+      "cover": "./images/ps4/final-fantasy-iv.webp",
       "coverLookup": "FINAL FANTASY IV",
       "created": 1798498412401,
       "source": "xbox-list",
@@ -8192,7 +8192,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0082/NPEF00152_00/zeP3knTCHQbqWKpk8zAZr8fzopK3CeXZ.png",
+      "cover": "./images/ps4/final-fantasy-v.webp",
       "coverLookup": "FINAL FANTASY V",
       "created": 1798498412401,
       "source": "xbox-list",
@@ -8213,7 +8213,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0082/NPEF00157_00/GIMtb7oLvDkt0XF1qqLxjwxPUalIg719.png",
+      "cover": "./images/ps4/final-fantasy-vi.webp",
       "coverLookup": "FINAL FANTASY VI",
       "created": 1798498412400,
       "source": "xbox-list",
@@ -8234,7 +8234,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202102/1515/0GxrqnoNV8rIHsGCE1hjAKSF.png",
+      "cover": "./images/ps4/final-fantasy-vii-remake-intergrade.webp",
       "coverLookup": "FINAL FANTASY VII REMAKE INTERGRADE",
       "created": 1798498412399,
       "source": "xbox-list",
@@ -8275,7 +8275,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202502/1911/44718863baaf28732bac7f9914aa06a1d7251364d3393f0d.png",
+      "cover": "./images/ps4/firefighting-simulator-ignite.webp",
       "coverLookup": "Firefighting Simulator: Ignite",
       "created": 1798498412399,
       "source": "xbox-list",
@@ -8316,7 +8316,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202610/2211/a25bf91a3bf8cffd8b2d6cb274995bcae29e0bc429a32a5c.png",
+      "cover": "./images/ps4/football-manager-27-console.webp",
       "coverLookup": "Football Manager 27 Console",
       "created": 1798498412397,
       "source": "xbox-list",
@@ -8337,7 +8337,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202609/1521/47c52a2a6b92198478d1df9737fda99e1af54ae1a5c0b47d.png",
+      "cover": "./images/ps4/forever-ago.webp",
       "coverLookup": "Forever Ago",
       "created": 1798498412394,
       "source": "xbox-list",
@@ -8358,7 +8358,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202509/1221/60bc48d8a8baf08af18e528f59066ad1d56f3e550545118e.png",
+      "cover": "./images/ps4/for-honor.webp",
       "coverLookup": "FOR HONOR",
       "created": 1798498412396,
       "source": "xbox-list",
@@ -8399,7 +8399,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202411/1911/ad09aae201d797cc0c435475c33787bde37543acbd101873.png",
+      "cover": "./images/ps4/for-the-king-ii.webp",
       "coverLookup": "For The King II",
       "created": 1798498412395,
       "source": "xbox-list",
@@ -8441,7 +8441,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202501/2717/42b3ee6b1b2094212231b0b0a82824f687fc5c4dc9bde31c.png",
+      "cover": "./images/ps4/forza-horizon-5-standard-edition.webp",
       "coverLookup": "Forza Horizon 5 Standard Edition",
       "created": 1798498412393,
       "source": "xbox-list",
@@ -8462,7 +8462,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202601/1616/9e09677388a2f815ab02fe08cc918d945b822d4041a55023.png",
+      "cover": "./images/ps4/forza-horizon-6-standard-edition.webp",
       "coverLookup": "Forza Horizon 6 Standard Edition",
       "created": 1798498412392,
       "source": "xbox-list",
@@ -8503,7 +8503,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202611/0208/b7419a6de58e24b150ff94fbb54ed73ec1d426d507772ba4.png",
+      "cover": "./images/ps4/fragpunk.webp",
       "coverLookup": "FragPunk",
       "created": 1798498412391,
       "source": "xbox-list",
@@ -8585,7 +8585,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202504/2818/6222f35e03490b9ab85092005f6c4843af9f18fba47bdab9.png",
+      "cover": "./images/ps4/gears-of-war.webp",
       "coverLookup": "Gears of War",
       "created": 1798498412387,
       "source": "xbox-list",
@@ -8606,7 +8606,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202504/2818/6222f35e03490b9ab85092005f6c4843af9f18fba47bdab9.png",
+      "cover": "./images/ps4/gears-of-war-2.webp",
       "coverLookup": "Gears of War 2",
       "created": 1798498412387,
       "source": "xbox-list",
@@ -8627,7 +8627,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202504/2818/6222f35e03490b9ab85092005f6c4843af9f18fba47bdab9.png",
+      "cover": "./images/ps4/gears-of-war-3.webp",
       "coverLookup": "Gears of War 3",
       "created": 1798498412386,
       "source": "xbox-list",
@@ -8648,7 +8648,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202504/2818/6222f35e03490b9ab85092005f6c4843af9f18fba47bdab9.png",
+      "cover": "./images/ps4/gears-of-war-4.webp",
       "coverLookup": "Gears of War 4",
       "created": 1798498412385,
       "source": "xbox-list",
@@ -8690,7 +8690,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gears_of_War_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cover": "./images/ps4/gears-of-war-judgment.webp",
       "coverLookup": "Gears of War: Judgment",
       "created": 1798498412386,
       "source": "xbox-list",
@@ -8732,7 +8732,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gears_of_War_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cover": "./images/ps4/gears-of-war-ultimate-edition.webp",
       "coverLookup": "Gears of War: Ultimate Edition",
       "created": 1798498412385,
       "source": "xbox-list",
@@ -8773,7 +8773,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202502/1912/ad2c6061e423acd866d8e8a75e81d9b6eec535040535ab9a.png",
+      "cover": "./images/ps4/generation-zero.webp",
       "coverLookup": "Generation Zero",
       "created": 1798498412383,
       "source": "xbox-list",
@@ -8814,7 +8814,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202608/0109/4d4f67a277b41db5d4f78d7827784e80188086ee6c526161.png",
+      "cover": "./images/ps4/genshin-impact.webp",
       "coverLookup": "Genshin Impact",
       "created": 1798498412382,
       "source": "xbox-list",
@@ -8835,7 +8835,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202008/2818/4xjRkRmOm9wklCdSWXVMaXBi.png",
+      "cover": "./images/ps4/ghostrunner.webp",
       "coverLookup": "Ghostrunner",
       "created": 1798498412381,
       "source": "xbox-list",
@@ -8897,7 +8897,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202611/0609/8f02c74808098d771e2ec5c69231c6c9721b50b27c5182c3.png",
+      "cover": "./images/ps4/goat-simulator-3.webp",
       "coverLookup": "Goat Simulator 3",
       "created": 1798498412379,
       "source": "xbox-list",
@@ -8958,7 +8958,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202110/2215/iy50r1frZdOm5qpQyI1pSslj.png",
+      "cover": "./images/ps4/grand-theft-auto-iii-the-definitive-edition.webp",
       "coverLookup": "Grand Theft Auto III - The Definitive Edition",
       "created": 1798498412377,
       "source": "xbox-list",
@@ -8979,7 +8979,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP1004/CUSA03550_00/AZJLeyJcD715lgPmU1ATuVids0N5bzaT.png",
+      "cover": "./images/ps4/grand-theft-auto-iv.webp",
       "coverLookup": "Grand Theft Auto IV",
       "created": 1798498412376,
       "source": "xbox-list",
@@ -9000,7 +9000,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202202/2816/mYn2ETBKFct26V9mJnZi4aSS.png",
+      "cover": "./images/ps4/grand-theft-auto-online.webp",
       "coverLookup": "Grand Theft Auto Online",
       "created": 1798498412376,
       "source": "xbox-list",
@@ -9021,7 +9021,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP1004/CUSA03550_00/AZJLeyJcD715lgPmU1ATuVids0N5bzaT.png",
+      "cover": "./images/ps4/grand-theft-auto-san-andreas-the-definitive-edition.webp",
       "coverLookup": "Grand Theft Auto: San Andreas - The Definitive Edition",
       "created": 1798498412374,
       "source": "xbox-list",
@@ -9042,7 +9042,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
+      "cover": "./images/ps4/grand-theft-auto-vi.webp",
       "coverLookup": "Grand Theft Auto VI",
       "created": 1798498412374,
       "source": "xbox-list",
@@ -9063,7 +9063,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
+      "cover": "./images/ps4/grand-theft-auto-vice-city-the-definitive-edition.webp",
       "coverLookup": "Grand Theft Auto: Vice City - The Definitive Edition",
       "created": 1798498412373,
       "source": "xbox-list",
@@ -9104,7 +9104,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202111/2213/9bCyljPZ6TYi3xMTpFywSmlZ.png",
+      "cover": "./images/ps4/grid-legends.webp",
       "coverLookup": "GRID Legends",
       "created": 1798498412372,
       "source": "xbox-list",
@@ -9125,7 +9125,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://gs2-sec.ww.prod.dl.playstation.net/gs2-sec/acpkgo/prod/CUSA01319_00/1/i_fc5427ee4b05b06bca78c80625920183a7df4166b2b937daa19335d1dae8ddc8/i/icon0.png",
+      "cover": "./images/ps4/grim-fandango-remastered.webp",
       "coverLookup": "Grim Fandango Remastered",
       "created": 1798498412371,
       "source": "xbox-list",
@@ -9146,7 +9146,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202404/1120/64a12b89992b8e34ecace3e5c7d1d39b954c2ab1d73de70a.png",
+      "cover": "./images/ps4/grounded.webp",
       "coverLookup": "Grounded",
       "created": 1798498412370,
       "source": "xbox-list",
@@ -9187,7 +9187,7 @@
         "#XboxGame"
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202603/2318/cabc65dfd2ab1ffa31f51b20b7128ac69491ea9858c0daa3.png",
+      "cover": "./images/ps4/hades-ii.webp",
       "coverLookup": "Hades II",
       "created": 1798498412368,
       "source": "xbox-list",
@@ -9208,7 +9208,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202507/2210/9bdfd555ecdd9b424dd7771635d5cebba8820bee91150e77.png",
+      "cover": "./images/ps4/halls-of-torment.webp",
       "coverLookup": "Halls of Torment",
       "created": 1798498412367,
       "source": "xbox-list",
@@ -9409,7 +9409,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202505/1208/881d62059f98b7d5191eae48029004d5052df238da708d5b.png",
+      "cover": "./images/ps4/hell-is-us.webp",
       "coverLookup": "Hell is Us",
       "created": 1798498412361,
       "source": "xbox-list",
@@ -9430,7 +9430,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202506/0617/51bd10e5fbff9b83134133ef6e08dc3eb5c42d8a4215c21c.png",
+      "cover": "./images/ps4/herdling.webp",
       "coverLookup": "Herdling",
       "created": 1798498412359,
       "source": "xbox-list",
@@ -9491,7 +9491,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202305/3101/21b540176f9adb924f1396e89d406416fa2baa602b5e1492.png",
+      "cover": "./images/ps4/high-on-life.webp",
       "coverLookup": "High On Life",
       "created": 1798498412356,
       "source": "xbox-list",
@@ -9512,7 +9512,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202505/2223/5d9328392c4b258f76f9496bed0884c3bfa24fed24588ad4.png",
+      "cover": "./images/ps4/high-on-life-2.webp",
       "coverLookup": "High On Life 2",
       "created": 1798498412356,
       "source": "xbox-list",
@@ -9533,7 +9533,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202612/2114/5213070baba5d392d5a3d8133a293e8329796f300d33b12b.png",
+      "cover": "./images/ps4/hitman-world-of-assassination.webp",
       "coverLookup": "Hitman World of Assassination",
       "created": 1798498412355,
       "source": "xbox-list",
@@ -9554,7 +9554,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202508/2503/a560ebf6368c109fb1d883bb2231f5ca2597e9aec435d742.png",
+      "cover": "./images/ps4/hollow-knight-silksong.webp",
       "coverLookup": "Hollow Knight: Silksong",
       "created": 1798498412354,
       "source": "xbox-list",
@@ -9575,7 +9575,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202601/1505/1425e65d043da63396a10ccf87d5e4af50175464e64cda30.png",
+      "cover": "./images/ps4/hollow-knight-voidheart-edition.webp",
       "coverLookup": "Hollow Knight: Voidheart Edition",
       "created": 1798498412353,
       "source": "xbox-list",
@@ -9616,7 +9616,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202312/1313/db53f448ff28cb501fff35134a1fe97db5c29f631a094d3d.png",
+      "cover": "./images/ps4/house-flipper.webp",
       "coverLookup": "House Flipper",
       "created": 1798498412352,
       "source": "xbox-list",
@@ -9658,7 +9658,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA12378_00/mo81f357Nnip739xhW7ecldB3rRB1Rro.png",
+      "cover": "./images/ps4/hungry-shark-world.webp",
       "coverLookup": "Hungry Shark World",
       "created": 1798498412350,
       "source": "xbox-list",
@@ -9679,7 +9679,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202008/1708/gHqfdbC3nqbuUbi27L9yCCFs.png",
+      "cover": "./images/ps4/immortals-fenyx-rising.webp",
       "coverLookup": "Immortals Fenyx Rising",
       "created": 1798498412349,
       "source": "xbox-list",
@@ -9700,7 +9700,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202303/3011/8d91b74b4bcadc659b2c0dc4ccfcef035447be4d7668ee04.png",
+      "cover": "./images/ps4/immortals-of-aveum.webp",
       "coverLookup": "Immortals of Aveum",
       "created": 1798498412349,
       "source": "xbox-list",
@@ -9721,7 +9721,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202502/1203/bac7ed51767fc46855424b4fbe42427cb6aee1bd06cab09b.png",
+      "cover": "./images/ps4/indiana-jones-and-the-great-circle.webp",
       "coverLookup": "Indiana Jones and the Great Circle",
       "created": 1798498412348,
       "source": "xbox-list",
@@ -9742,7 +9742,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202310/1114/2ab11b93f3b922d21a0c77af4baf962952e4e4d4ac775641.png",
+      "cover": "./images/ps4/indika.webp",
       "coverLookup": "INDIKA",
       "created": 1798498412347,
       "source": "xbox-list",
@@ -9783,7 +9783,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202206/1621/OEZOTYnG11FGrewAwYdJ3EQF.png",
+      "cover": "./images/ps4/inscryption.webp",
       "coverLookup": "Inscryption",
       "created": 1798498412346,
       "source": "xbox-list",
@@ -9824,7 +9824,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
-      "cover": "https://vulcan.dl.playstation.net/img/rnd/202103/1515/CIArS0HysgiS5pbwYtHLU9B0.png",
+      "cover": "./images/ps4/it-takes-two-digital-version.webp",
       "coverLookup": "It Takes Two - Digital Version",
       "created": 1798498412344,
       "source": "xbox-list",
@@ -9865,7 +9865,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202507/2213/a0e5bee7119d42ef10f1ce0b861d3a797d7bebe143ec5fe1.png",
+      "cover": "./images/ps4/john-carpenter-s-toxic-commando.webp",
       "coverLookup": "John Carpenter's Toxic Commando",
       "created": 1798498412343,
       "source": "xbox-list",
@@ -9906,7 +9906,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202603/2511/fdee2d28d569333b6ff9ab043ece8616bf17b9cda8b4cfab.png",
+      "cover": "./images/ps4/junkster.webp",
       "coverLookup": "Junkster",
       "created": 1798498412342,
       "source": "xbox-list",
@@ -9927,7 +9927,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202505/0909/118e41eb35cfb9b2f4c5780c351438a066dd2eaa2c2cfea6.png",
+      "cover": "./images/ps4/jurassic-world-evolution-3.webp",
       "coverLookup": "Jurassic World Evolution 3",
       "created": 1798498412341,
       "source": "xbox-list",
@@ -9948,7 +9948,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0082/CUSA02748_00/OL1LnAY9bzbcQGHY7Y3I3kQApogEgude.png",
+      "cover": "./images/ps4/just-cause-3.webp",
       "coverLookup": "Just Cause 3",
       "created": 1798498412340,
       "source": "xbox-list",
@@ -9969,7 +9969,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/cfn/113078CkC2Cz25vIA5Njy6t3jvH4FzATVSYX_kB_cn0CZSxUvu4NP5OBWt_H7wdi1hlqF04O-bPuOM17h7WCEx4R_BIepg_E.png",
+      "cover": "./images/ps4/just-cause-4.webp",
       "coverLookup": "Just Cause 4",
       "created": 1798498412340,
       "source": "xbox-list",
@@ -10030,7 +10030,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202608/0501/d3cd586be3a7658e0c5958a8a658ed6d6fbf3af51e2b648d.png",
+      "cover": "./images/ps4/keeper.webp",
       "coverLookup": "Keeper",
       "created": 1798498412338,
       "source": "xbox-list",
@@ -10051,7 +10051,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202608/2120/084eddecaa386dd92be4e4d7dc5ad443ef978769d4a59180.png",
+      "cover": "./images/ps4/kernel-hearts.webp",
       "coverLookup": "Kernel Hearts",
       "created": 1798498412338,
       "source": "xbox-list",
@@ -10132,7 +10132,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202511/0412/f869b2b646c81cc5a4e3d8cb4aceae7c895ad356be424d3f.png",
+      "cover": "./images/ps4/kill-it-with-fire-2.webp",
       "coverLookup": "KILL IT WITH FIRE! 2",
       "created": 1798498412337,
       "source": "xbox-list",
@@ -10214,7 +10214,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202409/2710/2282c4edc57b4e963ee26b9e9c03fd793643c71b9b6eb54a.png",
+      "cover": "./images/ps4/kingdom-two-crowns.webp",
       "coverLookup": "Kingdom Two Crowns",
       "created": 1798498412333,
       "source": "xbox-list",
@@ -10235,7 +10235,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202102/0303/9X9ueJEM8KfjMoxzsRJc1Nll.png",
+      "cover": "./images/ps4/legend-of-mana.webp",
       "coverLookup": "Legend of Mana",
       "created": 1798498412333,
       "source": "xbox-list",
@@ -10256,7 +10256,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
-      "cover": "https://vulcan.dl.playstation.net/img/cfn/11307dBfgKGm4u0XTWe_x-xhB1mqJfZvWhlVKlyOktbb-pOQUl5adtFmSMDdH536PcfLS3MmqytebmzhUiXy6myTZ-8hJ_Tj.png",
+      "cover": "./images/ps4/lego-batman-3-beyond-gotham.webp",
       "coverLookup": "LEGO Batman 3: Beyond Gotham",
       "created": 1798498412332,
       "source": "xbox-list",
@@ -10298,7 +10298,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP1018/CUSA00044_00/irxvPqAamKVsJ28xuUyc6g21rDaXJLCi.png",
+      "cover": "./images/ps4/lego-marvel-super-heroes.webp",
       "coverLookup": "LEGO Marvel Super Heroes",
       "created": 1798498412336,
       "source": "xbox-list",
@@ -10340,7 +10340,7 @@
         "#XboxGame"
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202409/2002/1bd8838ee5dbd6e83af7427dd3dea692b4ca5561d9469b79.png",
+      "cover": "./images/ps4/like-a-dragon-pirate-yakuza-in-hawaii.webp",
       "coverLookup": "Like a Dragon: Pirate Yakuza in Hawaii",
       "created": 1798498412335,
       "source": "xbox-list",
@@ -10381,7 +10381,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
-      "cover": "https://gs2-sec.ww.prod.dl.playstation.net/gs2-sec/acpkgo/prod/CUSA05955_00/1/i_5d1dabe62154263422fbe31e6dbd1ea23887d571f018de165e4a99e0fb99d9d5/i/icon0.png",
+      "cover": "./images/ps4/little-nightmares-enhanced-edition.webp",
       "coverLookup": "Little Nightmares Enhanced Edition",
       "created": 1798498412334,
       "source": "xbox-list",
@@ -10402,7 +10402,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202511/1212/fbe5faa9a43f08a22fb082222deaca15d3a8ceea872c37c0.png",
+      "cover": "./images/ps4/lost-in-random.webp",
       "coverLookup": "Lost in Random",
       "created": 1798498412334,
       "source": "xbox-list",
@@ -10443,7 +10443,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202602/1714/5f724656385b54f0c9497fd38c28fc6b08a63fb58be04df8.png",
+      "cover": "./images/ps4/luna-abyss.webp",
       "coverLookup": "Luna Abyss",
       "created": 1798498412333,
       "source": "xbox-list",
@@ -10464,7 +10464,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202406/1011/5ef862d797e340bb0f2443e8feb9b0057867e8992b0963db.png",
+      "cover": "./images/ps4/madden-nfl-25.webp",
       "coverLookup": "Madden NFL 25",
       "created": 1798498412331,
       "source": "xbox-list",
@@ -10545,7 +10545,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202510/2212/542f13adf581e38321a86470764dbc0ac1b157ed80e1f8b5.png",
+      "cover": "./images/ps4/marvel-cosmic-invasion.webp",
       "coverLookup": "MARVEL Cosmic Invasion",
       "created": 1798498412328,
       "source": "xbox-list",
@@ -10587,7 +10587,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB01195_00/AaYmt6YzYYaGuVpwCUQAIoDeDAMLAzbr.png",
+      "cover": "./images/ps4/mass-effect.webp",
       "coverLookup": "Mass Effect",
       "created": 1798498412327,
       "source": "xbox-list",
@@ -10608,7 +10608,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB00503_00/EVZdJa53742PILh5mIoXIA7k0dDoPRMu.png",
+      "cover": "./images/ps4/mass-effect-2.webp",
       "coverLookup": "Mass Effect 2",
       "created": 1798498412327,
       "source": "xbox-list",
@@ -10710,7 +10710,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202606/1807/782a4464317753cad8bec52b8fc0b3edfdd717b293c02687.png",
+      "cover": "./images/ps4/mavrix-by-matt-jones.webp",
       "coverLookup": "MAVRIX by Matt Jones",
       "created": 1798498412324,
       "source": "xbox-list",
@@ -10751,7 +10751,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202408/3022/ff6fe09b347923e3ad738ab99586130f5740bded03f0fc19.png",
+      "cover": "./images/ps4/mechwarrior-5-clans.webp",
       "coverLookup": "MechWarrior 5: Clans",
       "created": 1798498412323,
       "source": "xbox-list",
@@ -10793,7 +10793,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB01193_00/kX0m1D0QCPGTdr4RZycOrl1MhWtLHl0X.png",
+      "cover": "./images/ps4/medal-of-honor-airborne.webp",
       "coverLookup": "Medal of Honor Airborne",
       "created": 1798498412321,
       "source": "xbox-list",
@@ -10814,7 +10814,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202405/2708/e53879d48ea0df4b5377508a261125a86e4509246691db92.png",
+      "cover": "./images/ps4/medieval-dynasty.webp",
       "coverLookup": "Medieval Dynasty",
       "created": 1798498412321,
       "source": "xbox-list",
@@ -10875,7 +10875,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202509/1814/8ed0a9e5f23ed173881e2e21e259eac99a2457994f059b6c.png",
+      "cover": "./images/ps4/microsoft-flight-simulator-2020-standard-40th-anniversary-edition.webp",
       "coverLookup": "Microsoft Flight Simulator (2020) Standard 40th Anniversary Edition",
       "created": 1798498412318,
       "source": "xbox-list",
@@ -10896,7 +10896,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202509/1814/8ed0a9e5f23ed173881e2e21e259eac99a2457994f059b6c.png",
+      "cover": "./images/ps4/microsoft-flight-simulator-2024.webp",
       "coverLookup": "Microsoft Flight Simulator 2024",
       "created": 1798498412317,
       "source": "xbox-list",
@@ -10937,7 +10937,7 @@
         "#XboxGame"
       ],
       "description": "بازی شبیه‌سازی با تمرکز بر مدیریت، ساخت‌وساز یا انجام فعالیت‌های نزدیک به دنیای واقعی.",
-      "cover": "https://gs2-sec.ww.prod.dl.playstation.net/gs2-sec/appkgo/prod/CUSA18779_00/4/i_c7b0467e8d83d7fa53d63d40a50e65e5da0edc39e07306e356cf5a6f2aba1977/i/icon0.png",
+      "cover": "./images/ps4/minecraft-dungeons.webp",
       "coverLookup": "Minecraft Dungeons",
       "created": 1798498412315,
       "source": "xbox-list",
@@ -10958,7 +10958,7 @@
         "#XboxGame"
       ],
       "description": "بازی شبیه‌سازی با تمرکز بر مدیریت، ساخت‌وساز یا انجام فعالیت‌های نزدیک به دنیای واقعی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202605/1915/219f09639385755f13a1ed8475e789e255e9b0cda4d3d236.png",
+      "cover": "./images/ps4/minecraft-dungeons-ii.webp",
       "coverLookup": "Minecraft Dungeons II",
       "created": 1798498412314,
       "source": "xbox-list",
@@ -10979,7 +10979,7 @@
         "#XboxGame"
       ],
       "description": "بازی شبیه‌سازی با تمرکز بر مدیریت، ساخت‌وساز یا انجام فعالیت‌های نزدیک به دنیای واقعی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202207/1516/C4e7doLUZkF9fDviGRHO1n2x.png",
+      "cover": "./images/ps4/minecraft-legends.webp",
       "coverLookup": "Minecraft Legends",
       "created": 1798498412314,
       "source": "xbox-list",
@@ -11101,7 +11101,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202604/2012/e4c9f69e0eb116cc4cb8e804e5033da3f3c1e7800104bd12.png",
+      "cover": "./images/ps4/mixtape.webp",
       "coverLookup": "Mixtape",
       "created": 1798498412310,
       "source": "xbox-list",
@@ -11122,7 +11122,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202110/2907/33W7jKlA3MtWC8fNMDQKsa6K.png",
+      "cover": "./images/ps4/monopoly-madness.webp",
       "coverLookup": "Monopoly Madness",
       "created": 1798498412310,
       "source": "xbox-list",
@@ -11183,7 +11183,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202502/1815/3ea7456f6925d14bd479d7b9bd251be1575e0e5fc37ad88d.png",
+      "cover": "./images/ps4/monster-train-2.webp",
       "coverLookup": "Monster Train 2",
       "created": 1798498412308,
       "source": "xbox-list",
@@ -11204,7 +11204,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202508/1809/ff441336b7cba651a29114bdee50524af20e6506a285ab30.png",
+      "cover": "./images/ps4/moonlighter-2-the-endless-vault.webp",
       "coverLookup": "Moonlighter 2: The Endless Vault",
       "created": 1798498412307,
       "source": "xbox-list",
@@ -11225,7 +11225,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202305/1515/1cc63f4f4b2c9a9852fabefba4ca7eea936b1ef7867811a5.png",
+      "cover": "./images/ps4/mortal-kombat-1.webp",
       "coverLookup": "Mortal Kombat 1",
       "created": 1798498412306,
       "source": "xbox-list",
@@ -11246,7 +11246,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP1018/CUSA00970_00/vdeZDZaLf8qImDoCzZSfyOrfHrds4hdp.png",
+      "cover": "./images/ps4/mortal-kombat-x.webp",
       "coverLookup": "Mortal Kombat X",
       "created": 1798498412305,
       "source": "xbox-list",
@@ -11287,7 +11287,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202603/2702/1704ee617e79f33f862ca4510e4ff42648775a1f23de9901.png",
+      "cover": "./images/ps4/motorslice.webp",
       "coverLookup": "MOTORSLICE",
       "created": 1798498412304,
       "source": "xbox-list",
@@ -11308,7 +11308,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202609/2911/1fcea97cca8f86318f9975941d7ec50db2dad41ab4c79de9.png",
+      "cover": "./images/ps4/mouthwashing.webp",
       "coverLookup": "Mouthwashing",
       "created": 1798498412303,
       "source": "xbox-list",
@@ -11329,7 +11329,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202303/1614/43b9aea1c7215ea43e6eca921770ff97a37d21e1dd46957f.png",
+      "cover": "./images/ps4/moving-out-2.webp",
       "coverLookup": "Moving Out 2",
       "created": 1798498412302,
       "source": "xbox-list",
@@ -11350,7 +11350,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP4356/CUSA07864_00/WeYUEUsMjgHAouWc1laHTuSr5qdvpNlV.png",
+      "cover": "./images/ps4/mxgp3.webp",
       "coverLookup": "MXGP3",
       "created": 1798498412301,
       "source": "xbox-list",
@@ -11371,7 +11371,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202108/1715/rQ1WgXNwKvjQveq8sLQJqe4C.png",
+      "cover": "./images/ps4/my-friend-peppa-pig.webp",
       "coverLookup": "My Friend Peppa Pig",
       "created": 1798498412301,
       "source": "xbox-list",
@@ -11392,7 +11392,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202511/0311/cd63148d0611ff333ceb8c187865b3a94e80106aa1d486b8.png",
+      "cover": "./images/ps4/mysims.webp",
       "coverLookup": "MySims",
       "created": 1798498412300,
       "source": "xbox-list",
@@ -11453,7 +11453,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202512/1614/7c572e1ff3c154ff93028efd1c3f46559f6441156558a88a.png",
+      "cover": "./images/ps4/naruto-shippuden-ultimate-ninja-storm-2.webp",
       "coverLookup": "Naruto Shippuden: Ultimate Ninja Storm 2",
       "created": 1798498412298,
       "source": "xbox-list",
@@ -11474,7 +11474,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202512/1614/452e90f13f1b5b8b888303ec489cb35444abb7a95a868f56.png",
+      "cover": "./images/ps4/naruto-shippuden-ultimate-ninja-storm-3-full-burst.webp",
       "coverLookup": "Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst",
       "created": 1798498412297,
       "source": "xbox-list",
@@ -11495,7 +11495,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202512/1614/9e8a8ce118e97205caf982e794f340b2084cda7f4b0d5ce3.png",
+      "cover": "./images/ps4/naruto-shippuden-ultimate-ninja-storm-4.webp",
       "coverLookup": "Naruto Shippuden: Ultimate Ninja Storm 4",
       "created": 1798498412297,
       "source": "xbox-list",
@@ -11557,7 +11557,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/CUSA01866_00/r2gbnEwHYC7gJMWmaoe0ijxQJI3885X4.png",
+      "cover": "./images/ps4/need-for-speed.webp",
       "coverLookup": "Need for Speed",
       "created": 1798498412294,
       "source": "xbox-list",
@@ -11578,7 +11578,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202210/3122/AooxHg4WoMdhe8oPQYn3XdrG.png",
+      "cover": "./images/ps4/need-for-speed-hot-pursuit-remastered.webp",
       "coverLookup": "Need for Speed Hot Pursuit Remastered",
       "created": 1798498412292,
       "source": "xbox-list",
@@ -11599,7 +11599,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202211/2212/wN4mS0adbyqFvKLTTgdBor67.png",
+      "cover": "./images/ps4/need-for-speed-unbound.webp",
       "coverLookup": "Need for Speed Unbound",
       "created": 1798498412290,
       "source": "xbox-list",
@@ -11620,7 +11620,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202609/3012/6f1b1151460c4336486b668fa58a960996b0579da1acaea4.png",
+      "cover": "./images/ps4/neon-abyss-2.webp",
       "coverLookup": "Neon Abyss 2",
       "created": 1798498412289,
       "source": "xbox-list",
@@ -11683,7 +11683,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202502/1121/0f466021fe2735e27a44855e8e0db8bafa20d2bc7d53ad50.png",
+      "cover": "./images/ps4/nhl-25.webp",
       "coverLookup": "NHL 25",
       "created": 1798498412287,
       "source": "xbox-list",
@@ -11704,7 +11704,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202511/2815/cddab006460e7a559bd92778208da9332500dbec19585c14.png",
+      "cover": "./images/ps4/nhl-26.webp",
       "coverLookup": "NHL 26",
       "created": 1798498412287,
       "source": "xbox-list",
@@ -11788,7 +11788,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202412/1202/5b7b5dbfb349815652339c30b2f35cb565934be85ecdc188.png",
+      "cover": "./images/ps4/ninja-gaiden-2-black.webp",
       "coverLookup": "NINJA GAIDEN 2 Black",
       "created": 1798498412282,
       "source": "xbox-list",
@@ -11850,7 +11850,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0700/CUSA09243_00/NqxrEf520n9gehlQSX1e69FE1wuyJKcq.png",
+      "cover": "./images/ps4/ni-no-kuni-ii-revenant-kingdom-the-prince-s-edition.webp",
       "coverLookup": "Ni no Kuni II: Revenant Kingdom - The Prince's Edition",
       "created": 1798498412285,
       "source": "xbox-list",
@@ -11912,7 +11912,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202201/3123/zI5tK6fTg9Gr8qhssFG4MMIX.png",
+      "cover": "./images/ps4/oddballers.webp",
       "coverLookup": "OddBallers",
       "created": 1798498412279,
       "source": "xbox-list",
@@ -11933,7 +11933,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202611/1307/437f7233f2795059297c9676b2b6dae33c6d4d5e36fc82bc.png",
+      "cover": "./images/ps4/once-human.webp",
       "coverLookup": "Once Human",
       "created": 1798498412279,
       "source": "xbox-list",
@@ -11994,7 +11994,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202506/3010/c4ccc0e0722967209737c6879de619800b11fe7b3dc8771b.png",
+      "cover": "./images/ps4/outbound.webp",
       "coverLookup": "Outbound",
       "created": 1798498412276,
       "source": "xbox-list",
@@ -12015,7 +12015,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202410/1718/b5904b0e8b1aee3aac6e593c905a80fd065722393f843e51.png",
+      "cover": "./images/ps4/overthrown.webp",
       "coverLookup": "Overthrown",
       "created": 1798498412275,
       "source": "xbox-list",
@@ -12036,7 +12036,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202611/0623/5ae18e3158f6cc3adbb736c83064261136b95741fe70a4d8.png",
+      "cover": "./images/ps4/overwatch.webp",
       "coverLookup": "Overwatch",
       "created": 1798498412274,
       "source": "xbox-list",
@@ -12057,7 +12057,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202612/1504/f4c809832799cb278e088d6c773ebf9c90f4e30e8ffea961.png",
+      "cover": "./images/ps4/palworld.webp",
       "coverLookup": "Palworld",
       "created": 1798498412274,
       "source": "xbox-list",
@@ -12098,7 +12098,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202512/0402/37def75870e2d0dc692610d087f449783659f62629b255b8.png",
+      "cover": "./images/ps4/pba-pro-bowling-2026.webp",
       "coverLookup": "PBA Pro Bowling 2026",
       "created": 1798498412272,
       "source": "xbox-list",
@@ -12161,7 +12161,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Pentiment_cover_wide.jpg/960px-Pentiment_cover_wide.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "cover": "./images/ps4/pentiment.webp",
       "coverLookup": "Pentiment",
       "created": 1798498412270,
       "source": "xbox-list",
@@ -12222,7 +12222,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202307/2601/85487475426de191c3c100b47ddc61f77c515b513948272e.png",
+      "cover": "./images/ps4/persona-5-royal.webp",
       "coverLookup": "Persona 5 Royal",
       "created": 1798498412268,
       "source": "xbox-list",
@@ -12264,7 +12264,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/rnd/202009/3011/zeqvemQByqfhE9wVcFiEZAvc.png",
+      "cover": "./images/ps4/pillars-of-eternity-complete-edition.webp",
       "coverLookup": "Pillars of Eternity: Complete Edition",
       "created": 1798498412266,
       "source": "xbox-list",
@@ -12285,7 +12285,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/cfn/11307vvMhZZt_MtmTltCt5lSqJ7p27mljnX3Ndf0gm57JBZo9BpC9ewsttI7YDiuZ99Nsro01e8DVPpHkSWC9bbMy3oag2Uw.png",
+      "cover": "./images/ps4/pillars-of-eternity-ii-deadfire-ultimate-edition.webp",
       "coverLookup": "Pillars of Eternity II: Deadfire - Ultimate Edition",
       "created": 1798498412266,
       "source": "xbox-list",
@@ -12306,7 +12306,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202609/1620/26cd883ae13cbb895a82a3b530e9c36bcddfcd8c334ddaba.png",
+      "cover": "./images/ps4/pit-of-goblin.webp",
       "coverLookup": "PIT OF GOBLIN",
       "created": 1798498412265,
       "source": "xbox-list",
@@ -12327,7 +12327,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202407/1008/87e0de75f7f626f1205908e47f7b95d9a52fb660efea8e74.png",
+      "cover": "./images/ps4/planet-coaster-2.webp",
       "coverLookup": "Planet Coaster 2",
       "created": 1798498412264,
       "source": "xbox-list",
@@ -12348,7 +12348,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202506/0816/396568d16cc8c35541c0213c40b2d90f673dcd7edd750cd2.png",
+      "cover": "./images/ps4/planet-of-lana-ii.webp",
       "coverLookup": "Planet of Lana II",
       "created": 1798498412264,
       "source": "xbox-list",
@@ -12489,7 +12489,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202505/0213/5a59aa423c390345f779729e904373b64cd0d67e5270d006.png",
+      "cover": "./images/ps4/powerwash-simulator-2.webp",
       "coverLookup": "PowerWash Simulator 2",
       "created": 1798498412258,
       "source": "xbox-list",
@@ -12510,7 +12510,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
+      "cover": "./images/ps4/pragmata.webp",
       "coverLookup": "Pragmata",
       "created": 1798498412258,
       "source": "xbox-list",
@@ -12531,7 +12531,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202009/2902/qsnHdkCM1Zlnue33c5t5skP5.png",
+      "cover": "./images/ps4/prey.webp",
       "coverLookup": "Prey",
       "created": 1798498412257,
       "source": "xbox-list",
@@ -12552,7 +12552,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202312/0701/de64753172dca1b06fc9ec1cd4abaeaa7f12ff7ac98f5a19.png",
+      "cover": "./images/ps4/prince-of-persia-the-lost-crown.webp",
       "coverLookup": "Prince of Persia The Lost Crown",
       "created": 1798498412256,
       "source": "xbox-list",
@@ -12594,7 +12594,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202105/1417/ue23ohksCQgyKenxycEw1V41.png",
+      "cover": "./images/ps4/psychonauts-2.webp",
       "coverLookup": "Psychonauts 2",
       "created": 1798498412255,
       "source": "xbox-list",
@@ -12636,7 +12636,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202307/2604/95c92525c498303f2224796e82325aa86740cb9de35c96b0.png",
+      "cover": "./images/ps4/quake-ii.webp",
       "coverLookup": "Quake II",
       "created": 1798498412253,
       "source": "xbox-list",
@@ -12697,7 +12697,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA01179_00/QSjgJ999EUGzu3bjkrd6SeIYYUVda5nc.png",
+      "cover": "./images/ps4/rabbids-invasion-the-interactive-tv-show.webp",
       "coverLookup": "Rabbids Invasion : The Interactive TV Show",
       "created": 1798498412251,
       "source": "xbox-list",
@@ -12738,7 +12738,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/cfn/11307HiNxP4xM1vqIHB-eh5v7-SaXWK8JfZcUmSKabTJ5y1E4gEDfxXEBmBc3a2jJsjuXruYCRqxdyYEiJTjCkGM3UcSdRM4.png",
+      "cover": "./images/ps4/rage.webp",
       "coverLookup": "RAGE",
       "created": 1798498412250,
       "source": "xbox-list",
@@ -12759,7 +12759,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0177/NPEB00508_00/yf0Dc3k5zqCq6YkDl3o9tHvE5FyBAUru.png",
+      "cover": "./images/ps4/rage-2.webp",
       "coverLookup": "RAGE 2",
       "created": 1798498412249,
       "source": "xbox-list",
@@ -12860,7 +12860,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202412/1301/bf53eec311119801d096ef4c5e05ef0feb20c365e568e344.png",
+      "cover": "./images/ps4/rematch.webp",
       "coverLookup": "REMATCH",
       "created": 1798498412244,
       "source": "xbox-list",
@@ -12922,7 +12922,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0102/CUSA04704_00/eL1gONK9MmIPwJ8slJcOYK1eultw1aYb.png",
+      "cover": "./images/ps4/resident-evil-4-2005.webp",
       "coverLookup": "Resident Evil 4 (2005)",
       "created": 1798498412240,
       "source": "xbox-list",
@@ -12964,7 +12964,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0102/CUSA01067_00/CdhFyVjHu9AGoJu3P6loJgqMA3gLx31H.png",
+      "cover": "./images/ps4/resident-evil-re-verse.webp",
       "coverLookup": "Resident Evil Re:Verse",
       "created": 1798498412237,
       "source": "xbox-list",
@@ -13025,7 +13025,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP4356/CUSA05921_00/qIHB24zaDrAUDcM4a5t6uoDL8HCxAbKB.png",
+      "cover": "./images/ps4/ride-2.webp",
       "coverLookup": "RIDE 2",
       "created": 1798498412232,
       "source": "xbox-list",
@@ -13067,7 +13067,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0082/CUSA05720_00/HerySBdhI3KgrXdj4R1cayy78cjEob1F.png",
+      "cover": "./images/ps4/rise-of-the-tomb-raider.webp",
       "coverLookup": "Rise of the Tomb Raider",
       "created": 1798498412231,
       "source": "xbox-list",
@@ -13108,7 +13108,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202501/2815/df37826fe46f3e622a6132b50e5f3d7e260bd1594dff35c2.png",
+      "cover": "./images/ps4/roadcraft.webp",
       "coverLookup": "RoadCraft",
       "created": 1798498412229,
       "source": "xbox-list",
@@ -13169,7 +13169,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202410/0911/7a270315a662e050deb09808a91463b2c8eb45f401febf12.png",
+      "cover": "./images/ps4/roboquest.webp",
       "coverLookup": "Roboquest",
       "created": 1798498412227,
       "source": "xbox-list",
@@ -13330,7 +13330,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/cfn/11307KE4RdWTL3s-R-IfHVPfJ53MXDShUtIsr25V5EgL-SB0aqO8iV_9OJyy1zvrcqim6jFpBKB59g1ebhK6hrbfpg81lUx7.png",
+      "cover": "./images/ps4/sea-of-solitude.webp",
       "coverLookup": "Sea of Solitude",
       "created": 1798498412221,
       "source": "xbox-list",
@@ -13351,7 +13351,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202502/1814/287f0e07924e34bf117d3442f3c17e8cb96e00f674efea2e.png",
+      "cover": "./images/ps4/sea-of-thieves-2026-edition.webp",
       "coverLookup": "Sea of Thieves: 2026 Edition",
       "created": 1798498412220,
       "source": "xbox-list",
@@ -13412,7 +13412,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202203/1708/knBij8Oq7vTNesu6u5uHGrOg.png",
+      "cover": "./images/ps4/shadowrun-returns.webp",
       "coverLookup": "Shadowrun Returns",
       "created": 1798498412219,
       "source": "xbox-list",
@@ -13433,7 +13433,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202608/1307/7683d77e7c3581207b908c923637592459c938a5b740c12f.png",
+      "cover": "./images/ps4/shape-of-dreams.webp",
       "coverLookup": "Shape of Dreams",
       "created": 1798498412217,
       "source": "xbox-list",
@@ -13494,7 +13494,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202210/2000/IgwsFz9BiBrFvyV7pIWpoVgd.png",
+      "cover": "./images/ps4/silent-hill-2.webp",
       "coverLookup": "Silent Hill 2",
       "created": 1798498412215,
       "source": "xbox-list",
@@ -13515,7 +13515,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202505/0704/e81b1e0b80b2001d8a5070c5c465cbc7246e02d1da39fe76.png",
+      "cover": "./images/ps4/silent-hill-f.webp",
       "coverLookup": "Silent Hill f",
       "created": 1798498412214,
       "source": "xbox-list",
@@ -13556,7 +13556,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/BLES00760_00/gyyFp9h4V3R1emt1xBI8VFc8hYx5n7dS.png",
+      "cover": "./images/ps4/skate-3.webp",
       "coverLookup": "Skate 3",
       "created": 1798498412213,
       "source": "xbox-list",
@@ -13577,7 +13577,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202605/0713/0c7ac434f7527fe28e0d4201db879d14438b8d409e456b86.png",
+      "cover": "./images/ps4/skull-and-bones.webp",
       "coverLookup": "Skull and Bones",
       "created": 1798498412212,
       "source": "xbox-list",
@@ -13638,7 +13638,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202202/2116/59jHCjMBRhuRhPUKUUy2gkNd.png",
+      "cover": "./images/ps4/sniper-elite-5.webp",
       "coverLookup": "Sniper Elite 5",
       "created": 1798498412209,
       "source": "xbox-list",
@@ -13659,7 +13659,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202603/1309/cbf4a54fd44fb2c45aa23dfeb3dad55f9a8f5433d478be2a.png",
+      "cover": "./images/ps4/solarpunk.webp",
       "coverLookup": "Solarpunk",
       "created": 1798498412208,
       "source": "xbox-list",
@@ -13680,7 +13680,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202405/2308/1efd5c197776d8dd5d5c79261559cd5947b0d52fc23e1174.png",
+      "cover": "./images/ps4/sonic-x-shadow-generations.webp",
       "coverLookup": "Sonic X Shadow Generations",
       "created": 1798498412206,
       "source": "xbox-list",
@@ -13701,7 +13701,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202610/0517/78b775ef68a7b844641b7deab1c3d99770fbcaab11d0ab27.png",
+      "cover": "./images/ps4/south-of-midnight.webp",
       "coverLookup": "South of Midnight",
       "created": 1798498412206,
       "source": "xbox-list",
@@ -13762,7 +13762,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0082/NPEB00254_00/wBZHaxvWiw0o1KAW0vfuI4RfQMzsmEaG.png",
+      "cover": "./images/ps4/space-invaders-infinity-gene.webp",
       "coverLookup": "Space Invaders Infinity Gene",
       "created": 1798498412204,
       "source": "xbox-list",
@@ -13783,7 +13783,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202503/2813/119aa2887e5f8ea994736e18648f31e05ed8577e5c337e50.png",
+      "cover": "./images/ps4/speedrunners-2-king-of-speed.webp",
       "coverLookup": "SpeedRunners 2: King of Speed",
       "created": 1798498412203,
       "source": "xbox-list",
@@ -13804,7 +13804,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202502/2109/0c582584b280e3bf8872316fd4626ec084efaeb9ba436c65.png",
+      "cover": "./images/ps4/split-fiction.webp",
       "coverLookup": "Split Fiction",
       "created": 1798498412202,
       "source": "xbox-list",
@@ -13846,7 +13846,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/BLES01437_00/r7GSGvZqoHZa2FAUiejzvp9jg6aGfFvJ.png",
+      "cover": "./images/ps4/ssx.webp",
       "coverLookup": "SSX",
       "created": 1798498412199,
       "source": "xbox-list",
@@ -13888,7 +13888,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://gs2-sec.ww.prod.dl.playstation.net/gs2-sec/appkgo/prod/CUSA06840_00/1/i_afb1d73df2515936410908f99940dcbe1050a2732eb1b6a5a400f4bdf0980d36/i/icon0.png",
+      "cover": "./images/ps4/stardew-valley.webp",
       "coverLookup": "Stardew Valley",
       "created": 1798498412193,
       "source": "xbox-list",
@@ -13950,7 +13950,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202507/1006/cf1e742d85089473158769c2f7c1cd9269e59a912009aeb9.png",
+      "cover": "./images/ps4/starsand-island.webp",
       "coverLookup": "Starsand Island",
       "created": 1798498412191,
       "source": "xbox-list",
@@ -14012,7 +14012,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/CUSA00634_00/hwukGBl4OfUGziwo4Moh5H8SSEnsIqzb.png",
+      "cover": "./images/ps4/star-wars-battlefront.webp",
       "coverLookup": "STAR WARS Battlefront",
       "created": 1798498412197,
       "source": "xbox-list",
@@ -14033,7 +14033,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/CUSA05749_00/lOh528s3J3zcjOn8x8tn0iQyPlkIIfP7.png",
+      "cover": "./images/ps4/star-wars-battlefront-ii.webp",
       "coverLookup": "STAR WARS Battlefront II",
       "created": 1798498412196,
       "source": "xbox-list",
@@ -14054,7 +14054,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202304/1016/47becbe467e18575f71429abbaec9af707865744b825f34d.png",
+      "cover": "./images/ps4/star-wars-jedi-survivor.webp",
       "coverLookup": "STAR WARS Jedi: Survivor",
       "created": 1798498412195,
       "source": "xbox-list",
@@ -14075,7 +14075,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202306/3020/bca42b94af09b7a7ffd27fcb76a7bb1e46b60ed0c5f99322.png",
+      "cover": "./images/ps4/star-wars-outlaws.webp",
       "coverLookup": "Star Wars Outlaws",
       "created": 1798498412194,
       "source": "xbox-list",
@@ -14156,7 +14156,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA05526_00/79N4QFa9wgKHnedhpuoeDlVFouTCBUnd.png",
+      "cover": "./images/ps4/steep.webp",
       "coverLookup": "STEEP",
       "created": 1798498412188,
       "source": "xbox-list",
@@ -14278,7 +14278,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202511/2011/256757f5e72cdc4c455c50b49950fd92655be3d07856909e.png",
+      "cover": "./images/ps4/supermarket-simulator.webp",
       "coverLookup": "Supermarket Simulator",
       "created": 1798498412183,
       "source": "xbox-list",
@@ -14299,7 +14299,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202602/1208/1e2df6e3d86120b31db3c30057b883f3607afd00aa0bd582.png",
+      "cover": "./images/ps4/super-meat-boy-3d.webp",
       "coverLookup": "Super Meat Boy 3D",
       "created": 1798498412185,
       "source": "xbox-list",
@@ -14320,7 +14320,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0855/CUSA02327_00/IcUGpeZ8j0bhLo4qsY329DtWwl7G4Mqf.png",
+      "cover": "./images/ps4/super-mega-baseball-3.webp",
       "coverLookup": "Super Mega Baseball 3",
       "created": 1798498412184,
       "source": "xbox-list",
@@ -14341,7 +14341,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202304/2412/69e6c9a5417218449cf29ea4fc7b65e19f1b3a8dda0f627d.png",
+      "cover": "./images/ps4/super-mega-baseball-4.webp",
       "coverLookup": "Super Mega Baseball 4",
       "created": 1798498412184,
       "source": "xbox-list",
@@ -14403,7 +14403,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202604/0700/751ce25832d9fbeb66db2d6941d5e016bcf134e89f396c91.png",
+      "cover": "./images/ps4/tamashika.webp",
       "coverLookup": "Tamashika",
       "created": 1798498412181,
       "source": "xbox-list",
@@ -14444,7 +14444,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202605/1923/6c8ca07a28333cfbb26b7a705d00ba8d9c8a94cc176b4351.png",
+      "cover": "./images/ps4/tcg-card-shop-simulator.webp",
       "coverLookup": "TCG Card Shop Simulator",
       "created": 1798498412179,
       "source": "xbox-list",
@@ -14465,7 +14465,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202308/0312/aff71a0ced271048f5079b1fcf715bcb45110efc13e9704a.png",
+      "cover": "./images/ps4/tekken-8.webp",
       "coverLookup": "Tekken 8",
       "created": 1798498412178,
       "source": "xbox-list",
@@ -14526,7 +14526,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP4040/NPEB01270_00/rAxZ0CwYfBXJi9WEK5PANjkjUCyi36Io.png",
+      "cover": "./images/ps4/terraria.webp",
       "coverLookup": "Terraria",
       "created": 1798498412176,
       "source": "xbox-list",
@@ -14567,7 +14567,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202606/0300/31ac1513ba548042778157b2667b83aeadfc3321e65cba6c.png",
+      "cover": "./images/ps4/terrible-lizards.webp",
       "coverLookup": "Terrible Lizards",
       "created": 1798498412175,
       "source": "xbox-list",
@@ -14588,7 +14588,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202502/2515/ed6ddbde049f0d584a91e8a55720f780c1fee09fd73ad210.png",
+      "cover": "./images/ps4/the-alters.webp",
       "coverLookup": "The Alters",
       "created": 1798498412174,
       "source": "xbox-list",
@@ -14669,7 +14669,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA00745_00/mIJwjZ5MWHr16Cp4C1ZAohGEy4M5r0kC.png",
+      "cover": "./images/ps4/the-cave.webp",
       "coverLookup": "The Cave",
       "created": 1798498412171,
       "source": "xbox-list",
@@ -14711,7 +14711,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202305/2315/607d9ed1ac762c9de33ef73fd09b3431d0b96ef4985ac2fb.png",
+      "cover": "./images/ps4/the-crew-motorfest.webp",
       "coverLookup": "The Crew Motorfest",
       "created": 1798498412170,
       "source": "xbox-list",
@@ -14774,7 +14774,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202504/0320/dda6507cae2232eed3e7ab82a5a3acddd7dcf182458658d7.png",
+      "cover": "./images/ps4/the-elder-scrolls-iv-oblivion-remastered.webp",
       "coverLookup": "The Elder Scrolls IV: Oblivion Remastered",
       "created": 1798498412168,
       "source": "xbox-list",
@@ -14795,7 +14795,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202610/0517/945e2ee4fb4602b1e2625e740db7d9339aa1ef76e41f579e.png",
+      "cover": "./images/ps4/the-elder-scrolls-online-standard-edition.webp",
       "coverLookup": "The Elder Scrolls Online: Standard Edition",
       "created": 1798498412167,
       "source": "xbox-list",
@@ -14858,7 +14858,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202611/1705/e6438f5442f65647a46c2840f7503aabf4400bf41cdb3549.png",
+      "cover": "./images/ps4/the-first-descendant.webp",
       "coverLookup": "The First Descendant",
       "created": 1798498412164,
       "source": "xbox-list",
@@ -14919,7 +14919,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP1018/CUSA13509_00/twwKH7SXkRufTfzFO4uao4I7dEAwjdGG.png",
+      "cover": "./images/ps4/the-lego-movie-2-videogame.webp",
       "coverLookup": "The LEGO Movie 2 Videogame",
       "created": 1798498412163,
       "source": "xbox-list",
@@ -14940,7 +14940,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202303/3019/745a10e0cce7d70b2c5e87343e41f9a82402094d882ec9b3.png",
+      "cover": "./images/ps4/the-long-dark.webp",
       "coverLookup": "The Long Dark",
       "created": 1798498412162,
       "source": "xbox-list",
@@ -14961,7 +14961,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/cfn/11307DWVuREjDv3JnXusQxTjHIJHzhxx2_CUkUzQhzwYe5KUktTVe2_rFsnYYa1hMNlqHrWemXr0Nut__AF2KWPJp84uBZvf.png",
+      "cover": "./images/ps4/the-outer-worlds.webp",
       "coverLookup": "The Outer Worlds",
       "created": 1798498412161,
       "source": "xbox-list",
@@ -14982,7 +14982,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202510/1609/a4fda8e001ee32a4f11cba7bac0c5bbeefc7cd47947ccff6.png",
+      "cover": "./images/ps4/the-outer-worlds-2.webp",
       "coverLookup": "The Outer Worlds 2",
       "created": 1798498412161,
       "source": "xbox-list",
@@ -15003,7 +15003,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202208/3117/T8S5mhuuJH8h4tcQj8herpUO.png",
+      "cover": "./images/ps4/the-outer-worlds-spacer-s-choice-edition.webp",
       "coverLookup": "The Outer Worlds: Spacer's Choice Edition",
       "created": 1798498412160,
       "source": "xbox-list",
@@ -15045,7 +15045,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202507/1707/a48a7ca2ddfbcafefce0ccddf258c14bdd39050586121bbb.png",
+      "cover": "./images/ps4/the-rogue-prince-of-persia.webp",
       "coverLookup": "The Rogue Prince of Persia",
       "created": 1798498412159,
       "source": "xbox-list",
@@ -15107,7 +15107,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/The_Settlers_series_logo.png/960px-The_Settlers_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "cover": "./images/ps4/the-settlers-new-allies.webp",
       "coverLookup": "The Settlers: New Allies",
       "created": 1798498412157,
       "source": "xbox-list",
@@ -15128,7 +15128,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_Sims_series_logo.svg/960px-The_Sims_series_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "cover": "./images/ps4/the-sims-4-ea-play-edition.webp",
       "coverLookup": "The Sims 4 EA Play Edition",
       "created": 1798498412156,
       "source": "xbox-list",
@@ -15149,7 +15149,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202305/2421/14712498105d05ea2d9ad3cd4d66f55a83b66e9ce3b84bc2.png",
+      "cover": "./images/ps4/the-talos-principle-2.webp",
       "coverLookup": "The Talos Principle 2",
       "created": 1798498412155,
       "source": "xbox-list",
@@ -15170,7 +15170,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202411/1216/7deace46fe2a76f80bbc4edffc600b36556b873f4f688a9a.png",
+      "cover": "./images/ps4/the-thaumaturge.webp",
       "coverLookup": "The Thaumaturge",
       "created": 1798498412155,
       "source": "xbox-list",
@@ -15191,7 +15191,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP2026/CUSA04106_00/aC2C37pNRkCjusDFoDMH6BviPvK0QNGb.png",
+      "cover": "./images/ps4/the-walking-dead-a-new-frontier-the-complete-season-episodes-1-5.webp",
       "coverLookup": "The Walking Dead: A New Frontier - The Complete Season (Episodes 1- 5)",
       "created": 1798498412154,
       "source": "xbox-list",
@@ -15233,7 +15233,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP2026/CUSA04106_00/aC2C37pNRkCjusDFoDMH6BviPvK0QNGb.png",
+      "cover": "./images/ps4/the-walking-dead-season-two.webp",
       "coverLookup": "The Walking Dead: Season Two",
       "created": 1798498412153,
       "source": "xbox-list",
@@ -15275,7 +15275,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP2026/CUSA04106_00/aC2C37pNRkCjusDFoDMH6BviPvK0QNGb.png",
+      "cover": "./images/ps4/the-walking-dead-the-final-season-the-complete-season.webp",
       "coverLookup": "The Walking Dead: The Final Season - The Complete Season",
       "created": 1798498412152,
       "source": "xbox-list",
@@ -15296,7 +15296,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202609/1415/844e354e57b7f3cd82dcbc4e57e07dca827efdc1ff56f995.png",
+      "cover": "./images/ps4/thronefall.webp",
       "coverLookup": "Thronefall",
       "created": 1798498412150,
       "source": "xbox-list",
@@ -15317,7 +15317,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202511/1807/a32836748d65950b21f84465bdc271079cb5b5eebf8b3fe6.png",
+      "cover": "./images/ps4/tiny-bookshop.webp",
       "coverLookup": "Tiny Bookshop",
       "created": 1798498412149,
       "source": "xbox-list",
@@ -15338,7 +15338,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/CUSA04013_00/4bI5D3WvesQPmegKpGINAimOsS27D688.png",
+      "cover": "./images/ps4/titanfall-2.webp",
       "coverLookup": "Titanfall 2",
       "created": 1798498412148,
       "source": "xbox-list",
@@ -15359,7 +15359,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202503/3113/55a8c8e790a322fd43dcec8f51759754ae3530af35dd1163.png",
+      "cover": "./images/ps4/to-a-t.webp",
       "coverLookup": "to a T",
       "created": 1798498412148,
       "source": "xbox-list",
@@ -15420,7 +15420,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://upload.wikimedia.org/wikipedia/commons/9/98/Tom_Clancy_at_Burns_Library_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cover": "./images/ps4/tom-clancy-s-ghost-recon-wildlands.webp",
       "coverLookup": "Tom Clancy's Ghost Recon Wildlands",
       "created": 1798498412144,
       "source": "xbox-list",
@@ -15541,7 +15541,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/THPS_black_logo_2025.svg/960px-THPS_black_logo_2025.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "cover": "./images/ps4/tony-hawk-s-pro-skater-3-4.webp",
       "coverLookup": "Tony Hawk's Pro Skater 3 + 4",
       "created": 1798498412142,
       "source": "xbox-list",
@@ -15622,7 +15622,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202512/3118/d939bf2b18e53113bf2a1120a8747f15948ba576dc592223.png",
+      "cover": "./images/ps4/towerborne.webp",
       "coverLookup": "Towerborne",
       "created": 1798498412139,
       "source": "xbox-list",
@@ -15643,7 +15643,7 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA01210_00/twoRVtWGPDomk8Givyc9EPFVzUcctPZB.png",
+      "cover": "./images/ps4/trackmania-turbo.webp",
       "coverLookup": "Trackmania Turbo",
       "created": 1798498412139,
       "source": "xbox-list",
@@ -15664,7 +15664,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202307/0711/27ac88844950d1e5e66b15cf1d456db16ae714fac755d7e5.png",
+      "cover": "./images/ps4/trailmakers.webp",
       "coverLookup": "Trailmakers",
       "created": 1798498412138,
       "source": "xbox-list",
@@ -15685,7 +15685,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA09605_00/89wFizDq0QpsZEGEkj6ehtWi2LOUCnNr.png",
+      "cover": "./images/ps4/transference.webp",
       "coverLookup": "Transference",
       "created": 1798498412137,
       "source": "xbox-list",
@@ -15706,7 +15706,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202307/2710/1c5dddf0d4c21ee17b1595b02d4aaf03840a2df70ef80f63.png",
+      "cover": "./images/ps4/trepang2.webp",
       "coverLookup": "Trepang2",
       "created": 1798498412137,
       "source": "xbox-list",
@@ -15727,7 +15727,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA00230_00/k3FFSv5iZlwPm1YO84ZXFY5ri9lZytzt.jpg",
+      "cover": "./images/ps4/trials-fusion.webp",
       "coverLookup": "Trials Fusion",
       "created": 1798498412136,
       "source": "xbox-list",
@@ -15748,7 +15748,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/img/cfn/11307fTF3LVmw1quu0Hr-BCfyifEb25YA1QsSlVOcKOKmaAM2kJAtBEfbf7W64-znIcXIx1mlJkoidgtyAGefx_G1vMaFfTh.png",
+      "cover": "./images/ps4/trials-of-mana.webp",
       "coverLookup": "TRIALS of MANA",
       "created": 1798498412135,
       "source": "xbox-list",
@@ -15769,7 +15769,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA04206_00/Gb1ELEM3Wsse5XRI1viV3ilp2DvtIH5P.png",
+      "cover": "./images/ps4/trials-of-the-blood-dragon.webp",
       "coverLookup": "Trials of the Blood Dragon",
       "created": 1798498412135,
       "source": "xbox-list",
@@ -15790,7 +15790,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA09435_00/zNGV2A9u9k5tO71TUJwOJdpuQAny5PL5.png",
+      "cover": "./images/ps4/trials-rising.webp",
       "coverLookup": "Trials Rising",
       "created": 1798498412134,
       "source": "xbox-list",
@@ -15811,7 +15811,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202206/0301/KSalsBYWb0IuDrdD1SbptAd6.png",
+      "cover": "./images/ps4/tunic.webp",
       "coverLookup": "TUNIC",
       "created": 1798498412134,
       "source": "xbox-list",
@@ -15832,7 +15832,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202309/0421/418704276d35ce02e8cb532c6ca3826cf866ad2ec66c0b17.png",
+      "cover": "./images/ps4/ufc-5.webp",
       "coverLookup": "UFC 5",
       "created": 1798498412132,
       "source": "xbox-list",
@@ -15853,7 +15853,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202508/2018/f6d46379982c5e5a756c324c26984f51ea16fcd7216afa91.png",
+      "cover": "./images/ps4/ultimate-sheep-raccoon.webp",
       "coverLookup": "Ultimate Sheep Raccoon",
       "created": 1798498412132,
       "source": "xbox-list",
@@ -15874,7 +15874,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202404/2409/3c1a52a8c2497b76cbd89813c9f8f0abe5d224a23fbc29ad.png",
+      "cover": "./images/ps4/undisputed.webp",
       "coverLookup": "Undisputed",
       "created": 1798498412131,
       "source": "xbox-list",
@@ -15895,7 +15895,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202309/1415/d664b3a660165397e3b1890fc79ade6c2338e9812b2ab420.png",
+      "cover": "./images/ps4/uno.webp",
       "coverLookup": "UNO",
       "created": 1798498412131,
       "source": "xbox-list",
@@ -15916,7 +15916,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0001/CUSA00479_00/Jc4MD22HFKwN6IZYsjbFZQ0CrfGBxvmM.png",
+      "cover": "./images/ps4/valiant-hearts-the-great-war.webp",
       "coverLookup": "Valiant Hearts: The Great War",
       "created": 1798498412129,
       "source": "xbox-list",
@@ -15958,7 +15958,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202508/1815/96fbe904b245c74b7cbd85f2ed33c1b3d2e60186ce56b51a.png",
+      "cover": "./images/ps4/valor-mortis.webp",
       "coverLookup": "Valor Mortis",
       "created": 1798498412128,
       "source": "xbox-list",
@@ -15979,7 +15979,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202511/1214/21d4fd1b458e7a7f25eba07557e18302828f39264c2bc29b.png",
+      "cover": "./images/ps4/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors.webp",
       "coverLookup": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
       "created": 1798498412127,
       "source": "xbox-list",
@@ -16000,7 +16000,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202404/1109/a331284fd9dc56ec526e49afd7ee41d7aafa697e947816cf.png",
+      "cover": "./images/ps4/vampire-survivors.webp",
       "coverLookup": "Vampire Survivors",
       "created": 1798498412126,
       "source": "xbox-list",
@@ -16041,7 +16041,7 @@
         "#XboxGame"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202507/1715/83d83e15a700c1d019e9fcb7ea76094bb551dc63cc3dcc47.png",
+      "cover": "./images/ps4/virtua-fighter-5-r-e-v-o-world-stage.webp",
       "coverLookup": "Virtua Fighter 5 R.E.V.O. World Stage",
       "created": 1798498412125,
       "source": "xbox-list",
@@ -16083,7 +16083,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/PI%C3%91ATA.jpg/960px-PI%C3%91ATA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "cover": "./images/ps4/viva-piñata.webp",
       "coverLookup": "Viva Piñata",
       "created": 1798498412124,
       "source": "xbox-list",
@@ -16144,7 +16144,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202601/2719/2e8b1af20f60228722a8eb34ed13e626240b140105e07c44.png",
+      "cover": "./images/ps4/voidtrain.webp",
       "coverLookup": "Voidtrain",
       "created": 1798498412122,
       "source": "xbox-list",
@@ -16165,7 +16165,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Keno_mini_wargame.jpg/960px-Keno_mini_wargame.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "cover": "./images/ps4/warhammer-40-000-darktide.webp",
       "coverLookup": "Warhammer 40,000: Darktide",
       "created": 1798498412120,
       "source": "xbox-list",
@@ -16186,7 +16186,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Keno_mini_wargame.jpg/960px-Keno_mini_wargame.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "cover": "./images/ps4/warhammer-40-000-rogue-trader.webp",
       "coverLookup": "Warhammer 40,000: Rogue Trader",
       "created": 1798498412122,
       "source": "xbox-list",
@@ -16207,7 +16207,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Keno_mini_wargame.jpg/960px-Keno_mini_wargame.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "cover": "./images/ps4/warhammer-40-000-space-marine-2.webp",
       "coverLookup": "Warhammer 40,000: Space Marine 2",
       "created": 1798498412121,
       "source": "xbox-list",
@@ -16228,7 +16228,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202601/1916/8faaaa6f62dd1bf493c5d4cef9f62484aaa9c4866220d645.png",
+      "cover": "./images/ps4/warhammer-survivors.webp",
       "coverLookup": "Warhammer Survivors",
       "created": 1798498412120,
       "source": "xbox-list",
@@ -16269,7 +16269,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202612/1609/cda35b6860ce3abc691bb2d891364b3044491de690516c9d.png",
+      "cover": "./images/ps4/war-thunder.webp",
       "coverLookup": "War Thunder",
       "created": 1798498412121,
       "source": "xbox-list",
@@ -16350,7 +16350,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0290/CUSA09424_00/nowelNngRrv3TzuFDNIpM6R8NCBeUc4i.png",
+      "cover": "./images/ps4/we-happy-few.webp",
       "coverLookup": "We Happy Few",
       "created": 1798498412115,
       "source": "xbox-list",
@@ -16391,7 +16391,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202403/1303/721971295a402d9ea4d12bf6eff7f86ddbc857fabd9a281d.png",
+      "cover": "./images/ps4/wheel-of-fortune.webp",
       "coverLookup": "Wheel Of Fortune",
       "created": 1798498412114,
       "source": "xbox-list",
@@ -16433,7 +16433,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202612/2513/7144ac16b1d7fb2114185bb3a7450d7ecafd8c51863d8ad4.png",
+      "cover": "./images/ps4/where-winds-meet.webp",
       "coverLookup": "Where Winds Meet",
       "created": 1798498412113,
       "source": "xbox-list",
@@ -16495,7 +16495,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202212/0810/iCrnQDLqgGBSnHkTFbOzQX2Q.png",
+      "cover": "./images/ps4/wobbly-life.webp",
       "coverLookup": "Wobbly Life",
       "created": 1798498412110,
       "source": "xbox-list",
@@ -16536,7 +16536,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://upload.wikimedia.org/wikipedia/commons/5/58/New_Colossus_manuscript_Lazarus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "cover": "./images/ps4/wolfenstein-ii-the-new-colossus.webp",
       "coverLookup": "Wolfenstein II: The New Colossus",
       "created": 1798498412109,
       "source": "xbox-list",
@@ -16617,7 +16617,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202612/2306/14ac7586c30ec722fbbe28bf009e1b671f984e15a3371c3b.png",
+      "cover": "./images/ps4/world-of-tanks-heat.webp",
       "coverLookup": "World of Tanks: HEAT",
       "created": 1798498412106,
       "source": "xbox-list",
@@ -16638,7 +16638,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202611/2715/ed54c35b247b68052bf74152668c84b273829ae0ce9537e9.png",
+      "cover": "./images/ps4/world-of-tanks-modern-armor.webp",
       "coverLookup": "World of Tanks Modern Armor",
       "created": 1798498412106,
       "source": "xbox-list",
@@ -16720,7 +16720,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202612/0809/91320387057386e1499206d4dd11a346bb277d1bd578aed9.png",
+      "cover": "./images/ps4/wuthering-waves.webp",
       "coverLookup": "Wuthering Waves",
       "created": 1798498412104,
       "source": "xbox-list",
@@ -16741,7 +16741,7 @@
         "#XboxGame"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202511/2716/b070c4c37367f22fc5537985bb00a46d98dee29a32e40534.png",
+      "cover": "./images/ps4/wwe-2k26.webp",
       "coverLookup": "WWE 2K26",
       "created": 1798498412103,
       "source": "xbox-list",
@@ -16782,7 +16782,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d2/Zenless_Zone_Zero_curved_box_logo.svg/960px-Zenless_Zone_Zero_curved_box_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "cover": "./images/ps4/zenless-zone-zero.webp",
       "coverLookup": "Zenless Zone Zero",
       "created": 1798498412102,
       "source": "xbox-list",
@@ -16824,7 +16824,7 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": "https://vulcan.dl.playstation.net/img/cfn/11307eUXuW4ondXgY9xQe5urhFnZjZDkB0Q1rii8LJxXXLh0VUTBKuSShB2YRKf8R1NEEbbLO5tMrcFsVjEivWN3agEm4j69.png",
+      "cover": "./images/ps4/zombie-army-4-dead-war.webp",
       "coverLookup": "Zombie Army 4: Dead War",
       "created": 1798498412101,
       "source": "xbox-list",
@@ -16865,7 +16865,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://apollo2.dl.playstation.net/cdn/EP0006/NPEB00958_00/DmvLib5FBmws6j3BASHPAZrpksBwqE8v.png",
+      "cover": "./images/ps4/zuma.webp",
       "coverLookup": "Zuma",
       "created": 1798498412100,
       "source": "xbox-list",
