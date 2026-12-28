@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:05:01.465Z",
+  "updatedAt": "2026-12-28T23:08:30.514Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2294,7 +2294,9 @@
       "id": "list:2",
       "name": "A Way Out",
       "platform": "PS4 / Xbox",
-      "genre": "خانوادگی و پلتفرمر",
+      "genre": "پلتفرمر، خانوادگی و مهمانی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -2304,13 +2306,8 @@
         "#XboxGame"
       ],
       "description": "ماجرایی دونفره و داستان‌محور؛ دو بازیکن باید با همکاری و هماهنگی مسیر فرار و ادامه داستان را پیش ببرند.",
-      "cover": null,
-      "created": 1799999999999,
-      "source": "user-list",
-      "coverLookup": "A Way Out",
-      "year": "",
-      "players": "",
-      "xboxListed": true
+      "cover": "./images/a-way-out-1798499309924.jpg",
+      "created": 1799999999999
     },
     {
       "id": "list:20",
