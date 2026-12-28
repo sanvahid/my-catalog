@@ -14,11 +14,33 @@ main{max-width:1100px;margin:auto;padding:0 14px 40px}
 input,select,textarea,button{font:inherit}input,select,textarea{width:100%;background:#0d1526;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:11px;outline:none}
 input:focus,select:focus,textarea:focus{border-color:var(--accent)}
 button{border:0;border-radius:10px;padding:11px 14px;background:var(--accent);color:#071326;font-weight:bold;cursor:pointer}
-button.secondary{background:var(--panel2);color:var(--txt);border:1px solid var(--line)}
+button.secondary{background:var(--panel2);color:var(--txt);border:1px solid var(--line)}button.active-view{border-color:var(--accent);background:#243957;color:#fff}
 button.danger{background:#542633;color:#ffdce0;border:1px solid #85404c}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;align-items:center}
+.control-pair{display:flex;align-items:stretch;gap:8px}
+.control-pair button{flex:1;min-width:0;white-space:nowrap}
+.view-pair{flex:0 0 220px}
+.backup-pair{grid-column:1/-1;width:min(100%,360px)}
+.view-pair button{height:40px}
+@media(max-width:600px){
+ .toolbar{grid-template-columns:1fr}
+ .toolbar #addBtn,.toolbar .backup-pair{grid-column:1/-1}
+ .backup-pair{width:100%}
+ .view-pair{flex:1 1 100%;width:100%}
+ .view-pair button{height:42px}
+}
 .filters select{width:auto;min-width:125px}.filters label{font-size:12px;color:var(--muted);display:flex;gap:7px;align-items:center}
-#size{width:115px;padding:0}
+#size{width:115px;padding:0;accent-color:var(--accent)}
+#size:disabled{opacity:.35;cursor:not-allowed;filter:grayscale(1)}
+.size-control.is-disabled{opacity:.45}
+.search-wrap{position:relative;min-width:0}.search-wrap input{padding-left:42px}
+#clearSearch{position:absolute;left:7px;top:50%;transform:translateY(-50%);width:30px;height:30px;padding:0;border-radius:8px;background:#26344c;color:#fff;display:none;align-items:center;justify-content:center;font-size:19px;line-height:1}
+#clearSearch.visible{display:flex}
+#scrollTopBtn{position:fixed;left:18px;bottom:20px;z-index:20;width:46px;height:46px;padding:0;border-radius:50%;box-shadow:0 5px 20px #0008;font-size:21px}
+#loadingOverlay{position:fixed;inset:0;z-index:1000;background:#080e1bd9;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;backdrop-filter:blur(4px)}
+#loadingOverlay.hidden{display:none}.loader-ring{width:48px;height:48px;border:4px solid #40516d;border-top-color:var(--accent);border-radius:50%;animation:pgspin .8s linear infinite}
+#loadingOverlay span{font-size:13px;color:#e5edff}@keyframes pgspin{to{transform:rotate(360deg)}}
+
 #count{color:var(--muted);font-size:12px;margin:10px 2px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--cardw,155px),1fr));gap:13px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0}
@@ -45,24 +67,26 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 </style>
 </head>
 <body>
+<div id="loadingOverlay" role="status" aria-live="polite"><div class="loader-ring"></div><span id="loadingText">در حال بارگذاری کاتالوگ…</span></div>
+<button id="scrollTopBtn" type="button" title="رفتن به بالای صفحه" aria-label="رفتن به بالای صفحه">↑</button>
 <header><div class="brandhead"><h1>🎮 کاتالوگ بازی‌های فروشگاه پلات گیم</h1><p>انتخاب و مشاهده بازی‌های فروشگاه</p><div class="store-contact"><a class="contact-link" id="phoneLink" href="tel:"><span>☎</span><span id="phoneText">ثبت شماره تماس</span></a><a class="contact-link" id="emailLink" href="mailto:"><span>✉</span><span id="emailText">ثبت ایمیل</span></a><div class="contact-address"><span>📍</span><span id="addressText">آدرس فروشگاه ثبت نشده</span></div><button type="button" class="contact-edit admin-only" id="editStoreInfo">✎ ویرایش اطلاعات</button><button type="button" class="secondary" id="githubLoginBtn">ورود مدیریت با GitHub</button><button type="button" class="secondary admin-only" id="githubLogoutBtn">خروج مدیریت</button><span class="admin-only" id="adminStatus">حالت مدیریت فعال است</span></div></div></header>
 <main>
 <section class="toolbar">
-<input id="search" placeholder="جست‌وجوی نام بازی، ژانر یا هشتگ…">
+<div class="search-wrap"><input id="search" placeholder="جست‌وجوی نام بازی، ژانر یا هشتگ…" autocomplete="off"><button type="button" id="clearSearch" aria-label="پاک‌کردن جست‌وجو" title="پاک‌کردن جست‌وجو">×</button></div>
 <button class="admin-only" id="addBtn">＋ افزودن بازی</button>
 <button class="secondary admin-only" id="loadAllBtn">🖼 دریافت عکس کاورها (PS4 و PS5)</button>
-<button class="secondary admin-only" id="backupBtn">پشتیبان</button>
+<div class="admin-only control-pair backup-pair"><button class="secondary" id="backupBtn">پشتیبان‌گیری</button><input id="importFile" type="file" accept="application/json" hidden><button class="secondary" id="importBtn">بازیابی پشتیبان</button></div>
 </section>
 <div class="filters">
 <select id="sort"><option value="new">جدیدترین اضافه‌شده</option><option value="az">نام انگلیسی: A تا Z</option><option value="za">نام انگلیسی: Z تا A</option><option value="sizeAsc">حجم: کم به زیاد</option><option value="sizeDesc">حجم: زیاد به کم</option></select>
 <select id="platformFilter"><option value="">همه پلتفرم‌ها</option><option value="PS5">PS5</option><option value="PS4">PS4</option><option value="PS4PS5">PS4 و PS5</option><option value="Xbox">Xbox</option></select>
 <select id="genreFilter"><option value="">همه ژانرها</option></select>
 <select id="coopFilter"><option value="">همه حالت‌های بازی</option><option value="1">فقط یک نفره</option><option value="2">فقط دو نفره آفلاین</option></select>
-<button class="secondary" id="resetFiltersBtn">↺ پاک‌کردن فیلترها</button><button class="secondary" id="gridBtn">▦ شبکه‌ای</button><button class="secondary" id="listBtn">☰ فهرستی</button>
-<label>اندازه کاور <input id="size" type="range" min="110" max="260" value="155"></label>
-<label class="admin-only"><input id="importFile" type="file" accept="application/json" hidden> <button class="secondary" id="importBtn">بازیابی پشتیبان</button></label>
+<button class="secondary" id="resetFiltersBtn">↺ پاک‌کردن فیلترها</button><div class="control-pair view-pair"><button class="secondary" id="gridBtn">▦ شبکه‌ای</button><button class="secondary" id="listBtn">☰ فهرستی</button></div>
+<label class="size-control" id="sizeControl">اندازه کاور <input id="size" type="range" min="110" max="260" value="155" disabled></label>
+
 </div>
-<div id="loadStatus" class="note">فهرست بازی‌ها آماده است.</div><div id="syncStatus" class="note admin-only" aria-live="polite"></div><div id="count"></div><section id="catalog" class="grid"></section>
+<div id="loadStatus" class="note">فهرست بازی‌های PS4 و PS5 آماده است.</div><div id="syncStatus" class="note admin-only" aria-live="polite"></div><div id="count"></div><section id="catalog" class="grid"></section>
 <p class="note">برای هر بازی می‌توانی حجم را به گیگابایت وارد کنی و فهرست را بر اساس حجم مرتب کنی. از فیلتر پلتفرم می‌توانی بازی‌های PS4 و PS5 را جداگانه ببینی. فیلتر دونفره فقط بازی‌هایی را نشان می‌دهد که دو نفر می‌توانند آفلاین روی یک دستگاه بازی کنند؛ بازی آنلاین در این فهرست حساب نمی‌شود. حجم بازی‌های قبلی خالی است و هر زمان خواستی با ویرایش بازی واردش کن. بازی‌های PS4 و PS5 فهرست شما اضافه شده‌اند؛ موارد تکراری یکی شده و در صورت وجود چند حجم، حجم بزرگ‌تر ثبت شده است. کاورها ابتدا از فروشگاه رسمی پلی‌استیشن یا ایکس‌باکس و در صورت پیدا نشدن از ویکی‌پدیا دریافت می‌شوند؛ برای دریافت اولیه اینترنت لازم است. دکمه «گیم‌پلی بازی» هم جست‌وجوی گوگل را با نام انگلیسی بازی باز می‌کند.</p>
 </main>
 
@@ -168,7 +192,17 @@ async function loadRemoteCatalog(){
  try{
   const data=await apiCall('/api/catalog',{method:'GET'});
   if(!Array.isArray(data.games))return false;
-  await replaceAllGames(data.games);
+  // Keep locally-added entries as well as the remote catalog. Remote values win
+  // on matching IDs, while missing local entries (including PS5-only titles) survive.
+  const localGames=await allGames();
+  const merged=new Map(localGames.map(g=>[String(g.id),g]));
+  for(const remote of data.games){
+   const key=String(remote.id),local=merged.get(key)||{};
+   merged.set(key,{...local,...remote,cover:remote.cover||local.cover||null,
+    genre:remote.genre||local.genre||'',description:remote.description||local.description||'',
+    tags:(Array.isArray(remote.tags)&&remote.tags.length)?remote.tags:(local.tags||[])});
+  }
+  await replaceAllGames([...merged.values()]);
   const c=data.contact||{};
   localStorage.setItem('platgame_phone',c.phone||'');
   localStorage.setItem('platgame_address',c.address||'');
@@ -404,13 +438,13 @@ async function render(){
   games=games.filter(g=>{const raw=String(g.platform||'').toUpperCase();const plats=raw.split(/\s*\/\s*|,|،|\s+AND\s+/).map(x=>x.trim()).filter(Boolean);const has4=plats.some(x=>x==='PS4')||/\bPS4\b/.test(raw);const has5=plats.some(x=>x==='PS5')||/\bPS5\b/.test(raw);const hasXbox=/XBOX/.test(raw);const platformMatch=!platform||(platform==='PS4PS5'?(has4||has5):platform==='Xbox'?hasXbox:platform==='PS4'?has4:platform==='PS5'?has5:false);return [g.name,g.genre,g.platform,g.description,...(g.tags||[])].join(' ').toLocaleLowerCase('fa').includes(q)&&(!genre||canonicalGenres(g.genre).includes(genre))&&platformMatch&&(!coop||Number(g.players||1)===Number(coop));});
  let sort=$('sort').value; games.sort((a,b)=>{if(sort==='az')return a.name.localeCompare(b.name,'en',{numeric:true,sensitivity:'base'});if(sort==='za')return b.name.localeCompare(a.name,'en',{numeric:true,sensitivity:'base'});if(sort==='sizeAsc'||sort==='sizeDesc'){let av=Number(a.volumeGB),bv=Number(b.volumeGB),am=Number.isFinite(av)&&av>0,bm=Number.isFinite(bv)&&bv>0;if(!am&&!bm)return a.name.localeCompare(b.name,'fa');if(!am)return 1;if(!bm)return -1;return sort==='sizeAsc'?av-bv:bv-av;}return (Number(b.created)||0)-(Number(a.created)||0);});
  $('count').textContent=`${games.length} بازی`;
- let root=$('catalog');root.className=currentView;
+ let root=$('catalog');root.className=currentView;syncViewControls();
  root.innerHTML=games.length?games.map(g=>`<article class="card">
  ${g.cover?`<img class="cover" src="${g.cover}" alt="${esc(g.name)}" data-view="${g.id}">`:`<div class="placeholder">🎮</div>`}
  <div class="info"><div class="name">${esc(g.name)}</div><div class="meta">${esc(g.platform)}${g.genre?' · '+esc(canonicalGenres(g.genre).join('، ')):''}${g.year?' · '+esc(g.year):''}${' · '+(Number(g.players)===2?'دو نفره آفلاین':'یک نفره')}${Number(g.volumeGB)>0?' · حجم '+esc(g.volumeGB)+' گیگابایت':''}</div>
  ${g.description?`<div class="meta">${esc(g.description)}</div>`:''}
  <div class="tags">${(g.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
- <div class="actions">${isAdmin?`<button class="secondary" data-edit="${g.id}">ویرایش</button><button class="danger" data-del="${g.id}">حذف</button>`:''}<button class="report-btn" data-report="${g.id}">گزارش اشتباه اطلاعات</button><button class="secondary" data-gameplay="${g.id}">▶ گیم‌پلی بازی</button>${isAdmin&&!g.cover?`<button class="secondary" data-google="${g.id}">جست‌وجوی کاور در گوگل</button>`:''}${g.storeUrl?`<button class="secondary" data-store="${g.id}">فروشگاه</button>`:''}</div></div></article>`).join(''):'<div class="empty">هنوز بازی‌ای اضافه نکرده‌ای.<br>از «افزودن بازی» شروع کن.</div>';
+ <div class="actions">${isAdmin?`<button class="secondary" data-edit="${g.id}">ویرایش</button><button class="danger" data-del="${g.id}">حذف</button>`:''}${!isAdmin?`<button class="report-btn" data-report="${g.id}">گزارش اشتباه اطلاعات</button>`:''}<button class="secondary" data-gameplay="${g.id}">▶ گیم‌پلی بازی</button>${isAdmin&&!g.cover?`<button class="secondary" data-google="${g.id}">جست‌وجوی کاور در گوگل</button>`:''}${g.storeUrl?`<button class="secondary" data-store="${g.id}">فروشگاه</button>`:''}</div></div></article>`).join(''):'<div class="empty">هنوز بازی‌ای اضافه نکرده‌ای.<br>از «افزودن بازی» شروع کن.</div>';
  root.querySelectorAll('[data-view]').forEach(el=>el.onclick=()=>{let g=games.find(x=>x.id===el.dataset.view);$('viewerImg').src=g.cover;$('viewerName').textContent=g.name;$('viewer').showModal()});
  root.querySelectorAll('[data-edit]').forEach(el=>el.onclick=()=>editGame(games.find(x=>x.id===el.dataset.edit)));
  root.querySelectorAll('[data-del]').forEach(el=>el.onclick=async()=>{let g=games.find(x=>x.id===el.dataset.del);if(confirm(`بازی «${g.name}» حذف شود؟`)){await deleteGame(g.id);await render();try{await persistRemoteCatalog()}catch(err){alert('ذخیره حذف در GitHub انجام نشد: '+err.message)}}});
@@ -554,9 +588,13 @@ $('gameForm').onsubmit=async e=>{
  finally{submitBtn.disabled=false;}
 };
 $('resetFiltersBtn').onclick=()=>{$('sort').value='new';$('platformFilter').value='';$('genreFilter').value='';$('coopFilter').value='';render()};
-$('search').oninput=render;$('sort').onchange=render;$('genreFilter').onchange=render;$('platformFilter').onchange=render;$('coopFilter').onchange=render;
-$('gridBtn').onclick=()=>{currentView='grid';render()};$('listBtn').onclick=()=>{currentView='list';render()};
+$('search').oninput=()=>{ $('clearSearch').classList.toggle('visible',!!$('search').value);render();};
+$('clearSearch').onclick=()=>{$('search').value='';$('clearSearch').classList.remove('visible');render();$('search').focus();};
+$('sort').onchange=render;$('genreFilter').onchange=render;$('platformFilter').onchange=render;$('coopFilter').onchange=render;
+function syncViewControls(){const grid=currentView==='grid';$('size').disabled=!grid;$('sizeControl').classList.toggle('is-disabled',!grid);$('gridBtn').classList.toggle('active-view',grid);$('listBtn').classList.toggle('active-view',!grid);}
+$('gridBtn').onclick=()=>{currentView='grid';syncViewControls();render()};$('listBtn').onclick=()=>{currentView='list';syncViewControls();render()};
 $('size').oninput=e=>document.documentElement.style.setProperty('--cardw',e.target.value+'px');
+$('scrollTopBtn').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
 $('closeViewer').onclick=()=>$('viewer').close();
 // Full backup: all game records (including embedded cover images), app contact data and current UI settings.
 function getBackupSettings(){return {currentView,sort:$('sort').value,platformFilter:$('platformFilter').value,genreFilter:$('genreFilter').value,coopFilter:$('coopFilter').value,search:$('search').value,cardWidth:$('size').value};}
@@ -565,7 +603,7 @@ function applyBackupSettings(settings={}){
  for(const [key,id,allowed] of [['sort','sort',['new','az','za','sizeAsc','sizeDesc']],['platformFilter','platformFilter',null],['genreFilter','genreFilter',null],['coopFilter','coopFilter',['','1','2']]]){
   if(settings[key]!==undefined && (!allowed||allowed.includes(String(settings[key]))))$(id).value=String(settings[key]);
  }
- if(settings.search!==undefined)$('search').value=String(settings.search);
+ if(settings.search!==undefined){$('search').value=String(settings.search);$('clearSearch').classList.toggle('visible',!!$('search').value);}
  if(settings.cardWidth!==undefined){const w=Math.max(110,Math.min(260,Number(settings.cardWidth)||155));$('size').value=String(w);document.documentElement.style.setProperty('--cardw',w+'px');}
 }
 function replaceAllGames(games){return new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readwrite'),os=tx.objectStore(STORE);os.clear();for(const game of games)os.put(game);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||new Error('تراکنش لغو شد'));});}
@@ -615,18 +653,30 @@ $('importFile').onchange=async e=>{
 };
 
 async function initializePlatGame(){
- await openDB();await seedCatalog();await seedPS5Catalog();await migrateCoop();
- consumeAuthFragment();await refreshAdmin();
- const loaded=await loadRemoteCatalog();
- // Merge the embedded Xbox catalog after remote loading so Xbox records are restored and retained.
+ const loading=$('loadingOverlay');if(loading)loading.classList.remove('hidden');
+ await openDB();
+ await seedCatalog();
+ await migrateCoop();
+ consumeAuthFragment();
+ await refreshAdmin();
+ // Load cloud data first, then re-apply the embedded PS5-only list.
+ // This prevents a cloud catalog from wiping the PS5 titles during startup.
+ await loadRemoteCatalog();
+ await seedPS5Catalog();
  await seedXboxCatalog();
  const current=await allGames(),supported=[];
- for(const game of current){const platform=normalizePlatformText(game.platform);if(!platform)continue;game.platform=platform;supported.push(game);}
+ for(const game of current){
+  const platform=normalizePlatformText(game.platform);
+  if(!platform)continue;
+  game.platform=platform;
+  supported.push(game);
+ }
  await replaceAllGames(supported);
  if(isAdmin){try{await persistRemoteCatalog()}catch(err){console.warn('Initial GitHub sync:',err.message)}}
  await render();
+ if(loading)loading.classList.add('hidden');
 }
-initializePlatGame().catch(err=>{console.error(err);alert('بارگذاری کاتالوگ ناموفق بود. اتصال اینترنت یا ذخیره‌سازی مرورگر را بررسی کن.')});
+initializePlatGame().catch(err=>{console.error(err);const loading=$('loadingOverlay');if(loading){loading.querySelector('.loader-ring')?.remove();$('loadingText').textContent='بارگذاری ناموفق بود؛ صفحه را تازه‌سازی کن.';}alert('بارگذاری کاتالوگ ناموفق بود. اتصال اینترنت یا ذخیره‌سازی مرورگر را بررسی کن.')});
 
 </script>
 </body></html>
