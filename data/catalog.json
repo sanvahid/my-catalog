@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:26:36.012Z",
+  "updatedAt": "2026-12-28T23:28:32.339Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4288,7 +4288,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202612/1010/61681b0cacd2bd9c12339a6d90a0f870e1e97cce09b7c5b7.png",
+      "cover": "./images/ps4/007-first-light.webp",
       "coverLookup": "007 First Light",
       "created": 1798498412551,
       "source": "xbox-list",
@@ -4329,7 +4329,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202502/1023/857950e3d659c14025f00df668cc9d853edaa3e0ae592e94.png",
+      "cover": "./images/ps4/abiotic-factor.webp",
       "coverLookup": "Abiotic Factor",
       "created": 1798498412549,
       "source": "xbox-list",
@@ -4350,7 +4350,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202510/1316/8d3bfb88ab72525a9084ed3ce6d4a8e5527b58491a4bd251.png",
+      "cover": "./images/ps4/absolum.webp",
       "coverLookup": "Absolum",
       "created": 1798498412548,
       "source": "xbox-list",
@@ -4371,7 +4371,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202604/2915/48c1f74a883f8c46eb4cd8987cc833a983edcbf6ba06c2ee.png",
+      "cover": "./images/ps4/abyssus.webp",
       "coverLookup": "Abyssus",
       "created": 1798498412547,
       "source": "xbox-list",
@@ -4392,7 +4392,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202605/0322/3a40f65dbc1a3345a320571d954e32a726cce83803927b95.png",
+      "cover": "./images/ps4/aerial-knight-s-dropshot.webp",
       "coverLookup": "Aerial_Knight's DropShot",
       "created": 1798498412546,
       "source": "xbox-list",
@@ -4413,7 +4413,7 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "https://vulcan.dl.playstation.net/ap/rnd/202509/1212/e77b5f337e2d89e928199ab04f4803a3d016a3dab2c57ea3.png",
+      "cover": "./images/ps4/a-game-about-digging-a-hole.webp",
       "coverLookup": "A Game About Digging A Hole",
       "created": 1798498412550,
       "source": "xbox-list",
@@ -16894,7 +16894,7 @@
     }
   ],
   "contact": {
-    "phone": "",
+    "phone": "09393860106",
     "address": "",
     "email": ""
   }
