@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:08:25.739Z",
+  "updatedAt": "2026-12-29T00:15:16.862Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4098,7 +4098,9 @@
       "id": "list:8",
       "name": "Angry Birds Star Wars",
       "platform": "PS4",
-      "genre": "خانوادگی و پلتفرمر",
+      "genre": "پلتفرمر، خانوادگی و مهمانی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -4106,13 +4108,8 @@
         "#PlayStation"
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
-      "cover": null,
-      "created": 1799999999993,
-      "source": "user-list",
-      "coverLookup": "Angry Birds Star Wars",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/angry-birds-star-wars.webp",
+      "created": 1799999999993
     },
     {
       "id": "list:80",
