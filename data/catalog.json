@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:12:47.427Z",
+  "updatedAt": "2026-12-29T14:13:10.159Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4746,8 +4746,9 @@
       "id": "ps5:clair_obscur_expedition_33",
       "name": "Clair Obscur Expedition 33",
       "platform": "PS5",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
       "volumeGB": 41.1,
+      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -4755,12 +4756,8 @@
         "#PlayStation5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "coverLookup": "Clair Obscur Expedition 33",
-      "created": 1798502282551,
-      "source": "ps5-list",
-      "players": 1,
-      "coop": ""
+      "cover": "./images/ps4/clair-obscur-expedition-33.webp",
+      "created": 1798502282551
     },
     {
       "id": "ps5:crimson_desert",
