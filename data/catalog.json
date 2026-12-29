@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:27:19.916Z",
+  "updatedAt": "2026-12-29T13:27:48.883Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4449,7 +4449,9 @@
       "id": "list:97",
       "name": "Injustice 2: Legendary Edition",
       "platform": "PS4",
-      "genre": "اکشن و مبارزه‌ای",
+      "genre": "اکشن، مبارزه‌ای",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#اکشن",
         "#مبارزه‌ای",
@@ -4457,13 +4459,8 @@
         "#PlayStation"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": null,
-      "created": 1799999999904,
-      "source": "user-list",
-      "coverLookup": "Injustice 2: Legendary Edition",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/injustice-2-legendary-edition.webp",
+      "created": 1799999999904
     },
     {
       "id": "list:98",
