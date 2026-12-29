@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:33:44.838Z",
+  "updatedAt": "2026-12-29T13:36:40.167Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -437,9 +437,9 @@
       "id": "list:116",
       "name": "Mafia: Definitive Edition",
       "platform": "PS4 / Xbox",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": null,
-      "players": 1,
+      "players": "",
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -450,15 +450,20 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/mafia-definitive-edition.webp",
-      "created": 1799999999885
+      "created": 1799999999885,
+      "coop": "",
+      "source": "user-list",
+      "coverLookup": "Mafia: Definitive Edition",
+      "year": "",
+      "xboxListed": true
     },
     {
       "id": "list:117",
       "name": "Mafia II: Definitive Edition",
       "platform": "PS4 / Xbox",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": null,
-      "players": 1,
+      "players": "",
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -469,7 +474,12 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/mafia-ii-definitive-edition.webp",
-      "created": 1799999999884
+      "created": 1799999999884,
+      "coop": "",
+      "source": "user-list",
+      "coverLookup": "Mafia II: Definitive Edition",
+      "year": "",
+      "xboxListed": true
     },
     {
       "id": "list:118",
@@ -498,9 +508,9 @@
       "id": "list:119",
       "name": "Marvel’s Avengers",
       "platform": "PS4",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": null,
-      "players": 1,
+      "players": "",
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -509,7 +519,11 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/marvel-s-avengers.webp",
-      "created": 1799999999882
+      "created": 1799999999882,
+      "coop": "",
+      "source": "user-list",
+      "coverLookup": "Marvel’s Avengers",
+      "year": ""
     },
     {
       "id": "list:12",
