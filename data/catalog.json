@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:51:06.584Z",
+  "updatedAt": "2026-12-29T12:28:25.003Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -541,7 +541,8 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-freedom-cry.webp",
-      "created": 1799999999989
+      "created": 1799999999989,
+      "coop": ""
     },
     {
       "id": "list:120",
@@ -776,7 +777,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-iii-remastered.webp",
-      "created": 1799999999988
+      "created": 1799999999988,
+      "coop": "",
+      "coverLookup": "Assassin's Creed III Remastered",
+      "xboxListed": true
     },
     {
       "id": "list:130",
@@ -1012,7 +1016,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-iv-black-flag.webp",
-      "created": 1799999999987
+      "created": 1799999999987,
+      "coop": "",
+      "coverLookup": "Assassin's Creed IV Black Flag",
+      "xboxListed": true
     },
     {
       "id": "list:140",
@@ -1249,7 +1256,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-odyssey.webp",
-      "created": 1799999999986
+      "created": 1799999999986,
+      "coop": "",
+      "coverLookup": "Assassin's Creed Odyssey",
+      "xboxListed": true
     },
     {
       "id": "list:150",
@@ -1493,7 +1503,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-syndicate.webp",
-      "created": 1799999999985
+      "created": 1799999999985,
+      "coop": "",
+      "coverLookup": "Assassin's Creed Syndicate",
+      "xboxListed": true
     },
     {
       "id": "list:160",
@@ -1731,7 +1744,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-unity.webp",
-      "created": 1799999999984
+      "created": 1799999999984,
+      "coop": "",
+      "coverLookup": "Assassin's Creed Unity",
+      "xboxListed": true
     },
     {
       "id": "list:170",
@@ -1968,7 +1984,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-mirage.webp",
-      "created": 1799999999983
+      "created": 1799999999983,
+      "coop": "",
+      "coverLookup": "Assassin’s Creed Mirage",
+      "xboxListed": true
     },
     {
       "id": "list:180",
@@ -2203,7 +2222,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-rogue-remastered.webp",
-      "created": 1799999999982
+      "created": 1799999999982,
+      "coop": "",
+      "coverLookup": "Assassin’s Creed Rogue Remastered",
+      "xboxListed": true
     },
     {
       "id": "list:190",
@@ -2455,7 +2477,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-the-ezio-collection.webp",
-      "created": 1799999999981
+      "created": 1799999999981,
+      "coop": "",
+      "coverLookup": "Assassin's Creed The Ezio Collection",
+      "xboxListed": true
     },
     {
       "id": "list:200",
@@ -2691,7 +2716,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-valhalla.webp",
-      "created": 1799999999980
+      "created": 1799999999980,
+      "coop": "",
+      "coverLookup": "Assassin's Creed Valhalla",
+      "xboxListed": true
     },
     {
       "id": "list:22",
@@ -2750,7 +2778,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/batman-arkham-knight.webp",
-      "created": 1799999999977
+      "created": 1799999999977,
+      "coop": "",
+      "coverLookup": "Batman: Arkham Knight",
+      "xboxListed": true
     },
     {
       "id": "list:25",
@@ -2830,7 +2861,8 @@
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
       "cover": "./images/ps4/bioshock-the-collection.webp",
-      "created": 1799999999973
+      "created": 1799999999973,
+      "coop": ""
     },
     {
       "id": "list:29",
