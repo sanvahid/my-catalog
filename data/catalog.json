@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:03:51.396Z",
+  "updatedAt": "2026-12-29T13:04:17.636Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -3092,7 +3092,9 @@
       "id": "list:39",
       "name": "Call of Duty: Modern Warfare Remastered",
       "platform": "PS4",
-      "genre": "اکشن و تیراندازی",
+      "genre": "اکشن، تیراندازی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3100,13 +3102,8 @@
         "#PlayStation"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": null,
-      "created": 1799999999962,
-      "source": "user-list",
-      "coverLookup": "Call of Duty: Modern Warfare Remastered",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/call-of-duty-modern-warfare-remastered.webp",
+      "created": 1799999999962
     },
     {
       "id": "list:4",
