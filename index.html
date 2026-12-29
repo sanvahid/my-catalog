@@ -49,6 +49,10 @@ button.danger{background:#542633;color:#ffdce0;border:1px solid #85404c}
 .info{padding:10px}.name{font-weight:bold;font-size:14px;line-height:1.6;overflow-wrap:anywhere}.meta{color:var(--muted);font-size:11px;margin-top:5px;line-height:1.7}
 .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px}.tag{font-size:10px;background:#243957;color:#c9e0ff;border-radius:20px;padding:4px 7px}
 .actions{display:flex;gap:6px;margin-top:9px}.actions button{font-size:11px;padding:7px 9px;flex:1}
+/* Grid view: keep all card actions inside one neat vertical panel. */
+.grid .actions{display:flex;flex-direction:column;align-items:stretch;gap:7px;margin-top:11px;padding:9px;border:1px solid var(--line);border-radius:11px;background:var(--panel2);width:100%;min-width:0;overflow:hidden}
+.grid .actions button{display:block;width:100%;max-width:100%;min-width:0;flex:0 0 auto;white-space:normal;overflow-wrap:anywhere;line-height:1.45;margin:0;padding:8px 9px;font-size:11px}
+
 .list .card{display:grid;grid-template-columns:90px 1fr}.list .cover,.list .placeholder{height:120px;aspect-ratio:auto}.list .info{display:flex;flex-direction:column;justify-content:center}
 .empty{text-align:center;padding:45px 15px;color:var(--muted);border:1px dashed var(--line);border-radius:15px}
 dialog{background:var(--panel);color:var(--txt);border:1px solid var(--line);border-radius:18px;width:min(560px,calc(100% - 24px));padding:0;max-height:90vh}
