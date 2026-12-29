@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#111827">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icons/icon-192.png">
-<title>کاتالوگ بازی‌ها | نسخه 1.0.5</title>
+<title>کاتالوگ بازی‌ها | نسخه 1.0.6</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1020;--panel:#151d30;--panel2:#1d2940;--line:#2b3852;--txt:#f4f6fb;--muted:#a8b3c7;--accent:#69a7ff;--danger:#ff6b78}
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#0b1020,#111a2d);color:var(--txt);font-family:Tahoma,Arial,sans-serif}
@@ -84,11 +84,11 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <body>
 <div id="loadingOverlay" role="status" aria-live="polite"><div class="loader-ring"></div><span id="loadingText">در حال بارگذاری کاتالوگ…</span></div>
 <button id="scrollTopBtn" type="button" title="رفتن به بالای صفحه" aria-label="رفتن به بالای صفحه">↑</button>
-<header><div class="brandhead"><h1>🎮 کاتالوگ بازی‌های فروشگاه پلات گیم <span class="site-version" title="نسخه فعلی سایت">نسخه 1.0.5</span></h1><p>انتخاب و مشاهده بازی‌های فروشگاه</p><div class="store-contact"><a class="contact-link" id="phoneLink" href="tel:"><span>☎</span><span id="phoneText">ثبت شماره تماس</span></a><a class="contact-link" id="emailLink" href="mailto:"><span>✉</span><span id="emailText">ثبت ایمیل</span></a><div class="contact-address"><span>📍</span><span id="addressText">آدرس فروشگاه ثبت نشده</span></div><button type="button" class="contact-edit admin-only" id="editStoreInfo">✎ ویرایش اطلاعات</button><button type="button" class="secondary" id="githubLoginBtn">ورود مدیریت با GitHub</button><button type="button" class="secondary admin-only" id="githubLogoutBtn">خروج مدیریت</button><span class="admin-only" id="adminStatus">حالت مدیریت فعال است</span></div></div></header>
+<header><div class="brandhead"><h1>🎮 کاتالوگ بازی‌های فروشگاه پلات گیم <span class="site-version" title="نسخه فعلی سایت">نسخه 1.0.6</span></h1><p>انتخاب و مشاهده بازی‌های فروشگاه</p><div class="store-contact"><a class="contact-link" id="phoneLink" href="tel:"><span>☎</span><span id="phoneText">ثبت شماره تماس</span></a><a class="contact-link" id="emailLink" href="mailto:"><span>✉</span><span id="emailText">ثبت ایمیل</span></a><div class="contact-address"><span>📍</span><span id="addressText">آدرس فروشگاه ثبت نشده</span></div><button type="button" class="contact-edit admin-only" id="editStoreInfo">✎ ویرایش اطلاعات</button><button type="button" class="secondary" id="githubLoginBtn">ورود مدیریت با GitHub</button><button type="button" class="secondary admin-only" id="githubLogoutBtn">خروج مدیریت</button><span class="admin-only" id="adminStatus">حالت مدیریت فعال است</span></div></div></header>
 <main>
 <section class="toolbar">
 <div class="search-wrap"><input id="search" placeholder="جست‌وجوی نام بازی، ژانر یا هشتگ…" autocomplete="off"><button type="button" id="clearSearch" aria-label="پاک‌کردن جست‌وجو" title="پاک‌کردن جست‌وجو">×</button></div>
-<a class="secondary android-download customer-only" id="androidDownloadBtn" href="./android-app/" aria-label="دانلود و نصب نسخه اندروید PlatGame">⬇ دانلود نسخه اندروید</a>
+<a class="secondary android-download customer-only" id="androidDownloadBtn" href="https://sanvahid.github.io/my-catalog/android-app/" aria-label="باز کردن و نصب نسخه اندروید PlatGame">⬇ دانلود نسخه اندروید</a>
 <button class="admin-only" id="addBtn">＋ افزودن بازی</button>
 <button class="secondary admin-only" id="loadAllBtn">🖼 دریافت عکس کاورها (PS4 و PS5)</button>
 <div class="quick-actions"><button type="button" class="secondary admin-only" id="backupBtn">⬇ پشتیبان‌گرفتن</button><button type="button" class="secondary admin-only" id="importBtn">♻ بازیابی اطلاعات</button><button type="button" class="secondary report-btn admin-only" id="reportsBtn">✉ گزارش کاربران</button><input id="importFile" type="file" accept="application/json" hidden></div>
@@ -468,7 +468,7 @@ async function render(){
  ${g.description?`<div class="meta">${esc(g.description)}</div>`:''}
  ${(g.warningNote|| (g.importantNote&&g.importantNoteType!=='info'))?`<div class="important-note warning">⚠ ${esc(g.warningNote||g.importantNote)}</div>`:''}${(g.infoNote|| (g.importantNote&&g.importantNoteType==='info'))?`<div class="important-note info">● ${esc(g.infoNote||g.importantNote)}</div>`:''}
  <div class="tags">${(g.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
- <div class="actions">${isAdmin?`<button class="secondary" data-edit="${g.id}">ویرایش</button><button class="danger" data-del="${g.id}">حذف</button>`:''}<button type="button" class="secondary report-btn" data-report="${g.id}">⚑ گزارش مشکل این بازی</button><button class="secondary" data-gameplay="${g.id}">▶ گیم‌پلی بازی</button>${isAdmin&&!g.cover?`<button class="secondary" data-google="${g.id}">جست‌وجوی کاور در گوگل</button>`:''}${g.storeUrl?`<button class="secondary" data-store="${g.id}">فروشگاه</button>`:''}</div></div></article>`).join(''):'<div class="empty">هنوز بازی‌ای اضافه نکرده‌ای.<br>از «افزودن بازی» شروع کن.</div>';
+ <div class="actions">${isAdmin?`<button class="secondary" data-edit="${g.id}">ویرایش</button><button class="danger" data-del="${g.id}">حذف</button>`:''}${!isAdmin?`<button type="button" class="secondary report-btn" data-report="${g.id}">⚑ گزارش مشکل این بازی</button>`:''}<button class="secondary" data-gameplay="${g.id}">▶ گیم‌پلی بازی</button>${isAdmin&&!g.cover?`<button class="secondary" data-google="${g.id}">جست‌وجوی کاور در گوگل</button>`:''}${g.storeUrl?`<button class="secondary" data-store="${g.id}">فروشگاه</button>`:''}</div></div></article>`).join(''):'<div class="empty">هنوز بازی‌ای اضافه نکرده‌ای.<br>از «افزودن بازی» شروع کن.</div>';
  root.querySelectorAll('[data-view]').forEach(el=>el.onclick=()=>{let g=games.find(x=>x.id===el.dataset.view);$('viewerImg').src=g.cover;$('viewerName').textContent=g.name;$('viewer').showModal()});
  root.querySelectorAll('[data-edit]').forEach(el=>el.onclick=()=>editGame(games.find(x=>x.id===el.dataset.edit)));
  root.querySelectorAll('[data-del]').forEach(el=>el.onclick=async()=>{let g=games.find(x=>x.id===el.dataset.del);if(confirm(`بازی «${g.name}» حذف شود؟`)){await deleteGame(g.id);await render();try{await persistRemoteCatalog()}catch(err){alert('ذخیره حذف در GitHub انجام نشد: '+err.message)}}});
