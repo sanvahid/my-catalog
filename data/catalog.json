@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:55:17.748Z",
+  "updatedAt": "2026-12-29T13:56:23.362Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2489,7 +2489,9 @@
       "id": "list:203",
       "name": "Watch Dogs 2",
       "platform": "PS4 / Xbox",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2499,14 +2501,8 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999798,
-      "source": "user-list",
-      "coverLookup": "Watch Dogs 2",
-      "year": "",
-      "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "cover": "./images/ps4/watch-dogs-2.webp",
+      "created": 1799999999798
     },
     {
       "id": "list:204",
