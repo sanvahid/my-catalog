@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:57:39.553Z",
+  "updatedAt": "2026-12-29T13:58:06.068Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2564,7 +2564,9 @@
       "id": "list:207",
       "name": "World War Z: Aftermath",
       "platform": "PS4",
-      "genre": "اکشن و تیراندازی",
+      "genre": "اکشن، تیراندازی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -2572,13 +2574,8 @@
         "#PlayStation"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": null,
-      "created": 1799999999794,
-      "source": "user-list",
-      "coverLookup": "World War Z: Aftermath",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/world-war-z-aftermath.webp",
+      "created": 1799999999794
     },
     {
       "id": "list:208",
