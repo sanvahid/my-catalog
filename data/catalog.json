@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:42:56.148Z",
+  "updatedAt": "2026-12-29T07:44:10.954Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -290,9 +290,9 @@
       "id": "list:11",
       "name": "Assassin's Creed Origins",
       "platform": "PS4 / Xbox",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": null,
-      "players": 1,
+      "players": "",
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -303,7 +303,12 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-origins.webp",
-      "created": 1799999999990
+      "created": 1799999999990,
+      "coop": "",
+      "source": "user-list",
+      "coverLookup": "Assassin's Creed Origins",
+      "year": "",
+      "xboxListed": true
     },
     {
       "id": "list:110",
