@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:20:53.414Z",
+  "updatedAt": "2026-12-29T13:21:11.269Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4226,6 +4226,8 @@
       "name": "Harvest Moon: Light of Hope",
       "platform": "PS4",
       "genre": "شبیه‌سازی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#شبیه_سازی",
         "#مدیریت",
@@ -4233,13 +4235,8 @@
         "#PlayStation"
       ],
       "description": "بازی شبیه‌سازی با تمرکز بر مدیریت، ساخت‌وساز یا انجام فعالیت‌های نزدیک به دنیای واقعی.",
-      "cover": null,
-      "created": 1799999999914,
-      "source": "user-list",
-      "coverLookup": "Harvest Moon: Light of Hope",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/harvest-moon-light-of-hope.webp",
+      "created": 1799999999914
     },
     {
       "id": "list:88",
