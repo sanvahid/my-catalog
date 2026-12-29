@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:12:24.085Z",
+  "updatedAt": "2026-12-29T14:12:47.427Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4947,8 +4947,9 @@
       "id": "ps5:dragon_s_dogma_2",
       "name": "Dragon's Dogma 2",
       "platform": "PS5",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
       "volumeGB": 62.7,
+      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -4956,12 +4957,8 @@
         "#PlayStation5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "coverLookup": "Dragon's Dogma 2",
-      "created": 1798502282555,
-      "source": "ps5-list",
-      "players": 1,
-      "coop": ""
+      "cover": "./images/ps4/dragon-s-dogma-2.webp",
+      "created": 1798502282555
     },
     {
       "id": "ps5:dying_light_2",
