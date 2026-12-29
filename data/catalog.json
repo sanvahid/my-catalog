@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:31:40.475Z",
+  "updatedAt": "2026-12-29T13:32:37.052Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -437,7 +437,9 @@
       "id": "list:116",
       "name": "Mafia: Definitive Edition",
       "platform": "PS4 / Xbox",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -447,14 +449,8 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999885,
-      "source": "user-list",
-      "coverLookup": "Mafia: Definitive Edition",
-      "year": "",
-      "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "cover": "./images/ps4/mafia-definitive-edition.webp",
+      "created": 1799999999885
     },
     {
       "id": "list:117",
