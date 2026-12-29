@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:08:31.847Z",
+  "updatedAt": "2026-12-29T14:09:09.222Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4431,8 +4431,9 @@
       "id": "ps5:007_firstlight",
       "name": "007 FIRSTLIGHT",
       "platform": "PS5",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
       "volumeGB": 47.3,
+      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -4440,13 +4441,8 @@
         "#PlayStation5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "coverLookup": "007 FIRSTLIGHT",
-      "created": 1798502282571,
-      "source": "ps5-list",
-      "xboxListed": true,
-      "players": 1,
-      "coop": ""
+      "cover": "./images/ps4/007-firstlight.webp",
+      "created": 1798502282571
     },
     {
       "id": "ps5:a_plague_tale_requiem",
