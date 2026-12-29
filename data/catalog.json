@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:18:14.122Z",
+  "updatedAt": "2026-12-29T13:18:45.335Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -3783,6 +3783,8 @@
       "name": "Expeditions: A MudRunner Game",
       "platform": "PS4",
       "genre": "مسابقه‌ای",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#رانندگی",
         "#مسابقه‌ای",
@@ -3790,13 +3792,8 @@
         "#PlayStation"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": null,
-      "created": 1799999999933,
-      "source": "user-list",
-      "coverLookup": "Expeditions: A MudRunner Game",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/expeditions-a-mudrunner-game.webp",
+      "created": 1799999999933
     },
     {
       "id": "list:69",
