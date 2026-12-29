@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:57:22.373Z",
+  "updatedAt": "2026-12-29T20:58:30.272Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1328,7 +1328,10 @@
       "importantNote": "",
       "importantNoteType": "",
       "cover": "./images/ps4/resident-evil-5.webp",
-      "created": 1799999999850
+      "created": 1799999999850,
+      "coop": "",
+      "coverLookup": "Resident Evil 5",
+      "xboxListed": true
     },
     {
       "id": "list:152",
@@ -2016,7 +2019,10 @@
       "importantNote": "",
       "importantNoteType": "",
       "cover": "./images/ps4/assassin-s-creed-mirage.webp",
-      "created": 1799999999983
+      "created": 1799999999983,
+      "coop": "",
+      "coverLookup": "Assassin’s Creed Mirage",
+      "xboxListed": true
     },
     {
       "id": "list:180",
