@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:49:46.078Z",
+  "updatedAt": "2026-12-29T13:50:23.121Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -780,7 +780,9 @@
       "id": "list:130",
       "name": "Mount & Blade II: Bannerlord",
       "platform": "PS4",
-      "genre": "نقش‌آفرینی و ماجراجویی",
+      "genre": "ماجراجویی، نقش‌آفرینی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -788,13 +790,8 @@
         "#PlayStation"
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
-      "cover": null,
-      "created": 1799999999871,
-      "source": "user-list",
-      "coverLookup": "Mount & Blade II: Bannerlord",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/mount-blade-ii-bannerlord.webp",
+      "created": 1799999999871
     },
     {
       "id": "list:131",
