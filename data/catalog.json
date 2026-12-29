@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:47:51.920Z",
+  "updatedAt": "2026-12-29T10:48:41.089Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2190,7 +2190,9 @@
       "id": "list:19",
       "name": "Assassin's Creed Rogue Remastered",
       "platform": "PS4 / Xbox",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2200,14 +2202,8 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999982,
-      "source": "user-list",
-      "coverLookup": "Assassin's Creed Rogue Remastered",
-      "year": "",
-      "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "cover": "./images/ps4/assassin-s-creed-rogue-remastered.webp",
+      "created": 1799999999982
     },
     {
       "id": "list:190",
