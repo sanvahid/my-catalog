@@ -1,7 +1,7 @@
-نسخه مشتریان اندروید PlatGame 1.0.3
+نسخه مشتریان اندروید PlatGame 1.0.4
 
 این پوشه را با نام android در ریشه مخزن GitHub قرار بده تا آدرس برنامه این باشد:
-https://sanvahid.github.io/my-catalog/android/
+https://sanvahid.github.io/my-catalog/android-app/
 
 سپس در گوشی اندرویدی با Chrome همین آدرس را باز کن و از منوی سه‌نقطه گزینه Install app / افزودن به صفحه اصلی را بزن.
 
