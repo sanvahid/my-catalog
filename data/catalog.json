@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:50:55.693Z",
+  "updatedAt": "2026-12-29T13:51:33.591Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -968,7 +968,9 @@
       "id": "list:139",
       "name": "Overcooked! 2",
       "platform": "PS4 / Xbox",
-      "genre": "خانوادگی و پلتفرمر",
+      "genre": "پلتفرمر، خانوادگی و مهمانی",
+      "volumeGB": null,
+      "players": 2,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -978,14 +980,8 @@
         "#XboxGame"
       ],
       "description": "بازی همکاری گروهی و آشپزی سریع؛ بازیکنان باید سفارش‌ها را در آشپزخانه‌های شلوغ آماده کنند.",
-      "cover": null,
-      "created": 1799999999862,
-      "source": "user-list",
-      "coverLookup": "Overcooked! 2",
-      "year": "",
-      "players": "",
-      "xboxListed": true,
-      "coop": "localMulti"
+      "cover": "./images/ps4/overcooked-2.webp",
+      "created": 1799999999862
     },
     {
       "id": "list:14",
