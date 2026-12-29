@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:57:01.005Z",
+  "updatedAt": "2026-12-29T20:57:22.373Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1327,7 +1327,7 @@
       "infoNote": "",
       "importantNote": "",
       "importantNoteType": "",
-      "cover": null,
+      "cover": "./images/ps4/resident-evil-5.webp",
       "created": 1799999999850
     },
     {
