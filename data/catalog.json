@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:53:41.128Z",
+  "updatedAt": "2026-12-29T13:54:24.074Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2280,7 +2280,9 @@
       "id": "list:194",
       "name": "Uncharted: Drake’s Fortune",
       "platform": "PS4",
-      "genre": "ماجراجویی داستانی",
+      "genre": "ماجراجویی، داستانی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#داستانی",
         "#ماجراجویی",
@@ -2288,13 +2290,8 @@
         "#PlayStation"
       ],
       "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
-      "cover": null,
-      "created": 1799999999807,
-      "source": "user-list",
-      "coverLookup": "Uncharted: Drake’s Fortune",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/uncharted-drake-s-fortune.webp",
+      "created": 1799999999807
     },
     {
       "id": "list:195",
