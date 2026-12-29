@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:17:10.488Z",
+  "updatedAt": "2026-12-29T13:18:14.122Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -3605,7 +3605,9 @@
       "id": "list:60",
       "name": "DmC: Devil May Cry Definitive Edition",
       "platform": "PS4",
-      "genre": "اکشن و مبارزه‌ای",
+      "genre": "اکشن، مبارزه‌ای",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#اکشن",
         "#مبارزه‌ای",
@@ -3613,13 +3615,8 @@
         "#PlayStation"
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
-      "cover": null,
-      "created": 1799999999941,
-      "source": "user-list",
-      "coverLookup": "DmC: Devil May Cry Definitive Edition",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/dmc-devil-may-cry-definitive-edition.webp",
+      "created": 1799999999941
     },
     {
       "id": "list:61",
