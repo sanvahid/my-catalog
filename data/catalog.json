@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:07:57.620Z",
+  "updatedAt": "2026-12-29T00:08:25.739Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -3857,9 +3857,9 @@
       "id": "list:7",
       "name": "Alien: Isolation",
       "platform": "PS4",
-      "genre": "ترسناک، بقا",
+      "genre": "ترس و بقا",
       "volumeGB": null,
-      "players": 1,
+      "players": "",
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -3868,7 +3868,11 @@
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
       "cover": "./images/ps4/alien-isolation.webp",
-      "created": 1799999999994
+      "created": 1799999999994,
+      "coop": "",
+      "source": "user-list",
+      "coverLookup": "Alien: Isolation",
+      "year": ""
     },
     {
       "id": "list:70",
