@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:27:48.883Z",
+  "updatedAt": "2026-12-29T13:28:10.090Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -99,7 +99,9 @@
       "id": "list:101",
       "name": "Kena: Bridge of Spirits",
       "platform": "PS4 / PS5",
-      "genre": "نقش‌آفرینی و ماجراجویی",
+      "genre": "ماجراجویی، نقش‌آفرینی",
+      "volumeGB": 20.5,
+      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -108,14 +110,8 @@
         "#PS5"
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
-      "cover": null,
-      "created": 1799999999900,
-      "source": "user-list",
-      "coverLookup": "Kena: Bridge of Spirits",
-      "year": "",
-      "players": "",
-      "volumeGB": 20.5,
-      "coop": ""
+      "cover": "./images/ps4/kena-bridge-of-spirits.webp",
+      "created": 1799999999900
     },
     {
       "id": "list:102",
