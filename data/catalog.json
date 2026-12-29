@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:54:12.906Z",
+  "updatedAt": "2026-12-29T20:55:09.708Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1311,7 +1311,9 @@
       "id": "list:151",
       "name": "Resident Evil 5",
       "platform": "PS4 / Xbox",
-      "genre": "ترس و بقا",
+      "genre": "ترسناک، بقا",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -1321,14 +1323,12 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
-      "cover": "./images/ps4/resident-evil-5.webp",
-      "created": 1799999999850,
-      "source": "user-list",
-      "coverLookup": "Resident Evil 5",
-      "year": "",
-      "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "warningNote": "",
+      "infoNote": "",
+      "importantNote": "",
+      "importantNoteType": "",
+      "cover": null,
+      "created": 1799999999850
     },
     {
       "id": "list:152",
