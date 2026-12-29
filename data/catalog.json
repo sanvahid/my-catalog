@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:56:23.362Z",
+  "updatedAt": "2026-12-29T13:56:55.329Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2508,7 +2508,9 @@
       "id": "list:204",
       "name": "Watch Dogs: Complete Edition",
       "platform": "PS4",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2516,13 +2518,8 @@
         "#PlayStation"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999797,
-      "source": "user-list",
-      "coverLookup": "Watch Dogs: Complete Edition",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/watch-dogs-complete-edition.webp",
+      "created": 1799999999797
     },
     {
       "id": "list:205",
