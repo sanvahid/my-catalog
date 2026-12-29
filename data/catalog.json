@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:54:49.997Z",
+  "updatedAt": "2026-12-29T13:55:17.748Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2314,7 +2314,9 @@
       "id": "list:197",
       "name": "Uncharted 4: A Thief’s End",
       "platform": "PS4",
-      "genre": "ماجراجویی داستانی",
+      "genre": "ماجراجویی، داستانی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#داستانی",
         "#ماجراجویی",
@@ -2322,13 +2324,8 @@
         "#PlayStation"
       ],
       "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
-      "cover": null,
-      "created": 1799999999804,
-      "source": "user-list",
-      "coverLookup": "Uncharted 4: A Thief’s End",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/uncharted-4-a-thief-s-end.webp",
+      "created": 1799999999804
     },
     {
       "id": "list:198",
