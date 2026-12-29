@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:35:12.619Z",
+  "updatedAt": "2026-12-29T12:38:55.569Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2986,7 +2986,8 @@
       ],
       "description": "# فقط زامبی در دست رس است #\nتجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops-4.webp",
-      "created": 1799999999968
+      "created": 1799999999968,
+      "coop": ""
     },
     {
       "id": "list:34",
@@ -3005,7 +3006,10 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops-cold-war.webp",
-      "created": 1799999999967
+      "created": 1799999999967,
+      "coop": "",
+      "coverLookup": "Call of Duty: Black Ops Cold War",
+      "xboxListed": true
     },
     {
       "id": "list:35",
@@ -3023,7 +3027,9 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops.webp",
-      "created": 1799999999966
+      "created": 1799999999966,
+      "coop": "",
+      "coverLookup": "Call of Duty: Black Ops"
     },
     {
       "id": "list:36",
@@ -3041,7 +3047,9 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops-ii.webp",
-      "created": 1799999999965
+      "created": 1799999999965,
+      "coop": "",
+      "coverLookup": "Call of Duty: Black Ops II"
     },
     {
       "id": "list:37",
@@ -3060,7 +3068,10 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops-iii.webp",
-      "created": 1799999999964
+      "created": 1799999999964,
+      "coop": "",
+      "coverLookup": "Call of Duty: Black Ops III",
+      "xboxListed": true
     },
     {
       "id": "list:38",
@@ -3077,7 +3088,8 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-ghosts.webp",
-      "created": 1799999999963
+      "created": 1799999999963,
+      "coop": ""
     },
     {
       "id": "list:39",
