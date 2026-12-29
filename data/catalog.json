@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:28:10.090Z",
+  "updatedAt": "2026-12-29T13:28:46.735Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -203,7 +203,9 @@
       "id": "list:106",
       "name": "The LEGO Ninjago Movie Videogame",
       "platform": "PS4",
-      "genre": "خانوادگی و پلتفرمر",
+      "genre": "پلتفرمر، خانوادگی و مهمانی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -211,13 +213,8 @@
         "#PlayStation"
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
-      "cover": null,
-      "created": 1799999999895,
-      "source": "user-list",
-      "coverLookup": "The LEGO Ninjago Movie Videogame",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/the-lego-ninjago-movie-videogame.webp",
+      "created": 1799999999895
     },
     {
       "id": "list:107",
