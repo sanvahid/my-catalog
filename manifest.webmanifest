@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "PlatGame | کاتالوگ پلات گیم",
+  "short_name": "PlatGame",
+  "description": "کاتالوگ بازی‌های فروشگاه پلات گیم",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1020",
+  "theme_color": "#111827",
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
