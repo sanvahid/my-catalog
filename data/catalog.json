@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:20:14.321Z",
+  "updatedAt": "2026-12-29T13:20:53.414Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4183,7 +4183,9 @@
       "id": "list:85",
       "name": "Guns, Gore & Cannoli",
       "platform": "PS4",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -4191,13 +4193,8 @@
         "#PlayStation"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999916,
-      "source": "user-list",
-      "coverLookup": "Guns, Gore & Cannoli",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/guns-gore-cannoli.webp",
+      "created": 1799999999916
     },
     {
       "id": "list:86",
