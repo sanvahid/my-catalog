@@ -1,0 +1,5 @@
+const CACHE_NAME = 'platgame-client-v1.0.3';
+const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+self.addEventListener('install', event => { event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting())); });
+self.addEventListener('activate', event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('platgame-client-') && key !== CACHE_NAME).map(key => caches.delete(key)))).then(() => self.clients.claim())); });
+self.addEventListener('fetch', event => { const r=event.request; if(r.method!=='GET'||new URL(r.url).origin!==self.location.origin)return; if(r.mode==='navigate'){event.respondWith(fetch(r).then(res=>{if(res.ok){const c=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put('./index.html',c));}return res;}).catch(()=>caches.match('./index.html').then(c=>c||caches.match('./'))));return;} const u=new URL(r.url); if(u.pathname.endsWith('/manifest.webmanifest')||/\/icons\/icon-(192|512)\.png$/.test(u.pathname)){event.respondWith(caches.match(r).then(c=>c||fetch(r)));} });
