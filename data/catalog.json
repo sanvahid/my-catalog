@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:50:29.645Z",
+  "updatedAt": "2026-12-29T10:51:06.584Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2819,7 +2819,9 @@
       "id": "list:28",
       "name": "BioShock: The Collection",
       "platform": "PS4",
-      "genre": "نقش‌آفرینی و ماجراجویی",
+      "genre": "ماجراجویی، نقش‌آفرینی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -2827,13 +2829,8 @@
         "#PlayStation"
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
-      "cover": null,
-      "created": 1799999999973,
-      "source": "user-list",
-      "coverLookup": "BioShock: The Collection",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/bioshock-the-collection.webp",
+      "created": 1799999999973
     },
     {
       "id": "list:29",
