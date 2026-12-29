@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:54:37.924Z",
+  "updatedAt": "2026-12-29T13:54:49.997Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2297,7 +2297,9 @@
       "id": "list:196",
       "name": "Uncharted: The Nathan Drake Collection",
       "platform": "PS4",
-      "genre": "ماجراجویی داستانی",
+      "genre": "ماجراجویی، داستانی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#داستانی",
         "#ماجراجویی",
@@ -2305,13 +2307,8 @@
         "#PlayStation"
       ],
       "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
-      "cover": null,
-      "created": 1799999999805,
-      "source": "user-list",
-      "coverLookup": "Uncharted: The Nathan Drake Collection",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/uncharted-the-nathan-drake-collection.webp",
+      "created": 1799999999805
     },
     {
       "id": "list:197",
