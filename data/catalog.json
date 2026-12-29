@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:51:33.591Z",
+  "updatedAt": "2026-12-29T13:51:55.593Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1009,7 +1009,9 @@
       "id": "list:140",
       "name": "PAYDAY 2: Crimewave Edition",
       "platform": "PS4",
-      "genre": "اکشن و تیراندازی",
+      "genre": "اکشن، تیراندازی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -1017,13 +1019,8 @@
         "#PlayStation"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": null,
-      "created": 1799999999861,
-      "source": "user-list",
-      "coverLookup": "PAYDAY 2: Crimewave Edition",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/payday-2-crimewave-edition.webp",
+      "created": 1799999999861
     },
     {
       "id": "list:141",
