@@ -42,6 +42,7 @@ button.danger{background:#542633;color:#ffdce0;border:1px solid #85404c}
 #loadingOverlay span{font-size:13px;color:#e5edff}@keyframes pgspin{to{transform:rotate(360deg)}}
 
 #count{color:var(--muted);font-size:12px;margin:10px 2px}
+.site-footer-actions{max-width:1100px;margin:18px auto 28px;padding:12px 14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line)}.site-footer-actions>*{min-width:120px;justify-content:center}.site-footer-actions .admin-only{display:none!important}body.admin-mode .site-footer-actions .admin-only{display:inline-flex!important}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--cardw,155px),1fr));gap:13px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0}
 .cover{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#202b40;cursor:zoom-in}
@@ -80,8 +81,7 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <div class="search-wrap"><input id="search" placeholder="جست‌وجوی نام بازی، ژانر یا هشتگ…" autocomplete="off"><button type="button" id="clearSearch" aria-label="پاک‌کردن جست‌وجو" title="پاک‌کردن جست‌وجو">×</button></div>
 <button class="admin-only" id="addBtn">＋ افزودن بازی</button>
 <button class="secondary admin-only" id="loadAllBtn">🖼 دریافت عکس کاورها (PS4 و PS5)</button>
-<button class="secondary admin-only" id="reportsBtn">✉ گزارش‌های کاربران</button>
-<div class="admin-only control-pair backup-pair"><button class="secondary" id="backupBtn">پشتیبان‌گیری</button><input id="importFile" type="file" accept="application/json" hidden><button class="secondary" id="importBtn">بازیابی پشتیبان</button></div>
+<div class="admin-only control-pair backup-pair"><button class="secondary" id="backupBtn">پشتیبان‌گیری</button><input id="importFile" type="file" accept="application/json" hidden></div>
 </section>
 <div class="filters">
 <select id="sort"><option value="new">جدیدترین اضافه‌شده</option><option value="az">نام انگلیسی: A تا Z</option><option value="za">نام انگلیسی: Z تا A</option><option value="sizeAsc">حجم: کم به زیاد</option><option value="sizeDesc">حجم: زیاد به کم</option></select>
@@ -95,6 +95,12 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <div id="loadStatus" class="note">فهرست بازی‌های PS4 و PS5 آماده است.</div><div id="syncStatus" class="note admin-only" aria-live="polite"></div><div id="saveQueueStatus" class="note admin-only" aria-live="polite">صف ذخیره‌سازی آماده است.</div><div id="count"></div><section id="catalog" class="grid"></section>
 <p class="note">برای هر بازی می‌توانی حجم را به گیگابایت وارد کنی و فهرست را بر اساس حجم مرتب کنی. از فیلتر پلتفرم می‌توانی بازی‌های PS4 و PS5 را جداگانه ببینی. فیلتر دونفره فقط بازی‌هایی را نشان می‌دهد که دو نفر می‌توانند آفلاین روی یک دستگاه بازی کنند؛ بازی آنلاین در این فهرست حساب نمی‌شود. حجم بازی‌های قبلی خالی است و هر زمان خواستی با ویرایش بازی واردش کن. بازی‌های PS4 و PS5 فهرست شما اضافه شده‌اند؛ موارد تکراری یکی شده و در صورت وجود چند حجم، حجم بزرگ‌تر ثبت شده است. کاورها ابتدا از فروشگاه رسمی پلی‌استیشن یا ایکس‌باکس و در صورت پیدا نشدن از ویکی‌پدیا دریافت می‌شوند؛ برای دریافت اولیه اینترنت لازم است. دکمه «گیم‌پلی بازی» هم جست‌وجوی گوگل را با نام انگلیسی بازی باز می‌کند.</p>
 </main>
+<footer class="site-footer-actions" aria-label="پشتیبانی و ابزارها">
+ <a class="contact-link" id="footerSupportLink" href="mailto:">☎ پشتیبانی</a>
+ <button type="button" class="secondary report-btn" id="footerReportBtn">✉ گزارش مشکل</button>
+ <button type="button" class="secondary admin-only" id="importBtn">بازیابی پشتیبان</button>
+ <button type="button" class="secondary admin-only" id="reportsBtn">گزارش‌های کاربران</button>
+</footer>
 
 <dialog id="storeInfoDialog"><form id="storeInfoForm"><div class="modalhead"><strong>اطلاعات فروشگاه</strong><button type="button" class="secondary" id="closeStoreInfo">✕</button></div><div class="modalbody"><label>شماره تماس<input id="storePhone" type="tel" inputmode="tel" placeholder="مثلاً 0912xxxxxxx"></label><label>ایمیل فروشگاه<input id="storeEmail" type="email" placeholder="مثلاً info@example.com"></label><label>آدرس فروشگاه<textarea id="storeAddress" rows="3" placeholder="آدرس کامل فروشگاه"></textarea></label><p class="note">اطلاعات تماس در مخزن سایت ذخیره می‌شود و برای همه بازدیدکنندگان نمایش داده خواهد شد.</p></div><div class="modalfoot"><button type="submit">ذخیره اطلاعات</button></div></form></dialog>
 
@@ -148,7 +154,7 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <div class="modalfoot"><button type="button" class="secondary" id="cancelForm">انصراف</button><button type="submit">ذخیره بازی</button></div>
 </form>
 </dialog>
-<dialog id="reportDialog"><form id="reportForm"><div class="modalhead"><strong>گزارش مشکل این بازی</strong><button type="button" class="secondary" id="closeReport">✕</button></div><div class="modalbody"><p id="reportGameLabel" class="note"></p><fieldset class="platform-picker"><legend>موارد مشکل‌دار را انتخاب کن</legend><label class="platform-choice"><input type="checkbox" name="reportCategory" value="عکس اشتباه یا نامناسب"> عکس اشتباه یا نامناسب</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="کیفیت عکس پایین است"> کیفیت عکس پایین است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="حجم بازی اشتباه است"> حجم بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="نام بازی اشتباه است"> نام بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="پلتفرم بازی اشتباه است"> پلتفرم بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="ژانر بازی اشتباه است"> ژانر بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="اطلاعات ناقص است"> اطلاعات ناقص است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="سایر موارد"> سایر موارد</label></fieldset><label>توضیحات تکمیلی (اختیاری)<textarea id="reportDescription" rows="3" maxlength="1200" placeholder="اگر لازم است توضیح بده…"></textarea></label><div id="reportStatus" class="note"></div></div><div class="modalfoot"><button type="button" class="secondary" id="cancelReport">انصراف</button><button type="submit">ارسال گزارش</button></div></form></dialog>
+<dialog id="reportDialog"><form id="reportForm"><div class="modalhead"><strong>گزارش مشکل این بازی</strong><button type="button" class="secondary" id="closeReport">✕</button></div><div class="modalbody"><p id="reportGameLabel" class="note"></p><label>بازی موردنظر<select id="reportGameSelect" required></select></label><fieldset class="platform-picker"><legend>موارد مشکل‌دار را انتخاب کن</legend><label class="platform-choice"><input type="checkbox" name="reportCategory" value="عکس اشتباه یا نامناسب"> عکس اشتباه یا نامناسب</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="کیفیت عکس پایین است"> کیفیت عکس پایین است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="حجم بازی اشتباه است"> حجم بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="نام بازی اشتباه است"> نام بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="پلتفرم بازی اشتباه است"> پلتفرم بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="ژانر بازی اشتباه است"> ژانر بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="اطلاعات ناقص است"> اطلاعات ناقص است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="سایر موارد"> سایر موارد</label></fieldset><label>توضیحات تکمیلی (اختیاری)<textarea id="reportDescription" rows="3" maxlength="1200" placeholder="اگر لازم است توضیح بده…"></textarea></label><div id="reportStatus" class="note"></div></div><div class="modalfoot"><button type="button" class="secondary" id="cancelReport">انصراف</button><button type="submit">ارسال گزارش</button></div></form></dialog>
 <dialog id="reportsDialog"><div class="modalhead"><strong>گزارش‌های کاربران</strong><button type="button" class="secondary" id="closeReports">✕</button></div><div class="modalbody" id="reportsList">در حال دریافت گزارش‌ها…</div></dialog>
 <dialog id="viewer"><button class="closeview" id="closeViewer">✕ بستن</button><img id="viewerImg" alt="کاور بازی"><div id="viewerName" style="padding:8px"></div></dialog>
 
@@ -219,7 +225,7 @@ async function loadRemoteCatalog(){
   localStorage.setItem('platgame_phone',c.phone||'');
   localStorage.setItem('platgame_address',c.address||'');
   localStorage.setItem('platgame_email',c.email||'');
-  loadStoreInfo();remoteReady=true;return true;
+  loadStoreInfo();const footerSupport=$('footerSupportLink');if(footerSupport){const mail=localStorage.getItem('platgame_email')||'';footerSupport.href=mail?'mailto:'+mail:'mailto:';}remoteReady=true;return true;
  }catch(e){if(!String(e.message).includes('404'))console.warn('Remote catalog load:',e.message);return false;}
 }
 function safeGameSlug(value){
@@ -452,19 +458,18 @@ async function render(){
  $('count').textContent=`${games.length} بازی`;
  let root=$('catalog');root.className=currentView;syncViewControls();
  root.innerHTML=games.length?games.map(g=>`<article class="card">
- ${g.cover?`<img class="cover" src="${g.cover}" alt="${esc(g.name)}" data-view="${g.id}">`:`<div class="placeholder">🎮</div>`}
+ ${g.cover?`<img class="cover" src="${g.cover}" alt="${esc(g.name)}" loading="lazy" decoding="async" fetchpriority="low" data-view="${g.id}">`:`<div class="placeholder">🎮</div>`}
  <div class="info"><div class="name">${esc(g.name)}</div><div class="meta">${esc(g.platform)}${g.genre?' · '+esc(canonicalGenres(g.genre).join('، ')):''}${g.year?' · '+esc(g.year):''}${' · '+(Number(g.players)===2?'دو نفره آفلاین':'یک نفره')}${Number(g.volumeGB)>0?' · حجم '+esc(g.volumeGB)+' گیگابایت':''}</div>
  ${g.description?`<div class="meta">${esc(g.description)}</div>`:''}
  ${(g.warningNote|| (g.importantNote&&g.importantNoteType!=='info'))?`<div class="important-note warning">⚠ ${esc(g.warningNote||g.importantNote)}</div>`:''}${(g.infoNote|| (g.importantNote&&g.importantNoteType==='info'))?`<div class="important-note info">● ${esc(g.infoNote||g.importantNote)}</div>`:''}
  <div class="tags">${(g.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
- <div class="actions">${isAdmin?`<button class="secondary" data-edit="${g.id}">ویرایش</button><button class="danger" data-del="${g.id}">حذف</button>`:''}${!isAdmin?`<button class="report-btn" data-report="${g.id}">گزارش اشتباه اطلاعات</button>`:''}<button class="secondary" data-gameplay="${g.id}">▶ گیم‌پلی بازی</button>${isAdmin&&!g.cover?`<button class="secondary" data-google="${g.id}">جست‌وجوی کاور در گوگل</button>`:''}${g.storeUrl?`<button class="secondary" data-store="${g.id}">فروشگاه</button>`:''}</div></div></article>`).join(''):'<div class="empty">هنوز بازی‌ای اضافه نکرده‌ای.<br>از «افزودن بازی» شروع کن.</div>';
+ <div class="actions">${isAdmin?`<button class="secondary" data-edit="${g.id}">ویرایش</button><button class="danger" data-del="${g.id}">حذف</button>`:''}<button class="secondary" data-gameplay="${g.id}">▶ گیم‌پلی بازی</button>${isAdmin&&!g.cover?`<button class="secondary" data-google="${g.id}">جست‌وجوی کاور در گوگل</button>`:''}${g.storeUrl?`<button class="secondary" data-store="${g.id}">فروشگاه</button>`:''}</div></div></article>`).join(''):'<div class="empty">هنوز بازی‌ای اضافه نکرده‌ای.<br>از «افزودن بازی» شروع کن.</div>';
  root.querySelectorAll('[data-view]').forEach(el=>el.onclick=()=>{let g=games.find(x=>x.id===el.dataset.view);$('viewerImg').src=g.cover;$('viewerName').textContent=g.name;$('viewer').showModal()});
  root.querySelectorAll('[data-edit]').forEach(el=>el.onclick=()=>editGame(games.find(x=>x.id===el.dataset.edit)));
  root.querySelectorAll('[data-del]').forEach(el=>el.onclick=async()=>{let g=games.find(x=>x.id===el.dataset.del);if(confirm(`بازی «${g.name}» حذف شود؟`)){await deleteGame(g.id);await render();try{await persistRemoteCatalog()}catch(err){alert('ذخیره حذف در GitHub انجام نشد: '+err.message)}}});
  root.querySelectorAll('[data-store]').forEach(el=>el.onclick=()=>{let g=games.find(x=>x.id===el.dataset.store);if(g?.storeUrl)window.open(g.storeUrl,'_blank','noopener')});
  root.querySelectorAll('[data-google]').forEach(el=>el.onclick=()=>{const g=games.find(x=>x.id===el.dataset.google);if(g)window.open('https://www.google.com/search?tbm=isch&q='+encodeURIComponent(g.name+' video game cover'),'_blank','noopener')});
 
- root.querySelectorAll('[data-report]').forEach(el=>el.onclick=()=>openReport(games.find(x=>x.id===el.dataset.report)));
  root.querySelectorAll('[data-gameplay]').forEach(el=>el.onclick=()=>{const g=games.find(x=>x.id===el.dataset.gameplay);if(g)window.open('https://www.google.com/search?q='+encodeURIComponent(g.name+' گیم پلی'),'_blank','noopener')});
 }
 function openForm(g=null){$('gameForm').reset();coverData=null;coverDeleteRequested=false;$('gameId').value=g?.id||'';$('formTitle').textContent=g?'ویرایش بازی':'افزودن بازی';$('gameName').value=g?.name||'';const selectedPlatforms=String(g?.platform||'PS5').split(/\s*\/\s*|,|،/).map(x=>x.trim());document.querySelectorAll('input[name="platformChoice"]').forEach(cb=>cb.checked=selectedPlatforms.includes(cb.value));const oldGenres=canonicalGenres(g?.genre||'');document.querySelectorAll('input[name="genreChoice"]').forEach(cb=>cb.checked=oldGenres.includes(cb.value));const knownGenres=[...document.querySelectorAll('input[name="genreChoice"]')].map(cb=>cb.value);$('genreCustom').value=oldGenres.filter(x=>!knownGenres.includes(x)).join('، ');$('volumeGB').value=g?.volumeGB??'';$('players').value=String(g?.players||((g?.coop==='local2'||g?.coop==='localMulti')?2:1));$('tags').value=(g?.tags||[]).join(' ');$('description').value=g?.description||'';$('warningNote').value=g?.warningNote||(g?.importantNote&&g?.importantNoteType!=='info'?g.importantNote:'')||'';$('infoNote').value=g?.infoNote||(g?.importantNote&&g?.importantNoteType==='info'?g.importantNote:'')||'';coverData=g?.cover||null;$('imageHint').textContent=g?.cover?'کاور فعلی حفظ می‌شود؛ برای تغییر، عکس جدید انتخاب کن.':'برای بهترین نتیجه، عکس عمودی کاور بازی را انتخاب کن.';$('deleteCoverBtn').style.display=(g?.cover&&String(g.cover).startsWith('./images/ps4/'))?'inline-flex':'none';$('editor').showModal()}
@@ -604,7 +609,9 @@ $('gameForm').onsubmit=e=>{
   $('sort').value='new';await render();
  });
 };
-function openReport(g){if(!g)return;reportGame=g;$('reportForm').reset();$('reportGameLabel').textContent='بازی: '+g.name+' | '+g.platform;$('reportStatus').textContent='';$('reportDialog').showModal()}
+function openReport(g=null){$('reportForm').reset();const select=$('reportGameSelect');select.innerHTML='<option value="">انتخاب بازی…</option>'+[...games].sort((a,b)=>a.name.localeCompare(b.name)).map(x=>`<option value="${esc(x.id)}">${esc(x.name)} — ${esc(x.platform)}</option>`).join('');if(g)select.value=String(g.id);reportGame=g||null;$('reportGameLabel').textContent='مشکل مربوط به کدام بازی است؟';$('reportStatus').textContent='';$('reportDialog').showModal()}
+$('reportGameSelect').onchange=()=>{reportGame=games.find(x=>String(x.id)===$('reportGameSelect').value)||null;}
+$('footerReportBtn').onclick=()=>openReport();
 $('closeReport').onclick=$('cancelReport').onclick=()=>$('reportDialog').close();
 $('reportForm').onsubmit=async e=>{e.preventDefault();if(!reportGame)return;const categories=[...document.querySelectorAll('input[name=reportCategory]:checked')].map(x=>x.value);if(!categories.length){$('reportStatus').textContent='حداقل یک مورد را انتخاب کن.';return;}const btn=$('reportForm').querySelector('button[type=submit]');btn.disabled=true;$('reportStatus').textContent='در حال ارسال…';try{const response=await fetch(API_BASE+'/api/reports',{method:'POST',mode:'cors',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify({gameId:reportGame.id,gameName:reportGame.name,platform:reportGame.platform,categories,description:$('reportDescription').value.trim()})});const data=await response.json().catch(()=>({}));if(!response.ok)throw new Error(data.error||('HTTP '+response.status));$('reportStatus').textContent='گزارش ثبت شد و در پنل مدیریت قابل مشاهده است. کد پیگیری: '+(data.id||'ثبت‌شده');setTimeout(()=>$('reportDialog').close(),1400);}catch(err){$('reportStatus').textContent='ارسال گزارش انجام نشد: '+err.message+' — اتصال Worker و تنظیمات CORS را بررسی کن.';}finally{btn.disabled=false;}};
 $('deleteCoverBtn').onclick=()=>{if(!isAdmin)return;if(!confirm('کاور فعلی این بازی از سایت حذف شود؟'))return;coverData=null;coverDeleteRequested=true;$('coverFile').value='';$('imageHint').textContent='کاور حذف خواهد شد؛ برای این بازی تصویری نمایش داده نمی‌شود.';$('deleteCoverBtn').style.display='none';};
@@ -695,7 +702,6 @@ async function initializePlatGame(){
   supported.push(game);
  }
  await replaceAllGames(supported);
- if(isAdmin){try{await persistRemoteCatalog()}catch(err){console.warn('Initial GitHub sync:',err.message)}}
  await render();
  if(loading)loading.classList.add('hidden');
 }
