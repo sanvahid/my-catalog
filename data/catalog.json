@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:05:19.248Z",
+  "updatedAt": "2026-12-29T14:06:30.394Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4492,8 +4492,9 @@
       "id": "ps5:assassin_s_creed_black_flag_resynced",
       "name": "Assassin's Creed Black Flag Resynced",
       "platform": "PS5",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
       "volumeGB": 59.9,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -4501,12 +4502,8 @@
         "#PlayStation5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "coverLookup": "Assassin's Creed Black Flag Resynced",
-      "created": 1798502282572,
-      "source": "ps5-list",
-      "players": 1,
-      "coop": ""
+      "cover": "./images/ps4/assassin-s-creed-black-flag-resynced.webp",
+      "created": 1798502282572
     },
     {
       "id": "ps5:assassin_s_creed_shadows",
