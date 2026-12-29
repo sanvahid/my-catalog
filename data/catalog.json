@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T21:01:12.861Z",
+  "updatedAt": "2026-12-29T21:01:43.867Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1328,15 +1328,18 @@
       "importantNote": "",
       "importantNoteType": "",
       "cover": "./images/ps4/resident-evil-5.webp",
-      "created": 1799999999850
+      "created": 1799999999850,
+      "coop": "",
+      "coverLookup": "Resident Evil 5",
+      "xboxListed": true
     },
     {
       "id": "list:152",
       "name": "Resident Evil 6",
       "platform": "PS4 / Xbox",
-      "genre": "ترسناک، بقا",
+      "genre": "ترس و بقا",
       "volumeGB": null,
-      "players": 1,
+      "players": "",
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -1350,8 +1353,13 @@
       "infoNote": "",
       "importantNote": "",
       "importantNoteType": "",
-      "cover": null,
-      "created": 1799999999849
+      "cover": "./images/ps4/resident-evil-6.webp",
+      "created": 1799999999849,
+      "coop": "",
+      "source": "user-list",
+      "coverLookup": "Resident Evil 6",
+      "year": "",
+      "xboxListed": true
     },
     {
       "id": "list:153",
