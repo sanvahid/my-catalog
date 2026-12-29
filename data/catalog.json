@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T21:00:27.997Z",
+  "updatedAt": "2026-12-29T21:00:54.125Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1328,10 +1328,7 @@
       "importantNote": "",
       "importantNoteType": "",
       "cover": "./images/ps4/resident-evil-5.webp",
-      "created": 1799999999850,
-      "coop": "",
-      "coverLookup": "Resident Evil 5",
-      "xboxListed": true
+      "created": 1799999999850
     },
     {
       "id": "list:152",
