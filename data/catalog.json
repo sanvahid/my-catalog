@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:18:45.335Z",
+  "updatedAt": "2026-12-29T13:19:11.763Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -3863,7 +3863,9 @@
       "id": "list:71",
       "name": "Far Cry 3 Classic Edition",
       "platform": "PS4 / Xbox",
-      "genre": "اکشن و تیراندازی",
+      "genre": "اکشن، تیراندازی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3875,14 +3877,8 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": null,
-      "created": 1799999999930,
-      "source": "user-list",
-      "coverLookup": "Far Cry 3 Classic Edition",
-      "year": "",
-      "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "cover": "./images/ps4/far-cry-3-classic-edition.webp",
+      "created": 1799999999930
     },
     {
       "id": "list:72",
