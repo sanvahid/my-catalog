@@ -68,6 +68,7 @@ body.admin-mode .admin-only{display:inline-flex!important}
 body.admin-mode label.admin-only{display:inline-flex!important}
 #adminStatus{font-size:12px;color:#8ee3b0;background:#163b2b;border:1px solid #286448;border-radius:8px;padding:7px 10px}
 .report-btn{background:transparent!important;border:1px solid var(--line)!important;color:var(--muted)!important}
+.important-note{margin:8px 0;padding:8px 10px;border:1px solid #b83232;border-right:4px solid #e04444;border-radius:8px;background:rgba(190,35,35,.09);color:#e04444;font-weight:700;font-size:13px;line-height:1.7}
 </style>
 </head>
 <body>
@@ -79,6 +80,7 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <div class="search-wrap"><input id="search" placeholder="جست‌وجوی نام بازی، ژانر یا هشتگ…" autocomplete="off"><button type="button" id="clearSearch" aria-label="پاک‌کردن جست‌وجو" title="پاک‌کردن جست‌وجو">×</button></div>
 <button class="admin-only" id="addBtn">＋ افزودن بازی</button>
 <button class="secondary admin-only" id="loadAllBtn">🖼 دریافت عکس کاورها (PS4 و PS5)</button>
+<button class="secondary admin-only" id="reportsBtn">✉ گزارش‌های کاربران</button>
 <div class="admin-only control-pair backup-pair"><button class="secondary" id="backupBtn">پشتیبان‌گیری</button><input id="importFile" type="file" accept="application/json" hidden><button class="secondary" id="importBtn">بازیابی پشتیبان</button></div>
 </section>
 <div class="filters">
@@ -136,12 +138,15 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <label>تعداد بازیکن آفلاین<select id="players"><option value="1">یک نفره</option><option value="2">دو نفره (آفلاین، روی یک دستگاه)</option></select></label>
 <label>هشتگ‌ها<input id="tags" placeholder="#اکشن، #جهان_باز، #دونفره"></label>
 <label>توضیحات<textarea id="description" rows="3" placeholder="توضیح کوتاه برای مشتری…"></textarea></label>
+<label>نکته مهم (اختیاری؛ با رنگ قرمز نمایش داده می‌شود)<textarea id="importantNote" rows="2" maxlength="500" placeholder="مثلاً نیازمند اتصال اینترنت برای بعضی قابلیت‌ها"></textarea></label>
 <label>عکس کاور<input id="coverFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
-<div id="imageHint" class="note">برای بهترین نتیجه، عکس عمودی کاور بازی را انتخاب کن.</div>
+<div id="imageHint" class="note">برای بهترین نتیجه، عکس عمودی کاور بازی را انتخاب کن.</div><button type="button" class="danger" id="deleteCoverBtn" style="display:none">حذف کاور فعلی از سایت</button>
 </div>
 <div class="modalfoot"><button type="button" class="secondary" id="cancelForm">انصراف</button><button type="submit">ذخیره بازی</button></div>
 </form>
 </dialog>
+<dialog id="reportDialog"><form id="reportForm"><div class="modalhead"><strong>گزارش مشکل این بازی</strong><button type="button" class="secondary" id="closeReport">✕</button></div><div class="modalbody"><p id="reportGameLabel" class="note"></p><fieldset class="platform-picker"><legend>موارد مشکل‌دار را انتخاب کن</legend><label class="platform-choice"><input type="checkbox" name="reportCategory" value="عکس اشتباه یا نامناسب"> عکس اشتباه یا نامناسب</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="کیفیت عکس پایین است"> کیفیت عکس پایین است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="حجم بازی اشتباه است"> حجم بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="نام بازی اشتباه است"> نام بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="پلتفرم بازی اشتباه است"> پلتفرم بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="ژانر بازی اشتباه است"> ژانر بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="اطلاعات ناقص است"> اطلاعات ناقص است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="سایر موارد"> سایر موارد</label></fieldset><label>توضیحات تکمیلی (اختیاری)<textarea id="reportDescription" rows="3" maxlength="1200" placeholder="اگر لازم است توضیح بده…"></textarea></label><div id="reportStatus" class="note"></div></div><div class="modalfoot"><button type="button" class="secondary" id="cancelReport">انصراف</button><button type="submit">ارسال گزارش</button></div></form></dialog>
+<dialog id="reportsDialog"><div class="modalhead"><strong>گزارش‌های کاربران</strong><button type="button" class="secondary" id="closeReports">✕</button></div><div class="modalbody" id="reportsList">در حال دریافت گزارش‌ها…</div></dialog>
 <dialog id="viewer"><button class="closeview" id="closeViewer">✕ بستن</button><img id="viewerImg" alt="کاور بازی"><div id="viewerName" style="padding:8px"></div></dialog>
 
 <script>
@@ -151,7 +156,7 @@ const SHARDS=['_','a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p
 const $=id=>document.getElementById(id);
 // تنظیمات اتصال به API؛ پس از ساخت Cloudflare Worker، آدرس آن را اینجا قرار بده.
 const API_BASE='https://platgame-api.san-vahid1991.workers.dev';
-let isAdmin=false, remoteReady=false;
+let isAdmin=false, remoteReady=false, reportGame=null, coverDeleteRequested=false;
 const API_CONFIGURED=!API_BASE.includes('YOUR-WORKER-NAME');
 function consumeAuthFragment(){
  const params=new URLSearchParams(location.hash.replace(/^#/,''));
@@ -447,6 +452,7 @@ async function render(){
  ${g.cover?`<img class="cover" src="${g.cover}" alt="${esc(g.name)}" data-view="${g.id}">`:`<div class="placeholder">🎮</div>`}
  <div class="info"><div class="name">${esc(g.name)}</div><div class="meta">${esc(g.platform)}${g.genre?' · '+esc(canonicalGenres(g.genre).join('، ')):''}${g.year?' · '+esc(g.year):''}${' · '+(Number(g.players)===2?'دو نفره آفلاین':'یک نفره')}${Number(g.volumeGB)>0?' · حجم '+esc(g.volumeGB)+' گیگابایت':''}</div>
  ${g.description?`<div class="meta">${esc(g.description)}</div>`:''}
+ ${g.importantNote?`<div class="important-note">⚠ ${esc(g.importantNote)}</div>`:''}
  <div class="tags">${(g.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
  <div class="actions">${isAdmin?`<button class="secondary" data-edit="${g.id}">ویرایش</button><button class="danger" data-del="${g.id}">حذف</button>`:''}${!isAdmin?`<button class="report-btn" data-report="${g.id}">گزارش اشتباه اطلاعات</button>`:''}<button class="secondary" data-gameplay="${g.id}">▶ گیم‌پلی بازی</button>${isAdmin&&!g.cover?`<button class="secondary" data-google="${g.id}">جست‌وجوی کاور در گوگل</button>`:''}${g.storeUrl?`<button class="secondary" data-store="${g.id}">فروشگاه</button>`:''}</div></div></article>`).join(''):'<div class="empty">هنوز بازی‌ای اضافه نکرده‌ای.<br>از «افزودن بازی» شروع کن.</div>';
  root.querySelectorAll('[data-view]').forEach(el=>el.onclick=()=>{let g=games.find(x=>x.id===el.dataset.view);$('viewerImg').src=g.cover;$('viewerName').textContent=g.name;$('viewer').showModal()});
@@ -455,16 +461,10 @@ async function render(){
  root.querySelectorAll('[data-store]').forEach(el=>el.onclick=()=>{let g=games.find(x=>x.id===el.dataset.store);if(g?.storeUrl)window.open(g.storeUrl,'_blank','noopener')});
  root.querySelectorAll('[data-google]').forEach(el=>el.onclick=()=>{const g=games.find(x=>x.id===el.dataset.google);if(g)window.open('https://www.google.com/search?tbm=isch&q='+encodeURIComponent(g.name+' video game cover'),'_blank','noopener')});
 
- root.querySelectorAll('[data-report]').forEach(el=>el.onclick=()=>{
-  const g=games.find(x=>x.id===el.dataset.report),email=localStorage.getItem('platgame_email')||'';
-  if(!email){alert('ایمیل فروشگاه هنوز ثبت نشده است.');return;}
-  const subject='درخواست اصلاح اطلاعات بازی: '+(g?.name||'');
-  const body='سلام، اطلاعات این بازی در سایت پلات گیم نیاز به اصلاح دارد.\n\nنام بازی: '+(g?.name||'')+'\nپلتفرم: '+(g?.platform||'')+'\n\nتوضیح اصلاح موردنظر:\n';
-  window.location.href='mailto:'+email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
- });
+ root.querySelectorAll('[data-report]').forEach(el=>el.onclick=()=>openReport(games.find(x=>x.id===el.dataset.report)));
  root.querySelectorAll('[data-gameplay]').forEach(el=>el.onclick=()=>{const g=games.find(x=>x.id===el.dataset.gameplay);if(g)window.open('https://www.google.com/search?q='+encodeURIComponent(g.name+' گیم پلی'),'_blank','noopener')});
 }
-function openForm(g=null){$('gameForm').reset();coverData=null;$('gameId').value=g?.id||'';$('formTitle').textContent=g?'ویرایش بازی':'افزودن بازی';$('gameName').value=g?.name||'';const selectedPlatforms=String(g?.platform||'PS5').split(/\s*\/\s*|,|،/).map(x=>x.trim());document.querySelectorAll('input[name="platformChoice"]').forEach(cb=>cb.checked=selectedPlatforms.includes(cb.value));const oldGenres=canonicalGenres(g?.genre||'');document.querySelectorAll('input[name="genreChoice"]').forEach(cb=>cb.checked=oldGenres.includes(cb.value));const knownGenres=[...document.querySelectorAll('input[name="genreChoice"]')].map(cb=>cb.value);$('genreCustom').value=oldGenres.filter(x=>!knownGenres.includes(x)).join('، ');$('volumeGB').value=g?.volumeGB??'';$('players').value=String(g?.players||((g?.coop==='local2'||g?.coop==='localMulti')?2:1));$('tags').value=(g?.tags||[]).join(' ');$('description').value=g?.description||'';coverData=g?.cover||null;$('imageHint').textContent=g?.cover?'کاور فعلی حفظ می‌شود؛ برای تغییر، عکس جدید انتخاب کن.':'برای بهترین نتیجه، عکس عمودی کاور بازی را انتخاب کن.';$('editor').showModal()}
+function openForm(g=null){$('gameForm').reset();coverData=null;coverDeleteRequested=false;$('gameId').value=g?.id||'';$('formTitle').textContent=g?'ویرایش بازی':'افزودن بازی';$('gameName').value=g?.name||'';const selectedPlatforms=String(g?.platform||'PS5').split(/\s*\/\s*|,|،/).map(x=>x.trim());document.querySelectorAll('input[name="platformChoice"]').forEach(cb=>cb.checked=selectedPlatforms.includes(cb.value));const oldGenres=canonicalGenres(g?.genre||'');document.querySelectorAll('input[name="genreChoice"]').forEach(cb=>cb.checked=oldGenres.includes(cb.value));const knownGenres=[...document.querySelectorAll('input[name="genreChoice"]')].map(cb=>cb.value);$('genreCustom').value=oldGenres.filter(x=>!knownGenres.includes(x)).join('، ');$('volumeGB').value=g?.volumeGB??'';$('players').value=String(g?.players||((g?.coop==='local2'||g?.coop==='localMulti')?2:1));$('tags').value=(g?.tags||[]).join(' ');$('description').value=g?.description||'';$('importantNote').value=g?.importantNote||'';coverData=g?.cover||null;$('imageHint').textContent=g?.cover?'کاور فعلی حفظ می‌شود؛ برای تغییر، عکس جدید انتخاب کن.':'برای بهترین نتیجه، عکس عمودی کاور بازی را انتخاب کن.';$('deleteCoverBtn').style.display=(g?.cover&&String(g.cover).startsWith('./images/ps4/'))?'inline-flex':'none';$('editor').showModal()}
 function editGame(g){openForm(g)}
 
 async function fetchCoverJson(sourceUrl){
@@ -569,7 +569,7 @@ $('githubLogoutBtn').onclick=async()=>{try{await apiCall('/auth/logout',{method:
 loadStoreInfo();
 
 $('addBtn').onclick=()=>{if(isAdmin)openForm()};$('closeForm').onclick=$('cancelForm').onclick=()=>$('editor').close();
-$('coverFile').onchange=e=>{let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{coverData=r.result;$('imageHint').textContent='عکس انتخاب شد؛ هنگام ذخیره به WebP تبدیل می‌شود.'};r.onerror=()=>alert('خواندن فایل عکس ناموفق بود.');r.readAsDataURL(f)};
+$('coverFile').onchange=e=>{let f=e.target.files[0];if(!f)return;coverDeleteRequested=false;let r=new FileReader();r.onload=()=>{coverData=r.result;$('imageHint').textContent='عکس انتخاب شد؛ هنگام ذخیره به WebP تبدیل می‌شود.'};r.onerror=()=>alert('خواندن فایل عکس ناموفق بود.');r.readAsDataURL(f)};
 $('gameForm').onsubmit=async e=>{
  e.preventDefault();
  if(!isAdmin){alert('برای ذخیره عمومی بازی، ابتدا با GitHub وارد مدیریت شو.');return;}
@@ -579,18 +579,24 @@ $('gameForm').onsubmit=async e=>{
   const existing=await allGames(),id=$('gameId').value||crypto.randomUUID(),old=existing.find(g=>g.id===id);
   const latestCreated=existing.reduce((m,g)=>Math.max(m,Number(g.created)||0),0),created=old?(Number(old.created)||Date.now()):Math.max(Date.now(),latestCreated+1);
   const name=$('gameName').value.trim();
-  let cover=coverData||old?.cover||null;
+  let cover=coverDeleteRequested?null:(coverData||old?.cover||null);
   if(typeof cover==='string'&&cover.startsWith('data:image/')){ $('imageHint').textContent='در حال تبدیل عکس به WebP و آپلود در GitHub…';cover=await uploadCoverData(name,cover); }
-  else if(!cover){
+  else if(!cover&&!coverDeleteRequested){
    $('imageHint').textContent='در حال جست‌وجوی کاور در فروشگاه‌های رسمی و سپس ویکی‌پدیا…';
    const found=await findCoverForGame({name,platform:[...document.querySelectorAll('input[name="platformChoice"]:checked')].map(cb=>cb.value).join(' / ')});
    if(found){cover=await downloadCoverAsWebP(name,found.url);}
   }
-  const g={id,name,platform:[...document.querySelectorAll('input[name="platformChoice"]:checked')].map(cb=>cb.value).join(' / '),genre:[...new Set([...document.querySelectorAll('input[name="genreChoice"]:checked')].map(cb=>cb.value).concat($('genreCustom').value.split(/[،,;]+/).map(x=>x.trim()).filter(Boolean)))].join('، '),volumeGB:$('volumeGB').value.trim()===''?null:Number($('volumeGB').value),players:Number($('players').value),tags:cleanTags($('tags').value),description:$('description').value.trim(),cover,created};
-  await saveGame(g);await persistRemoteCatalog();$('sort').value='new';$('editor').close();await render();alert(cover?'بازی و کاور WebP با موفقیت در GitHub ذخیره شد.':'بازی ذخیره شد؛ کاور پیدا نشد و می‌توانی بعداً دریافت کاورها را اجرا کنی.');
+  const g={id,name,platform:[...document.querySelectorAll('input[name="platformChoice"]:checked')].map(cb=>cb.value).join(' / '),genre:[...new Set([...document.querySelectorAll('input[name="genreChoice"]:checked')].map(cb=>cb.value).concat($('genreCustom').value.split(/[،,;]+/).map(x=>x.trim()).filter(Boolean)))].join('، '),volumeGB:$('volumeGB').value.trim()===''?null:Number($('volumeGB').value),players:Number($('players').value),tags:cleanTags($('tags').value),description:$('description').value.trim(),importantNote:$('importantNote').value.trim(),cover,created};
+  await saveGame(g);await persistRemoteCatalog();if(old?.cover&&old.cover!==cover&&String(old.cover).startsWith('./images/ps4/')){try{await apiCall('/api/image-delete',{method:'POST',body:JSON.stringify({path:old.cover})});}catch(cleanErr){console.warn('Old cover cleanup failed',cleanErr);}}$('sort').value='new';$('editor').close();await render();alert(cover?'بازی و کاور WebP با موفقیت در GitHub ذخیره شد.':(coverDeleteRequested?'بازی ذخیره شد و کاور حذف شد.':'بازی ذخیره شد؛ کاور پیدا نشد و می‌توانی بعداً دریافت کاورها را اجرا کنی.'));
  }catch(err){alert('ذخیره کامل انجام نشد: '+err.message+'\nاگر بازی در همین دستگاه ثبت شده باشد، پس از رفع خطا دوباره همگام‌سازی کن.');console.error(err)}
  finally{submitBtn.disabled=false;}
 };
+function openReport(g){if(!g)return;reportGame=g;$('reportForm').reset();$('reportGameLabel').textContent='بازی: '+g.name+' | '+g.platform;$('reportStatus').textContent='';$('reportDialog').showModal()}
+$('closeReport').onclick=$('cancelReport').onclick=()=>$('reportDialog').close();
+$('reportForm').onsubmit=async e=>{e.preventDefault();if(!reportGame)return;const categories=[...document.querySelectorAll('input[name=reportCategory]:checked')].map(x=>x.value);if(!categories.length){$('reportStatus').textContent='حداقل یک مورد را انتخاب کن.';return;}const btn=$('reportForm').querySelector('button[type=submit]');btn.disabled=true;$('reportStatus').textContent='در حال ارسال…';try{await apiCall('/api/reports',{method:'POST',body:JSON.stringify({gameId:reportGame.id,gameName:reportGame.name,platform:reportGame.platform,categories,description:$('reportDescription').value.trim()})});$('reportStatus').textContent='گزارش با موفقیت ثبت شد. ممنون از اطلاع‌رسانی.';setTimeout(()=>$('reportDialog').close(),900);}catch(err){$('reportStatus').textContent='ارسال گزارش انجام نشد: '+err.message;}finally{btn.disabled=false;}};
+$('deleteCoverBtn').onclick=()=>{if(!isAdmin)return;if(!confirm('کاور فعلی این بازی از سایت حذف شود؟'))return;coverData=null;coverDeleteRequested=true;$('coverFile').value='';$('imageHint').textContent='کاور حذف خواهد شد؛ برای این بازی تصویری نمایش داده نمی‌شود.';$('deleteCoverBtn').style.display='none';};
+async function loadReports(){const data=await apiCall('/api/reports',{method:'GET'});const list=$('reportsList');if(!data.reports?.length){list.textContent='هنوز گزارشی ثبت نشده است.';return;}list.innerHTML=data.reports.sort((a,b)=>(b.created||0)-(a.created||0)).map(r=>`<article class="card" style="margin-bottom:10px;padding:12px"><strong>${esc(r.gameName||'بازی نامشخص')}</strong><div class="meta">${esc(r.platform||'')} · ${new Date(r.created).toLocaleString('fa-IR')} · ${esc(r.status||'جدید')}</div><p>${(r.categories||[]).map(esc).join('، ')}</p>${r.description?`<p>${esc(r.description)}</p>`:''}<div class="actions"><button class="secondary" data-resolve-report="${esc(r.id)}">${r.status==='resolved'?'بازگشایی':'علامت‌گذاری به‌عنوان رسیدگی‌شده'}</button><button class="danger" data-delete-report="${esc(r.id)}">حذف گزارش</button></div></article>`).join('');list.querySelectorAll('[data-resolve-report]').forEach(b=>b.onclick=async()=>{try{await apiCall('/api/reports',{method:'PATCH',body:JSON.stringify({id:b.dataset.resolveReport,status:b.textContent==='بازگشایی'?'new':'resolved'})});await loadReports();}catch(e){alert(e.message)}});list.querySelectorAll('[data-delete-report]').forEach(b=>b.onclick=async()=>{if(!confirm('این گزارش حذف شود؟'))return;try{await apiCall('/api/reports',{method:'DELETE',body:JSON.stringify({id:b.dataset.deleteReport})});await loadReports();}catch(e){alert(e.message)}});}
+$('reportsBtn').onclick=async()=>{$('reportsDialog').showModal();$('reportsList').textContent='در حال دریافت گزارش‌ها…';try{await loadReports()}catch(e){$('reportsList').textContent='دریافت گزارش‌ها ناموفق بود: '+e.message}};$('closeReports').onclick=()=>$('reportsDialog').close();
 $('resetFiltersBtn').onclick=()=>{$('sort').value='new';$('platformFilter').value='';$('genreFilter').value='';$('coopFilter').value='';render()};
 $('search').oninput=()=>{ $('clearSearch').classList.toggle('visible',!!$('search').value);render();};
 $('clearSearch').onclick=()=>{$('search').value='';$('clearSearch').classList.remove('visible');render();$('search').focus();};
