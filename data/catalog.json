@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:06:30.394Z",
+  "updatedAt": "2026-12-29T14:08:31.847Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4509,8 +4509,9 @@
       "id": "ps5:assassin_s_creed_shadows",
       "name": "Assassin’s Creed Shadows",
       "platform": "PS5",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
       "volumeGB": 143,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -4518,13 +4519,8 @@
         "#PlayStation5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "coverLookup": "Assassin’s Creed Shadows",
-      "created": 1798502282572,
-      "source": "ps5-list",
-      "xboxListed": true,
-      "players": 1,
-      "coop": ""
+      "cover": "./images/ps4/assassin-s-creed-shadows.webp",
+      "created": 1798502282572
     },
     {
       "id": "ps5:assetto_corsa_competizione",
