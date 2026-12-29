@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:53:05.253Z",
+  "updatedAt": "2026-12-29T20:54:12.906Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2011,13 +2011,12 @@
         "#PS5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "importantNote": "zirnvis",
-      "importantNoteType": "info",
+      "warningNote": "sssssssssssss",
+      "infoNote": "zirnvis",
+      "importantNote": "",
+      "importantNoteType": "",
       "cover": "./images/ps4/assassin-s-creed-mirage.webp",
-      "created": 1799999999983,
-      "coop": "",
-      "coverLookup": "Assassin’s Creed Mirage",
-      "xboxListed": true
+      "created": 1799999999983
     },
     {
       "id": "list:180",
