@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:58:06.068Z",
+  "updatedAt": "2026-12-29T14:00:37.324Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2445,7 +2445,9 @@
       "id": "list:201",
       "name": "Wanted: Dead",
       "platform": "PS4",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -2453,13 +2455,8 @@
         "#PlayStation"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999800,
-      "source": "user-list",
-      "coverLookup": "Wanted: Dead",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/wanted-dead.webp",
+      "created": 1799999999800
     },
     {
       "id": "list:202",
