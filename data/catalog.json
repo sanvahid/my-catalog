@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:33:14.788Z",
+  "updatedAt": "2026-12-29T12:34:17.264Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -3029,7 +3029,9 @@
       "id": "list:36",
       "name": "Call of Duty: Black Ops II",
       "platform": "PS4 / PS5",
-      "genre": "اکشن و تیراندازی",
+      "genre": "اکشن، تیراندازی",
+      "volumeGB": 30.5,
+      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3038,14 +3040,8 @@
         "#PS5"
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": null,
-      "created": 1799999999965,
-      "source": "user-list",
-      "coverLookup": "Call of Duty: Black Ops II",
-      "year": "",
-      "players": "",
-      "volumeGB": 30.5,
-      "coop": ""
+      "cover": "./images/ps4/call-of-duty-black-ops-ii.webp",
+      "created": 1799999999965
     },
     {
       "id": "list:37",
