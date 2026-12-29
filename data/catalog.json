@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:41:18.597Z",
+  "updatedAt": "2026-12-29T20:13:17.036Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -100,8 +100,6 @@
       "name": "Kena: Bridge of Spirits",
       "platform": "PS4 / PS5",
       "genre": "ماجراجویی، نقش‌آفرینی",
-      "volumeGB": 20.5,
-      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -112,8 +110,12 @@
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
       "cover": "./images/ps4/kena-bridge-of-spirits.webp",
       "created": 1799999999900,
+      "source": "user-list",
+      "coverLookup": "Kena Bridge of Spirits",
+      "year": "",
+      "players": 1,
       "coop": "",
-      "coverLookup": "Kena Bridge of Spirits"
+      "volumeGB": 20.5
     },
     {
       "id": "list:102",
@@ -206,8 +208,6 @@
       "name": "The LEGO Ninjago Movie Videogame",
       "platform": "PS4",
       "genre": "پلتفرمر، خانوادگی و مهمانی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -217,7 +217,12 @@
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
       "cover": "./images/ps4/the-lego-ninjago-movie-videogame.webp",
       "created": 1799999999895,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "The LEGO Ninjago Movie Videogame",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:107",
@@ -287,8 +292,6 @@
       "name": "Assassin's Creed Origins",
       "platform": "PS4 / Xbox",
       "genre": "اکشن و ماجراجویی",
-      "volumeGB": null,
-      "players": "",
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -300,11 +303,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-origins.webp",
       "created": 1799999999990,
-      "coop": "",
       "source": "user-list",
       "coverLookup": "Assassin's Creed Origins",
       "year": "",
-      "xboxListed": true
+      "players": "",
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:110",
@@ -325,8 +330,8 @@
       "coverLookup": "Lies of P",
       "year": "",
       "players": "",
-      "volumeGB": 51.9,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 51.9
     },
     {
       "id": "list:111",
@@ -410,8 +415,8 @@
       "coverLookup": "Little Nightmares II",
       "year": "",
       "players": "",
-      "volumeGB": 5.4,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 5.4
     },
     {
       "id": "list:115",
@@ -438,8 +443,6 @@
       "name": "Mafia: Definitive Edition",
       "platform": "PS4 / Xbox",
       "genre": "اکشن و ماجراجویی",
-      "volumeGB": null,
-      "players": "",
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -451,19 +454,19 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/mafia-definitive-edition.webp",
       "created": 1799999999885,
-      "coop": "",
       "source": "user-list",
       "coverLookup": "Mafia: Definitive Edition",
       "year": "",
-      "xboxListed": true
+      "players": "",
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:117",
       "name": "Mafia II: Definitive Edition",
       "platform": "PS4 / Xbox",
       "genre": "اکشن و ماجراجویی",
-      "volumeGB": null,
-      "players": "",
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -475,11 +478,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/mafia-ii-definitive-edition.webp",
       "created": 1799999999884,
-      "coop": "",
       "source": "user-list",
       "coverLookup": "Mafia II: Definitive Edition",
       "year": "",
-      "xboxListed": true
+      "players": "",
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:118",
@@ -509,8 +514,6 @@
       "name": "Marvel’s Avengers",
       "platform": "PS4",
       "genre": "اکشن و ماجراجویی",
-      "volumeGB": null,
-      "players": "",
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -520,18 +523,18 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/marvel-s-avengers.webp",
       "created": 1799999999882,
-      "coop": "",
       "source": "user-list",
       "coverLookup": "Marvel’s Avengers",
-      "year": ""
+      "year": "",
+      "players": "",
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:12",
       "name": "Assassin's Creed Freedom Cry",
       "platform": "PS4",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -541,7 +544,12 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-freedom-cry.webp",
       "created": 1799999999989,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Assassin's Creed Freedom Cry",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:120",
@@ -562,8 +570,8 @@
       "coverLookup": "Marvel’s Spider-Man",
       "year": "",
       "players": "",
-      "volumeGB": 70.3,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 70.3
     },
     {
       "id": "list:121",
@@ -584,8 +592,8 @@
       "coverLookup": "Marvel’s Spider-Man: Miles Morales",
       "year": "",
       "players": "",
-      "volumeGB": 52.5,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 52.5
     },
     {
       "id": "list:122",
@@ -652,8 +660,6 @@
       "name": "Metro Exodus",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -665,17 +671,19 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/metro-exodus.webp",
       "created": 1799999999876,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Metro Exodus",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:126",
       "name": "Middle-earth: Shadow of War",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -687,9 +695,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/middle-earth-shadow-of-war.webp",
       "created": 1799999999875,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Middle-earth: Shadow of War",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:127",
@@ -762,8 +774,6 @@
       "name": "Assassin's Creed III Remastered",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -775,17 +785,19 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-iii-remastered.webp",
       "created": 1799999999988,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Assassin's Creed III Remastered",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:130",
       "name": "Mount & Blade II: Bannerlord",
       "platform": "PS4",
       "genre": "ماجراجویی، نقش‌آفرینی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -795,7 +807,12 @@
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
       "cover": "./images/ps4/mount-blade-ii-bannerlord.webp",
       "created": 1799999999871,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Mount & Blade II: Bannerlord",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:131",
@@ -818,9 +835,9 @@
       "coverLookup": "NBA 2K26",
       "year": "",
       "players": "",
-      "volumeGB": 117,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 117
     },
     {
       "id": "list:132",
@@ -956,8 +973,6 @@
       "name": "Outlast 2",
       "platform": "PS4",
       "genre": "ترسناک، بقا",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -967,15 +982,18 @@
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
       "cover": "./images/ps4/outlast-2.webp",
       "created": 1799999999863,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Outlast 2",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:139",
       "name": "Overcooked! 2",
       "platform": "PS4 / Xbox",
       "genre": "پلتفرمر، خانوادگی و مهمانی",
-      "volumeGB": null,
-      "players": 2,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -987,17 +1005,19 @@
       "description": "بازی همکاری گروهی و آشپزی سریع؛ بازیکنان باید سفارش‌ها را در آشپزخانه‌های شلوغ آماده کنند.",
       "cover": "./images/ps4/overcooked-2.webp",
       "created": 1799999999862,
-      "coop": "localMulti",
+      "source": "user-list",
       "coverLookup": "Overcooked! 2",
-      "xboxListed": true
+      "year": "",
+      "players": 2,
+      "xboxListed": true,
+      "coop": "localMulti",
+      "volumeGB": null
     },
     {
       "id": "list:14",
       "name": "Assassin's Creed IV: Black Flag",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -1009,17 +1029,19 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-iv-black-flag.webp",
       "created": 1799999999987,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Assassin's Creed IV Black Flag",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:140",
       "name": "PAYDAY 2: Crimewave Edition",
       "platform": "PS4",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -1029,7 +1051,12 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/payday-2-crimewave-edition.webp",
       "created": 1799999999861,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "PAYDAY 2: Crimewave Edition",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:141",
@@ -1056,8 +1083,6 @@
       "name": "PES 2018",
       "platform": "PS4",
       "genre": "ورزشی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#ورزشی",
         "#مسابقه‌ای",
@@ -1067,7 +1092,12 @@
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
       "cover": "./images/ps4/pes-2018.webp",
       "created": 1799999999859,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "PES 2018",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:143",
@@ -1094,8 +1124,6 @@
       "name": "Ratchet & Clank",
       "platform": "PS4",
       "genre": "پلتفرمر، خانوادگی و مهمانی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -1105,7 +1133,12 @@
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
       "cover": "./images/ps4/ratchet-clank.webp",
       "created": 1799999999857,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Ratchet & Clank",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:145",
@@ -1149,8 +1182,8 @@
       "coverLookup": "Red Dead Redemption",
       "year": "",
       "players": "",
-      "volumeGB": 9.1,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 9.1
     },
     {
       "id": "list:147",
@@ -1196,9 +1229,9 @@
       "coverLookup": "Resident Evil 2",
       "year": "",
       "players": "",
-      "volumeGB": 23,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 23
     },
     {
       "id": "list:149",
@@ -1221,17 +1254,15 @@
       "coverLookup": "Resident Evil 3",
       "year": "",
       "players": "",
-      "volumeGB": 21.5,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 21.5
     },
     {
       "id": "list:15",
       "name": "Assassin's Creed Odyssey",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -1243,9 +1274,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-odyssey.webp",
       "created": 1799999999986,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Assassin's Creed Odyssey",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:150",
@@ -1268,9 +1303,9 @@
       "coverLookup": "Resident Evil 4",
       "year": "",
       "players": "",
-      "volumeGB": 76.4,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 76.4
     },
     {
       "id": "list:151",
@@ -1428,9 +1463,9 @@
       "coverLookup": "Resident Evil Village",
       "year": "",
       "players": "",
-      "volumeGB": 41.5,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 41.5
     },
     {
       "id": "list:158",
@@ -1477,8 +1512,6 @@
       "name": "Assassin's Creed Syndicate",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -1490,9 +1523,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-syndicate.webp",
       "created": 1799999999985,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Assassin's Creed Syndicate",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:160",
@@ -1522,8 +1559,6 @@
       "name": "Sekiro: Shadows Die Twice",
       "platform": "PS4",
       "genre": "ماجراجویی، نقش‌آفرینی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -1533,7 +1568,12 @@
       "description": "اکشن ماجراجویی با محوریت شمشیرزنی دقیق، دفاع و زمان‌بندی در ژاپن فئودال.",
       "cover": "./images/ps4/sekiro-shadows-die-twice.webp",
       "created": 1799999999840,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Sekiro: Shadows Die Twice",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:162",
@@ -1597,16 +1637,14 @@
       "coverLookup": "Sifu",
       "year": "",
       "players": "",
-      "volumeGB": 7.3,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 7.3
     },
     {
       "id": "list:165",
       "name": "Sleeping Dogs: Definitive Edition",
       "platform": "PS4",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -1616,7 +1654,12 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/sleeping-dogs-definitive-edition.webp",
       "created": 1799999999836,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Sleeping Dogs: Definitive Edition",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:166",
@@ -1646,8 +1689,6 @@
       "name": "Sniper: Ghost Warrior Contracts",
       "platform": "PS4",
       "genre": "اکشن، مبارزه‌ای",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#مبارزه‌ای",
@@ -1657,7 +1698,12 @@
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
       "cover": "./images/ps4/sniper-ghost-warrior-contracts.webp",
       "created": 1799999999834,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Sniper: Ghost Warrior Contracts",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:168",
@@ -1680,9 +1726,9 @@
       "coverLookup": "SnowRunner",
       "year": "",
       "players": "",
-      "volumeGB": 37.2,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 37.2
     },
     {
       "id": "list:169",
@@ -1712,8 +1758,6 @@
       "name": "Assassin's Creed Unity",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -1725,9 +1769,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-unity.webp",
       "created": 1799999999984,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Assassin's Creed Unity",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:170",
@@ -1748,8 +1796,8 @@
       "coverLookup": "Sonic Superstars",
       "year": "",
       "players": "",
-      "volumeGB": 9.5,
-      "coop": "local2"
+      "coop": "local2",
+      "volumeGB": 9.5
     },
     {
       "id": "list:171",
@@ -1859,8 +1907,8 @@
       "coverLookup": "Stray",
       "year": "",
       "players": "",
-      "volumeGB": 7.9,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 7.9
     },
     {
       "id": "list:176",
@@ -1881,8 +1929,8 @@
       "coverLookup": "Street Fighter 6",
       "year": "",
       "players": "",
-      "volumeGB": 54.5,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 54.5
     },
     {
       "id": "list:177",
@@ -1943,16 +1991,14 @@
       "coverLookup": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
       "year": "",
       "players": "",
-      "volumeGB": 7.9,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 7.9
     },
     {
       "id": "list:18",
       "name": "Assassin's Creed Mirage",
       "platform": "PS4 / PS5 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": 65.5,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -1965,9 +2011,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-mirage.webp",
       "created": 1799999999983,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Assassin’s Creed Mirage",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": 65.5
     },
     {
       "id": "list:180",
@@ -2117,8 +2167,8 @@
       "coverLookup": "The Last of Us Part II",
       "year": "",
       "players": "",
-      "volumeGB": 104,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 104
     },
     {
       "id": "list:187",
@@ -2159,8 +2209,8 @@
       "coverLookup": "The Quarry",
       "year": "",
       "players": "",
-      "volumeGB": 48.7,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 48.7
     },
     {
       "id": "list:189",
@@ -2190,8 +2240,6 @@
       "name": "Assassin's Creed Rogue Remastered",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2203,9 +2251,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-rogue-remastered.webp",
       "created": 1799999999982,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Assassin’s Creed Rogue Remastered",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:190",
@@ -2295,8 +2347,6 @@
       "name": "Uncharted: Drake’s Fortune",
       "platform": "PS4",
       "genre": "ماجراجویی، داستانی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#داستانی",
         "#ماجراجویی",
@@ -2306,7 +2356,12 @@
       "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
       "cover": "./images/ps4/uncharted-drake-s-fortune.webp",
       "created": 1799999999807,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Uncharted: Drake’s Fortune",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:195",
@@ -2333,8 +2388,6 @@
       "name": "Uncharted: The Nathan Drake Collection",
       "platform": "PS4",
       "genre": "ماجراجویی، داستانی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#داستانی",
         "#ماجراجویی",
@@ -2344,15 +2397,18 @@
       "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
       "cover": "./images/ps4/uncharted-the-nathan-drake-collection.webp",
       "created": 1799999999805,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Uncharted: The Nathan Drake Collection",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:197",
       "name": "Uncharted 4: A Thief’s End",
       "platform": "PS4",
       "genre": "ماجراجویی، داستانی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#داستانی",
         "#ماجراجویی",
@@ -2362,7 +2418,12 @@
       "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
       "cover": "./images/ps4/uncharted-4-a-thief-s-end.webp",
       "created": 1799999999804,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Uncharted 4: A Thief’s End",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:198",
@@ -2415,6 +2476,8 @@
       "name": "A Way Out",
       "platform": "PS4 / Xbox",
       "genre": "پلتفرمر، خانوادگی و مهمانی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -2426,21 +2489,17 @@
       "description": "ماجرایی دونفره و داستان‌محور؛ دو بازیکن باید با همکاری و هماهنگی مسیر فرار و ادامه داستان را پیش ببرند.",
       "cover": "./images/a-way-out-1798499309924.jpg",
       "created": 1799999999999,
-      "source": "user-list",
       "coverLookup": "A Way Out",
-      "year": "",
-      "players": 1,
       "xboxListed": true,
       "coop": "local2",
-      "volumeGB": null
+      "source": "user-list",
+      "year": ""
     },
     {
       "id": "list:20",
       "name": "Assassin's Creed: The Ezio Collection",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2452,9 +2511,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-the-ezio-collection.webp",
       "created": 1799999999981,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Assassin's Creed The Ezio Collection",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:200",
@@ -2475,16 +2538,14 @@
       "coverLookup": "Until Dawn",
       "year": "",
       "players": "",
-      "volumeGB": 53.2,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 53.2
     },
     {
       "id": "list:201",
       "name": "Wanted: Dead",
       "platform": "PS4",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -2494,7 +2555,12 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/wanted-dead.webp",
       "created": 1799999999800,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Wanted: Dead",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:202",
@@ -2525,8 +2591,6 @@
       "name": "Watch Dogs 2",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2538,17 +2602,19 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/watch-dogs-2.webp",
       "created": 1799999999798,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Watch Dogs2",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:204",
       "name": "Watch Dogs: Complete Edition",
       "platform": "PS4",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2558,15 +2624,18 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/watch-dogs-complete-edition.webp",
       "created": 1799999999797,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Watch Dogs: Complete Edition",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:205",
       "name": "Watch Dogs: Legion",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2578,17 +2647,19 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/watch-dogs-legion.webp",
       "created": 1799999999796,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Watch Dogs: Legion",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:206",
       "name": "Wo Long: Fallen Dynasty",
       "platform": "PS4 / PS5 / Xbox",
       "genre": "ماجراجویی، نقش‌آفرینی",
-      "volumeGB": 39.8,
-      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -2601,17 +2672,19 @@
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
       "cover": "./images/ps4/wo-long-fallen-dynasty.webp",
       "created": 1799999999795,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Wo Long fallen Dynasty",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": 39.8
     },
     {
       "id": "list:207",
       "name": "World War Z: Aftermath",
       "platform": "PS4",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -2621,7 +2694,12 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/world-war-z-aftermath.webp",
       "created": 1799999999794,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "World War Z: Aftermath",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:208",
@@ -2668,8 +2746,6 @@
       "name": "Assassin's Creed Valhalla",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2681,9 +2757,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-valhalla.webp",
       "created": 1799999999980,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Assassin's Creed Valhalla",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:22",
@@ -2730,8 +2810,6 @@
       "name": "Batman: Arkham Knight",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -2743,9 +2821,13 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/batman-arkham-knight.webp",
       "created": 1799999999977,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Batman: Arkham Knight",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:25",
@@ -2815,8 +2897,6 @@
       "name": "BioShock: The Collection",
       "platform": "PS4",
       "genre": "ماجراجویی، نقش‌آفرینی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -2826,7 +2906,12 @@
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
       "cover": "./images/ps4/bioshock-the-collection.webp",
       "created": 1799999999973,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "BioShock: The Collection",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:29",
@@ -2853,6 +2938,8 @@
       "name": "Ace Combat 7: Skies Unknown",
       "platform": "PS4 / Xbox",
       "genre": "مسابقه‌ای",
+      "volumeGB": null,
+      "players": "",
       "tags": [
         "#رانندگی",
         "#مسابقه‌ای",
@@ -2864,13 +2951,11 @@
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
       "cover": "./images/ps4/ace-combat-7-skies-unknown.webp",
       "created": 1799999999998,
+      "coop": "",
       "source": "user-list",
       "coverLookup": "Ace Combat 7: Skies Unknown",
       "year": "",
-      "players": "",
-      "xboxListed": true,
-      "coop": "",
-      "volumeGB": null
+      "xboxListed": true
     },
     {
       "id": "list:30",
@@ -2920,8 +3005,6 @@
       "name": "Call of Duty: Advanced Warfare",
       "platform": "PS4",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -2931,15 +3014,18 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-advanced-warfare.webp",
       "created": 1799999999969,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Call of Duty: Advanced Warfare",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:33",
       "name": "Call of Duty: Black Ops 4",
       "platform": "PS4",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -2949,15 +3035,18 @@
       "description": "# فقط زامبی در دست رس است #\nتجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops-4.webp",
       "created": 1799999999968,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Call of Duty: Black Ops 4",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:34",
       "name": "Call of Duty: Black Ops Cold War",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -2969,17 +3058,19 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops-cold-war.webp",
       "created": 1799999999967,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Call of Duty: Black Ops Cold War",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:35",
       "name": "Call of Duty: Black Ops",
       "platform": "PS4 / PS5",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": 26.6,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -2990,16 +3081,18 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops.webp",
       "created": 1799999999966,
+      "source": "user-list",
+      "coverLookup": "Call of Duty: Black Ops",
+      "year": "",
+      "players": 1,
       "coop": "",
-      "coverLookup": "Call of Duty: Black Ops"
+      "volumeGB": 26.6
     },
     {
       "id": "list:36",
       "name": "Call of Duty: Black Ops II",
       "platform": "PS4 / PS5",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": 30.5,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3010,16 +3103,18 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops-ii.webp",
       "created": 1799999999965,
+      "source": "user-list",
+      "coverLookup": "Call of Duty: Black Ops II",
+      "year": "",
+      "players": 1,
       "coop": "",
-      "coverLookup": "Call of Duty: Black Ops II"
+      "volumeGB": 30.5
     },
     {
       "id": "list:37",
       "name": "Call of Duty: Black Ops III",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3031,17 +3126,19 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops-iii.webp",
       "created": 1799999999964,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Call of Duty: Black Ops III",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:38",
       "name": "Call of Duty: Ghosts",
       "platform": "PS4",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3051,15 +3148,18 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-ghosts.webp",
       "created": 1799999999963,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Call of Duty: Ghosts",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:39",
       "name": "Call of Duty: Modern Warfare Remastered",
       "platform": "PS4",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3069,7 +3169,12 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-modern-warfare-remastered.webp",
       "created": 1799999999962,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Call of Duty: Modern Warfare Remastered",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:4",
@@ -3096,8 +3201,6 @@
       "name": "Call of Duty: WWII",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3109,17 +3212,19 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-wwii.webp",
       "created": 1799999999961,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Call of Duty: WWII",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:41",
       "name": "Call of Duty: Infinite Warfare",
       "platform": "PS4",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3129,15 +3234,18 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-infinite-warfare.webp",
       "created": 1799999999960,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Call of Duty: Infinite Warfare",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:42",
       "name": "Call of Duty: Black Ops 6",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3149,9 +3257,13 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops-6.webp",
       "created": 1799999999959,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Call of Duty: Black Ops 6",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:43",
@@ -3221,8 +3333,6 @@
       "name": "Control",
       "platform": "PS4 / PS5 / Xbox",
       "genre": "ماجراجویی، نقش‌آفرینی",
-      "volumeGB": 26.8,
-      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -3235,9 +3345,13 @@
       "description": "اکشن ماورایی در ساختمانی اسرارآمیز؛ از توانایی‌های ویژه و محیط اطراف برای پیشروی استفاده کن.",
       "cover": "./images/ps4/control.webp",
       "created": 1799999999955,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Control",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": 26.8
     },
     {
       "id": "list:47",
@@ -3260,9 +3374,9 @@
       "coverLookup": "Crash Bandicoot 4: It’s About Time",
       "year": "",
       "players": "",
-      "volumeGB": 21.1,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 21.1
     },
     {
       "id": "list:48",
@@ -3374,9 +3488,9 @@
       "coverLookup": "Cyberpunk 2077",
       "year": "",
       "players": "",
-      "volumeGB": 145,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 145
     },
     {
       "id": "list:52",
@@ -3537,8 +3651,8 @@
       "coverLookup": "Devil May Cry 5",
       "year": "",
       "players": "",
-      "volumeGB": 43.4,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 43.4
     },
     {
       "id": "list:6",
@@ -3561,17 +3675,15 @@
       "coverLookup": "Alan Wake Remastered",
       "year": "",
       "players": "",
-      "volumeGB": 29,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 29
     },
     {
       "id": "list:60",
       "name": "DmC: Devil May Cry Definitive Edition",
       "platform": "PS4",
       "genre": "اکشن، مبارزه‌ای",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#مبارزه‌ای",
@@ -3581,7 +3693,12 @@
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
       "cover": "./images/ps4/dmc-devil-may-cry-definitive-edition.webp",
       "created": 1799999999941,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "DmC: Devil May Cry Definitive Edition",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:61",
@@ -3693,9 +3810,9 @@
       "coverLookup": "EA SPORTS FC 27",
       "year": "",
       "players": "",
-      "volumeGB": 68.4,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 68.4
     },
     {
       "id": "list:66",
@@ -3748,8 +3865,6 @@
       "name": "Expeditions: A MudRunner Game",
       "platform": "PS4",
       "genre": "مسابقه‌ای",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#رانندگی",
         "#مسابقه‌ای",
@@ -3759,7 +3874,12 @@
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
       "cover": "./images/ps4/expeditions-a-mudrunner-game.webp",
       "created": 1799999999933,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Expeditions: A MudRunner Game",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:69",
@@ -3786,6 +3906,8 @@
       "name": "Alien: Isolation",
       "platform": "PS4",
       "genre": "ترس و بقا",
+      "volumeGB": null,
+      "players": "",
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -3795,12 +3917,10 @@
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
       "cover": "./images/ps4/alien-isolation.webp",
       "created": 1799999999994,
+      "coop": "",
       "source": "user-list",
       "coverLookup": "Alien: Isolation",
-      "year": "",
-      "players": "",
-      "coop": "",
-      "volumeGB": null
+      "year": ""
     },
     {
       "id": "list:70",
@@ -3830,8 +3950,6 @@
       "name": "Far Cry 3 Classic Edition",
       "platform": "PS4 / Xbox",
       "genre": "اکشن، تیراندازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
@@ -3845,9 +3963,13 @@
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/far-cry-3-classic-edition.webp",
       "created": 1799999999930,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "FARCRY 3 Classic Edition",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:72",
@@ -4026,6 +4148,8 @@
       "name": "Angry Birds Star Wars",
       "platform": "PS4",
       "genre": "پلتفرمر، خانوادگی و مهمانی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -4035,12 +4159,10 @@
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
       "cover": "./images/ps4/angry-birds-star-wars.webp",
       "created": 1799999999993,
+      "coop": "",
       "source": "user-list",
       "coverLookup": "Angry Birds Star Wars",
-      "year": "",
-      "players": 1,
-      "coop": "",
-      "volumeGB": null
+      "year": ""
     },
     {
       "id": "list:80",
@@ -4061,16 +4183,14 @@
       "coverLookup": "God of War Ragnarök",
       "year": "",
       "players": "",
-      "volumeGB": 100,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 100
     },
     {
       "id": "list:81",
       "name": "God of War III Remastered",
       "platform": "PS4",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -4080,7 +4200,12 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/god-of-war-iii-remastered.webp",
       "created": 1799999999920,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "God of War III Remastered",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:82",
@@ -4123,9 +4248,9 @@
       "coverLookup": "Grand Theft Auto V",
       "year": "",
       "players": "",
-      "volumeGB": 89.4,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 89.4
     },
     {
       "id": "list:84",
@@ -4146,16 +4271,14 @@
       "coverLookup": "Grand Theft Auto: San Andreas",
       "year": "",
       "players": "",
-      "volumeGB": 22.5,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 22.5
     },
     {
       "id": "list:85",
       "name": "Guns, Gore & Cannoli",
       "platform": "PS4",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -4165,7 +4288,12 @@
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/guns-gore-cannoli.webp",
       "created": 1799999999916,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Guns, Gore & Cannoli",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:86",
@@ -4188,17 +4316,15 @@
       "coverLookup": "Hades",
       "year": "",
       "players": "",
-      "volumeGB": 8,
       "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "volumeGB": 8
     },
     {
       "id": "list:87",
       "name": "Harvest Moon: Light of Hope",
       "platform": "PS4",
       "genre": "شبیه‌سازی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#شبیه_سازی",
         "#مدیریت",
@@ -4208,7 +4334,12 @@
       "description": "بازی شبیه‌سازی با تمرکز بر مدیریت، ساخت‌وساز یا انجام فعالیت‌های نزدیک به دنیای واقعی.",
       "cover": "./images/ps4/harvest-moon-light-of-hope.webp",
       "created": 1799999999914,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Harvest Moon: Light of Hope",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:88",
@@ -4235,8 +4366,6 @@
       "name": "Hellblade: Senua’s Sacrifice",
       "platform": "PS4 / Xbox",
       "genre": "ماجراجویی، نقش‌آفرینی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -4248,9 +4377,13 @@
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
       "cover": "./images/ps4/hellblade-senua-s-sacrifice.webp",
       "created": 1799999999912,
-      "coop": "",
+      "source": "user-list",
       "coverLookup": "Hellblade: Senua's Sacrifice",
-      "xboxListed": true
+      "year": "",
+      "players": 1,
+      "xboxListed": true,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:9",
@@ -4380,8 +4513,6 @@
       "name": "Ice Age: Scrat’s Nutty Adventure",
       "platform": "PS4",
       "genre": "پلتفرمر، خانوادگی و مهمانی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -4391,7 +4522,12 @@
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
       "cover": "./images/ps4/ice-age-scrat-s-nutty-adventure.webp",
       "created": 1799999999906,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Ice Age: Scrat’s Nutty Adventure",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:96",
@@ -4418,8 +4554,6 @@
       "name": "Injustice 2: Legendary Edition",
       "platform": "PS4",
       "genre": "اکشن، مبارزه‌ای",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#اکشن",
         "#مبارزه‌ای",
@@ -4429,7 +4563,12 @@
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
       "cover": "./images/ps4/injustice-2-legendary-edition.webp",
       "created": 1799999999904,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Injustice 2: Legendary Edition",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:98",
@@ -4473,8 +4612,8 @@
       "coverLookup": "It Takes Two",
       "year": "",
       "players": "",
-      "volumeGB": 42.3,
-      "coop": "local2"
+      "coop": "local2",
+      "volumeGB": 42.3
     },
     {
       "id": "ps5:007_firstlight",
@@ -4482,7 +4621,6 @@
       "platform": "PS5",
       "genre": "اکشن و ماجراجویی",
       "volumeGB": 47.3,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -4491,10 +4629,11 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/007-firstlight.webp",
-      "created": 1798502282571,
-      "coop": "",
       "coverLookup": "007 FIRSTLIGHT",
-      "source": "ps5-list"
+      "created": 1798502282571,
+      "source": "ps5-list",
+      "players": 1,
+      "coop": ""
     },
     {
       "id": "ps5:a_plague_tale_requiem",
@@ -4542,7 +4681,6 @@
       "platform": "PS5",
       "genre": "اکشن و ماجراجویی",
       "volumeGB": 59.9,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -4551,10 +4689,11 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-black-flag-resynced.webp",
-      "created": 1798502282572,
-      "coop": "",
       "coverLookup": "Assassin's Creed Black Flag Resynced",
-      "source": "ps5-list"
+      "created": 1798502282572,
+      "source": "ps5-list",
+      "players": 1,
+      "coop": ""
     },
     {
       "id": "ps5:assassin_s_creed_shadows",
@@ -4562,7 +4701,6 @@
       "platform": "PS5",
       "genre": "اکشن و ماجراجویی",
       "volumeGB": 143,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -4571,10 +4709,11 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-shadows.webp",
-      "created": 1798502282572,
-      "coop": "",
       "coverLookup": "Assassin’s Creed Shadows",
-      "source": "ps5-list"
+      "created": 1798502282572,
+      "source": "ps5-list",
+      "players": 1,
+      "coop": ""
     },
     {
       "id": "ps5:assetto_corsa_competizione",
@@ -4653,9 +4792,9 @@
       "coverLookup": "Avatar Frontiers of Pandora",
       "created": 1798502282548,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:banishers_ghosts_of_new_eden",
@@ -4674,9 +4813,9 @@
       "coverLookup": "Banishers Ghosts of New Eden",
       "created": 1798502282549,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:black_myth_wukong",
@@ -4695,9 +4834,9 @@
       "coverLookup": "Black Myth Wukong",
       "created": 1798502282549,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:bleak_faith_forsaken",
@@ -4776,9 +4915,9 @@
       "coverLookup": "Call of Duty: Modern Warfare",
       "created": 1798502282578,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:captain_tsubasa_2_farsi",
@@ -4806,7 +4945,6 @@
       "platform": "PS5",
       "genre": "اکشن و ماجراجویی",
       "volumeGB": 41.1,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -4815,10 +4953,11 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/clair-obscur-expedition-33.webp",
-      "created": 1798502282551,
-      "coop": "",
       "coverLookup": "Clair Obscur Expedition 33",
-      "source": "ps5-list"
+      "created": 1798502282551,
+      "source": "ps5-list",
+      "players": 1,
+      "coop": ""
     },
     {
       "id": "ps5:crimson_desert",
@@ -4837,9 +4976,9 @@
       "coverLookup": "Crimson Desert",
       "created": 1798502282552,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:cronos_the_new_dawn",
@@ -4898,9 +5037,9 @@
       "coverLookup": "Dead Island 2",
       "created": 1798502282516,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:dead_space",
@@ -4919,9 +5058,9 @@
       "coverLookup": "Dead Space",
       "created": 1798502282516,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:death_stranding_2_on_the_beach",
@@ -4949,7 +5088,6 @@
       "platform": "PS5",
       "genre": "اکشن و ماجراجویی",
       "volumeGB": 14.7,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -4958,10 +5096,11 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/dispatch-farsi.webp",
-      "created": 1798502282554,
-      "coop": "",
       "coverLookup": "Dispatch Farsi",
-      "source": "ps5-list"
+      "created": 1798502282554,
+      "source": "ps5-list",
+      "players": 1,
+      "coop": ""
     },
     {
       "id": "ps5:doom_the_dark_ages",
@@ -4980,9 +5119,9 @@
       "coverLookup": "DOOM The Dark Ages",
       "created": 1798502282517,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:dragon_age_the_veilguard",
@@ -5010,7 +5149,6 @@
       "platform": "PS5",
       "genre": "اکشن و ماجراجویی",
       "volumeGB": 62.7,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -5019,10 +5157,11 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/dragon-s-dogma-2.webp",
-      "created": 1798502282555,
-      "coop": "",
       "coverLookup": "Dragon's Dogma 2",
-      "source": "ps5-list"
+      "created": 1798502282555,
+      "source": "ps5-list",
+      "players": 1,
+      "coop": ""
     },
     {
       "id": "ps5:dying_light_2",
@@ -5081,9 +5220,9 @@
       "coverLookup": "Far Cry 6",
       "created": 1798502282519,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:final_fantasy_xvi",
@@ -5142,9 +5281,9 @@
       "coverLookup": "Gears of War Reloaded",
       "created": 1798502282521,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:ghostrunner",
@@ -5163,9 +5302,9 @@
       "coverLookup": "Ghostrunner",
       "created": 1798502282521,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:ghostrunner_2",
@@ -5304,9 +5443,9 @@
       "coverLookup": "Hell Is Us",
       "created": 1798502282524,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:hitman_3",
@@ -5345,9 +5484,9 @@
       "coverLookup": "Indiana Jones and The Great Circle",
       "created": 1798502282558,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:jumanji_the_video_game",
@@ -5526,9 +5665,9 @@
       "coverLookup": "Mafia The Old Country",
       "created": 1798502282529,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:marsupilami_2_salsa_palombia",
@@ -5556,7 +5695,6 @@
       "platform": "PS5",
       "genre": "اکشن و ماجراجویی",
       "volumeGB": 94.6,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -5565,10 +5703,11 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/marvel-s-wolverine.webp",
-      "created": 1798502282575,
-      "coop": "",
       "coverLookup": "Marvel’s Wolverine",
-      "source": "ps5-list"
+      "created": 1798502282575,
+      "source": "ps5-list",
+      "players": 1,
+      "coop": ""
     },
     {
       "id": "ps5:metal_gear_solid_snake_eater",
@@ -5627,9 +5766,9 @@
       "coverLookup": "Minecraft Legends",
       "created": 1798502282560,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:mortal_kombat_1",
@@ -5648,9 +5787,9 @@
       "coverLookup": "Mortal Kombat 1",
       "created": 1798502282530,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:mortal_kombat_legacy_kollection",
@@ -5709,9 +5848,9 @@
       "coverLookup": "Need for Speed Unbound",
       "created": 1798502282531,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:ninja_gaiden_4",
@@ -5810,9 +5949,9 @@
       "coverLookup": "PRAGMATA",
       "created": 1798502282532,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:prince_of_persia_the_lost_crown",
@@ -5831,9 +5970,9 @@
       "coverLookup": "Prince of Persia The Lost Crown",
       "created": 1798502282532,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:ratchet_clank_rift_apart",
@@ -5952,9 +6091,9 @@
       "coverLookup": "Riders Republic",
       "created": 1798502282563,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:robocop_rogue_city",
@@ -5973,9 +6112,9 @@
       "coverLookup": "Robocop Rogue City",
       "created": 1798502282563,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:s_t_a_l_k_e_r_2_heart_of_chornobyl",
@@ -6134,9 +6273,9 @@
       "coverLookup": "Silent Hill 2",
       "created": 1798502282540,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:silent_hill_f",
@@ -6155,9 +6294,9 @@
       "coverLookup": "Silent Hill f",
       "created": 1798502282540,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:silent_hill_townfall",
@@ -6165,7 +6304,6 @@
       "platform": "PS5",
       "genre": "اکشن و ماجراجویی",
       "volumeGB": 50.6,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -6174,10 +6312,11 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/silent-hill-townfall.webp",
-      "created": 1798502282575,
-      "coop": "",
       "coverLookup": "Silent Hill: Townfall",
-      "source": "ps5-list"
+      "created": 1798502282575,
+      "source": "ps5-list",
+      "players": 1,
+      "coop": ""
     },
     {
       "id": "ps5:sinking_city_2_farsi",
@@ -6256,9 +6395,9 @@
       "coverLookup": "South of Midnight",
       "created": 1798502282576,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:split_fiction",
@@ -6277,9 +6416,9 @@
       "coverLookup": "Split Fiction",
       "created": 1798502282543,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 2,
-      "coop": "local2"
+      "coop": "local2",
+      "xboxListed": true
     },
     {
       "id": "ps5:star_wars_outlaws",
@@ -6298,9 +6437,9 @@
       "coverLookup": "Star Wars Outlaws",
       "created": 1798502282564,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:stellar_blade",
@@ -6328,7 +6467,6 @@
       "platform": "PS5",
       "genre": "اکشن و ماجراجویی",
       "volumeGB": 18.3,
-      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -6337,10 +6475,11 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/syberia-twb-farsi.webp",
-      "created": 1798502282565,
-      "coop": "",
       "coverLookup": "Syberia TWB Farsi",
-      "source": "ps5-list"
+      "created": 1798502282565,
+      "source": "ps5-list",
+      "players": 1,
+      "coop": ""
     },
     {
       "id": "ps5:tekken_8",
@@ -6359,9 +6498,9 @@
       "coverLookup": "Tekken 8",
       "created": 1798502282544,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:the_ascent",
@@ -6480,9 +6619,9 @@
       "coverLookup": "UFC 5",
       "created": 1798502282545,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:uncharted_legacy_of_thieves_collection",
@@ -6521,9 +6660,9 @@
       "coverLookup": "Undisputed",
       "created": 1798502282545,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:visage",
@@ -6562,9 +6701,9 @@
       "coverLookup": "Warhammer 40,000: Space Marine 2",
       "created": 1798502282546,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "ps5:wuchang_fallen_feathers",
@@ -6583,9 +6722,9 @@
       "coverLookup": "WUCHANG Fallen Feathers",
       "created": 1798502282569,
       "source": "ps5-list",
-      "xboxListed": true,
       "players": 1,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "xbox:007firstlight",
@@ -6649,8 +6788,8 @@
       "created": 1798498412549,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:absolum",
@@ -6671,8 +6810,8 @@
       "created": 1798498412548,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:abyssus",
@@ -6693,8 +6832,8 @@
       "created": 1798498412547,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:aerialknightsdropshot",
@@ -6715,8 +6854,8 @@
       "created": 1798498412546,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:agameaboutdiggingahole",
@@ -6737,8 +6876,8 @@
       "created": 1798498412550,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ageofempiresiidefinitiveedition",
@@ -6759,8 +6898,8 @@
       "created": 1798498412545,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ageofempiresivanniversaryedition",
@@ -6781,8 +6920,8 @@
       "created": 1798498412545,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ageofmythologyretold",
@@ -6803,8 +6942,8 @@
       "created": 1798498412544,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:alanwake2",
@@ -6825,8 +6964,8 @@
       "created": 1798498412543,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:albiononline",
@@ -6910,8 +7049,8 @@
       "created": 1798498412539,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:aniimo",
@@ -6932,8 +7071,8 @@
       "created": 1798498412539,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:anno1800consoleedition",
@@ -6954,8 +7093,8 @@
       "created": 1798498412537,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:annomutationem",
@@ -6997,8 +7136,8 @@
       "created": 1798498412537,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:arksurvivalascended",
@@ -7061,8 +7200,8 @@
       "created": 1798498412535,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:ascendtozero",
@@ -7104,8 +7243,8 @@
       "created": 1798498412534,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:asphaltlegends",
@@ -7126,8 +7265,8 @@
       "created": 1798498412533,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:assassinscreedchronicleschina",
@@ -7253,8 +7392,8 @@
       "created": 1798498412522,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:avatarfrontiersofpandora",
@@ -7317,8 +7456,8 @@
       "created": 1798498412520,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:baldursgateandbaldursgateiienhancededitions",
@@ -7360,8 +7499,8 @@
       "created": 1798498412519,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:banishersghostsofneweden",
@@ -7403,8 +7542,8 @@
       "created": 1798498412516,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:banjokazooiennb",
@@ -7425,8 +7564,8 @@
       "created": 1798498412517,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:banjotooie",
@@ -7510,8 +7649,8 @@
       "created": 1798498412513,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:battlefield2042",
@@ -7532,8 +7671,8 @@
       "created": 1798498412512,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:battlefield3",
@@ -7554,8 +7693,8 @@
       "created": 1798498412512,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:battlefield4",
@@ -7576,8 +7715,8 @@
       "created": 1798498412511,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:battlefield6",
@@ -7598,8 +7737,8 @@
       "created": 1798498412510,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:battlefieldhardline",
@@ -7620,8 +7759,8 @@
       "created": 1798498412509,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:battletoads",
@@ -7663,8 +7802,8 @@
       "created": 1798498412510,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:beastro",
@@ -7685,8 +7824,8 @@
       "created": 1798498412510,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:beatdowncitysurvivors",
@@ -7749,8 +7888,8 @@
       "created": 1798498412509,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ben10powertrip",
@@ -7771,8 +7910,8 @@
       "created": 1798498412508,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:black",
@@ -7793,8 +7932,8 @@
       "created": 1798498412508,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:blackjacket",
@@ -7815,8 +7954,8 @@
       "created": 1798498412507,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:blackmythwukong",
@@ -7858,8 +7997,8 @@
       "created": 1798498412506,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:bleedingedge",
@@ -7901,8 +8040,8 @@
       "created": 1798498412505,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:blizzardarcadecollection",
@@ -7923,8 +8062,8 @@
       "created": 1798498412504,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:blooddungeon",
@@ -7945,8 +8084,8 @@
       "created": 1798498412503,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:blueprince",
@@ -7967,8 +8106,8 @@
       "created": 1798498412503,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:blueyshappysnaps",
@@ -8031,8 +8170,8 @@
       "created": 1798498412500,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:bountystar",
@@ -8053,8 +8192,8 @@
       "created": 1798498412500,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:brawlhalla",
@@ -8075,8 +8214,8 @@
       "created": 1798498412499,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:brewsbastards",
@@ -8118,8 +8257,8 @@
       "created": 1798498412498,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:brotato",
@@ -8140,8 +8279,8 @@
       "created": 1798498412497,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:brutallegend",
@@ -8330,8 +8469,8 @@
       "created": 1798498412487,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:callofthewildtheangler",
@@ -8352,8 +8491,8 @@
       "created": 1798498412487,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:carmechanicsimulator2021",
@@ -8374,8 +8513,8 @@
       "created": 1798498412486,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:chainedbeasts",
@@ -8396,8 +8535,8 @@
       "created": 1798498412485,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:chivalry2",
@@ -8418,8 +8557,8 @@
       "created": 1798498412484,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:citiesskylinesremastered",
@@ -8503,8 +8642,8 @@
       "created": 1798498412481,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:conkerliveandreloaded",
@@ -8546,8 +8685,8 @@
       "created": 1798498412480,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:contrast",
@@ -8568,8 +8707,8 @@
       "created": 1798498412479,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:controlultimateedition",
@@ -8590,8 +8729,8 @@
       "created": 1798498412478,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:cookingsimulator",
@@ -8612,8 +8751,8 @@
       "created": 1798498412478,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:costumequest",
@@ -8634,8 +8773,8 @@
       "created": 1798498412477,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:costumequest2",
@@ -8656,8 +8795,8 @@
       "created": 1798498412477,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:crackdown3",
@@ -8720,8 +8859,8 @@
       "created": 1798498412473,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:crimsondesert",
@@ -8785,8 +8924,8 @@
       "created": 1798498412471,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:crysis2",
@@ -8807,8 +8946,8 @@
       "created": 1798498412470,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:crysis3",
@@ -8829,8 +8968,8 @@
       "created": 1798498412469,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:dantesinferno",
@@ -8872,8 +9011,8 @@
       "created": 1798498412467,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:dayz",
@@ -8894,8 +9033,8 @@
       "created": 1798498412466,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:deadbydaylight",
@@ -8916,8 +9055,8 @@
       "created": 1798498412465,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:deadisland2",
@@ -8960,8 +9099,8 @@
       "created": 1798498412464,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:deadspace",
@@ -9004,8 +9143,8 @@
       "created": 1798498412462,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:deadspace2008",
@@ -9026,8 +9165,8 @@
       "created": 1798498412463,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:deadspace3",
@@ -9048,8 +9187,8 @@
       "created": 1798498412461,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:deadspaceignition",
@@ -9070,8 +9209,8 @@
       "created": 1798498412460,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:deathhowl",
@@ -9092,8 +9231,8 @@
       "created": 1798498412460,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:deathloop",
@@ -9114,8 +9253,8 @@
       "created": 1798498412458,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:deathstrandingdirectorscut",
@@ -9136,8 +9275,8 @@
       "created": 1798498412459,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:deepdishdungeon",
@@ -9200,8 +9339,8 @@
       "created": 1798498412456,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:descendersnextgamepreview",
@@ -9285,8 +9424,8 @@
       "created": 1798498412453,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:diceamillion",
@@ -9307,8 +9446,8 @@
       "created": 1798498412453,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:dirtrally20",
@@ -9350,8 +9489,8 @@
       "created": 1798498412450,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:dishonored2",
@@ -9372,8 +9511,8 @@
       "created": 1798498412450,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:dishonoreddeathoftheoutsider",
@@ -9415,8 +9554,8 @@
       "created": 1798498412449,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:disneydreamlightvalley",
@@ -9437,8 +9576,8 @@
       "created": 1798498412448,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:disneylandadventures",
@@ -9501,8 +9640,8 @@
       "created": 1798498412446,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:doom3",
@@ -9523,8 +9662,8 @@
       "created": 1798498412444,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:doom64",
@@ -9545,8 +9684,8 @@
       "created": 1798498412443,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:doomdoomii",
@@ -9588,8 +9727,8 @@
       "created": 1798498412442,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:doomthedarkages",
@@ -9715,8 +9854,8 @@
       "created": 1798498412439,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:dredge",
@@ -9737,8 +9876,8 @@
       "created": 1798498412438,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:driftlegends2",
@@ -9822,8 +9961,8 @@
       "created": 1798498412436,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:easportscollegefootball25",
@@ -9844,8 +9983,8 @@
       "created": 1798498412434,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:easportscollegefootball26",
@@ -9866,8 +10005,8 @@
       "created": 1798498412434,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:easportsfc25",
@@ -9888,8 +10027,8 @@
       "created": 1798498412433,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:easportsfc26",
@@ -9910,8 +10049,8 @@
       "created": 1798498412432,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:easportsmaddennfl26",
@@ -9932,8 +10071,8 @@
       "created": 1798498412431,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:easportspgatour",
@@ -9954,8 +10093,8 @@
       "created": 1798498412430,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:easportswrc",
@@ -9976,8 +10115,8 @@
       "created": 1798498412429,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:easydeliveryco",
@@ -9998,8 +10137,8 @@
       "created": 1798498412429,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:echogeneration2",
@@ -10041,8 +10180,8 @@
       "created": 1798498412427,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:eggingon",
@@ -10063,8 +10202,8 @@
       "created": 1798498412426,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:elitedangerousstandardedition",
@@ -10085,8 +10224,8 @@
       "created": 1798498412424,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:enlisted",
@@ -10107,8 +10246,8 @@
       "created": 1798498412424,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:escapeacademy2back2school",
@@ -10129,8 +10268,8 @@
       "created": 1798498412423,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:escapesimulator",
@@ -10151,8 +10290,8 @@
       "created": 1798498412422,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:escapethebackrooms",
@@ -10173,8 +10312,8 @@
       "created": 1798498412422,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:eternalstrands",
@@ -10195,8 +10334,8 @@
       "created": 1798498412421,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:f124",
@@ -10217,8 +10356,8 @@
       "created": 1798498412420,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:f125",
@@ -10239,8 +10378,8 @@
       "created": 1798498412419,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:fableanniversary",
@@ -10282,8 +10421,8 @@
       "created": 1798498412418,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:fableiii",
@@ -10304,8 +10443,8 @@
       "created": 1798498412417,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:fallguys",
@@ -10326,8 +10465,8 @@
       "created": 1798498412416,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:fallout3",
@@ -10348,8 +10487,8 @@
       "created": 1798498412416,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:fallout76",
@@ -10370,8 +10509,8 @@
       "created": 1798498412414,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:falloutnewvegas",
@@ -10392,8 +10531,8 @@
       "created": 1798498412414,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:farcry3blooddragonclassicedition",
@@ -10414,8 +10553,8 @@
       "created": 1798498412413,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:farcry4",
@@ -10436,8 +10575,8 @@
       "created": 1798498412412,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:farcry6",
@@ -10480,8 +10619,8 @@
       "created": 1798498412408,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:fbcfirebreak",
@@ -10523,8 +10662,8 @@
       "created": 1798498412407,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:feedingfrenzy",
@@ -10545,8 +10684,8 @@
       "created": 1798498412406,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:feedingfrenzy2",
@@ -10567,8 +10706,8 @@
       "created": 1798498412405,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:fightnightchampion",
@@ -10589,8 +10728,8 @@
       "created": 1798498412405,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:finalfantasy",
@@ -10611,8 +10750,8 @@
       "created": 1798498412403,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:finalfantasyii",
@@ -10633,8 +10772,8 @@
       "created": 1798498412403,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:finalfantasyiii",
@@ -10655,8 +10794,8 @@
       "created": 1798498412402,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:finalfantasyiv",
@@ -10677,8 +10816,8 @@
       "created": 1798498412401,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:finalfantasyv",
@@ -10699,8 +10838,8 @@
       "created": 1798498412401,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:finalfantasyvi",
@@ -10721,8 +10860,8 @@
       "created": 1798498412400,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:finalfantasyviiremakeintergrade",
@@ -10743,8 +10882,8 @@
       "created": 1798498412399,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:finandtheancientmystery",
@@ -10786,8 +10925,8 @@
       "created": 1798498412399,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:fixforce",
@@ -10829,8 +10968,8 @@
       "created": 1798498412397,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:foreverago",
@@ -10851,8 +10990,8 @@
       "created": 1798498412394,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:forhonor",
@@ -10873,8 +11012,8 @@
       "created": 1798498412396,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:forhonormarchingfireedition",
@@ -10916,8 +11055,8 @@
       "created": 1798498412395,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:fortnite",
@@ -10938,8 +11077,8 @@
       "created": 1798498412394,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:forzahorizon5standardedition",
@@ -10960,8 +11099,8 @@
       "created": 1798498412393,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:forzahorizon6standardedition",
@@ -10982,8 +11121,8 @@
       "created": 1798498412392,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:forzamotorsportstandardedition",
@@ -11025,8 +11164,8 @@
       "created": 1798498412391,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:frogsqwad",
@@ -11047,8 +11186,8 @@
       "created": 1798498412390,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:fuzionfrenzy",
@@ -11111,8 +11250,8 @@
       "created": 1798498412387,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:gearsofwar2",
@@ -11133,8 +11272,8 @@
       "created": 1798498412387,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:gearsofwar3",
@@ -11155,8 +11294,8 @@
       "created": 1798498412386,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:gearsofwar4",
@@ -11177,8 +11316,8 @@
       "created": 1798498412385,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:gearsofwareday",
@@ -11199,8 +11338,8 @@
       "created": 1798498412384,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:gearsofwarjudgment",
@@ -11221,8 +11360,8 @@
       "created": 1798498412386,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:gearsofwarreloaded",
@@ -11265,8 +11404,8 @@
       "created": 1798498412385,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:gearstactics",
@@ -11308,8 +11447,8 @@
       "created": 1798498412383,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:genesisnoir",
@@ -11351,8 +11490,8 @@
       "created": 1798498412382,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ghostrunner",
@@ -11416,8 +11555,8 @@
       "created": 1798498412380,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:goatsimulator3",
@@ -11438,8 +11577,8 @@
       "created": 1798498412379,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:goldeneye007",
@@ -11502,8 +11641,8 @@
       "created": 1798498412377,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:grandtheftautoiv",
@@ -11524,8 +11663,8 @@
       "created": 1798498412376,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:grandtheftautoonline",
@@ -11546,8 +11685,8 @@
       "created": 1798498412376,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:grandtheftautosanandreasthedefinitiveedition",
@@ -11568,8 +11707,8 @@
       "created": 1798498412374,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:grandtheftautovi",
@@ -11590,8 +11729,8 @@
       "created": 1798498412374,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:grandtheftautovicecitythedefinitiveedition",
@@ -11612,8 +11751,8 @@
       "created": 1798498412373,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:gravhoundsgamepreview",
@@ -11655,8 +11794,8 @@
       "created": 1798498412372,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:grimfandangoremastered",
@@ -11677,8 +11816,8 @@
       "created": 1798498412371,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:grounded",
@@ -11699,8 +11838,8 @@
       "created": 1798498412370,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:grounded2gamepreview",
@@ -11742,8 +11881,8 @@
       "created": 1798498412368,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:hallsoftorment",
@@ -11764,8 +11903,8 @@
       "created": 1798498412367,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:halo5guardians",
@@ -11997,8 +12136,8 @@
       "created": 1798498412359,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:heretichexen",
@@ -12061,8 +12200,8 @@
       "created": 1798498412356,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:highonlife2",
@@ -12083,8 +12222,8 @@
       "created": 1798498412356,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:hitmanworldofassassination",
@@ -12105,8 +12244,8 @@
       "created": 1798498412355,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:hollowknightsilksong",
@@ -12127,8 +12266,8 @@
       "created": 1798498412354,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:hollowknightvoidheartedition",
@@ -12149,8 +12288,8 @@
       "created": 1798498412353,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:hopeinthecity",
@@ -12192,8 +12331,8 @@
       "created": 1798498412352,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:humanfallflat",
@@ -12214,8 +12353,8 @@
       "created": 1798498412351,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:hungrysharkworld",
@@ -12236,8 +12375,8 @@
       "created": 1798498412350,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:immortalsfenyxrising",
@@ -12258,8 +12397,8 @@
       "created": 1798498412349,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:immortalsofaveum",
@@ -12280,8 +12419,8 @@
       "created": 1798498412349,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:indianajonesandthegreatcircle",
@@ -12324,8 +12463,8 @@
       "created": 1798498412347,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:inkonbinionestoremanystories",
@@ -12367,8 +12506,8 @@
       "created": 1798498412346,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ironbrigade",
@@ -12410,8 +12549,8 @@
       "created": 1798498412344,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:jetpacrefuelled",
@@ -12453,8 +12592,8 @@
       "created": 1798498412343,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:joyrideturbo",
@@ -12496,8 +12635,8 @@
       "created": 1798498412342,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:jurassicworldevolution3",
@@ -12518,8 +12657,8 @@
       "created": 1798498412341,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:justcause3",
@@ -12540,8 +12679,8 @@
       "created": 1798498412340,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:justcause4",
@@ -12562,8 +12701,8 @@
       "created": 1798498412340,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:kabutopark",
@@ -12626,8 +12765,8 @@
       "created": 1798498412338,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:kernelhearts",
@@ -12648,8 +12787,8 @@
       "created": 1798498412338,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:killerinstinct2classic",
@@ -12733,8 +12872,8 @@
       "created": 1798498412337,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:kiln",
@@ -12755,8 +12894,8 @@
       "created": 1798498412335,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:kingdomcomedeliverance",
@@ -12819,8 +12958,8 @@
       "created": 1798498412333,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:legendofmana",
@@ -12841,8 +12980,8 @@
       "created": 1798498412333,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:legobatman3beyondgotham",
@@ -12863,8 +13002,8 @@
       "created": 1798498412332,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:legocityundercover",
@@ -12885,8 +13024,8 @@
       "created": 1798498412331,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:legomarvelsuperheroes",
@@ -12907,8 +13046,8 @@
       "created": 1798498412336,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:likeadragoninfinitewealth",
@@ -12929,8 +13068,8 @@
       "created": 1798498412335,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:likeadragonpirateyakuzainhawaii",
@@ -12951,8 +13090,8 @@
       "created": 1798498412335,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:littlekittybigcity",
@@ -12994,8 +13133,8 @@
       "created": 1798498412334,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:lostinrandom",
@@ -13016,8 +13155,8 @@
       "created": 1798498412334,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:lostrecordsbloomrage",
@@ -13059,8 +13198,8 @@
       "created": 1798498412333,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:maddennfl25",
@@ -13081,8 +13220,8 @@
       "created": 1798498412331,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:madkingredemption",
@@ -13166,8 +13305,8 @@
       "created": 1798498412328,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:marvelrivals",
@@ -13188,8 +13327,8 @@
       "created": 1798498412328,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:masseffect",
@@ -13210,8 +13349,8 @@
       "created": 1798498412327,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:masseffect2",
@@ -13232,8 +13371,8 @@
       "created": 1798498412327,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:masseffect3",
@@ -13254,8 +13393,8 @@
       "created": 1798498412326,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:masseffectandromeda",
@@ -13339,8 +13478,8 @@
       "created": 1798498412324,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:maxthecurseofbrotherhood",
@@ -13382,8 +13521,8 @@
       "created": 1798498412323,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:mechwarrior5mercenaries",
@@ -13404,8 +13543,8 @@
       "created": 1798498412322,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:medalofhonorairborne",
@@ -13426,8 +13565,8 @@
       "created": 1798498412321,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:medievaldynasty",
@@ -13448,8 +13587,8 @@
       "created": 1798498412321,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:metro2033redux",
@@ -13512,8 +13651,8 @@
       "created": 1798498412318,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:microsoftflightsimulator2024",
@@ -13534,8 +13673,8 @@
       "created": 1798498412317,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:middleearthshadowofmordorgameoftheyearedition",
@@ -13577,8 +13716,8 @@
       "created": 1798498412315,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:minecraftdungeonsii",
@@ -13599,8 +13738,8 @@
       "created": 1798498412314,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:minecraftlegends",
@@ -13727,8 +13866,8 @@
       "created": 1798498412311,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:mixtape",
@@ -13749,8 +13888,8 @@
       "created": 1798498412310,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:monopolymadness",
@@ -13771,8 +13910,8 @@
       "created": 1798498412310,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:monstersanctuary",
@@ -13835,8 +13974,8 @@
       "created": 1798498412308,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:moonlighter2theendlessvault",
@@ -13857,8 +13996,8 @@
       "created": 1798498412307,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:mortalkombat1",
@@ -13901,8 +14040,8 @@
       "created": 1798498412305,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:mortalshellenhancededition",
@@ -13944,8 +14083,8 @@
       "created": 1798498412304,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:mouthwashing",
@@ -13966,8 +14105,8 @@
       "created": 1798498412303,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:movingout2",
@@ -13988,8 +14127,8 @@
       "created": 1798498412302,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:mxgp3",
@@ -14010,8 +14149,8 @@
       "created": 1798498412301,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:myfriendpeppapig",
@@ -14032,8 +14171,8 @@
       "created": 1798498412301,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:mysims",
@@ -14054,8 +14193,8 @@
       "created": 1798498412300,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:mysimskingdom",
@@ -14118,8 +14257,8 @@
       "created": 1798498412298,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:narutoshippudenultimateninjastorm3fullburst",
@@ -14140,8 +14279,8 @@
       "created": 1798498412297,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:narutoshippudenultimateninjastorm4",
@@ -14162,8 +14301,8 @@
       "created": 1798498412297,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:narutoultimateninjastorm",
@@ -14205,8 +14344,8 @@
       "created": 1798498412296,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:needforspeed",
@@ -14227,8 +14366,8 @@
       "created": 1798498412294,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:needforspeedhotpursuitremastered",
@@ -14249,8 +14388,8 @@
       "created": 1798498412292,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:needforspeedunbound",
@@ -14293,8 +14432,8 @@
       "created": 1798498412289,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:newmonopoly",
@@ -14315,8 +14454,8 @@
       "created": 1798498412289,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:newsuperluckystale",
@@ -14337,8 +14476,8 @@
       "created": 1798498412288,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:nhl25",
@@ -14359,8 +14498,8 @@
       "created": 1798498412287,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:nhl26",
@@ -14381,8 +14520,8 @@
       "created": 1798498412287,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:nhl94rewind",
@@ -14403,8 +14542,8 @@
       "created": 1798498412286,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:nickelodeonallstarbrawl2",
@@ -14425,8 +14564,8 @@
       "created": 1798498412284,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ninesols",
@@ -14447,8 +14586,8 @@
       "created": 1798498412283,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ninjagaiden2black",
@@ -14469,8 +14608,8 @@
       "created": 1798498412282,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ninjagaiden4standardedition",
@@ -14491,8 +14630,8 @@
       "created": 1798498412281,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ninjagaidenragebound",
@@ -14534,8 +14673,8 @@
       "created": 1798498412285,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ninokuniwrathofthewhitewitchremastered",
@@ -14556,8 +14695,8 @@
       "created": 1798498412284,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:nomanssky",
@@ -14599,8 +14738,8 @@
       "created": 1798498412279,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:oncehuman",
@@ -14621,8 +14760,8 @@
       "created": 1798498412279,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:oriandtheblindforestdefinitiveedition",
@@ -14685,8 +14824,8 @@
       "created": 1798498412276,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:overthrown",
@@ -14707,8 +14846,8 @@
       "created": 1798498412275,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:overwatch",
@@ -14729,8 +14868,8 @@
       "created": 1798498412274,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:palworld",
@@ -14751,8 +14890,8 @@
       "created": 1798498412274,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:pawpatroldinoworld",
@@ -14794,8 +14933,8 @@
       "created": 1798498412272,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:peggle",
@@ -14816,8 +14955,8 @@
       "created": 1798498412271,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:peggle2",
@@ -14838,8 +14977,8 @@
       "created": 1798498412271,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:pentiment",
@@ -14860,8 +14999,8 @@
       "created": 1798498412270,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:perfectdark",
@@ -14924,8 +15063,8 @@
       "created": 1798498412268,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:phoenixpoint",
@@ -14946,8 +15085,8 @@
       "created": 1798498412267,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:pillarsofeternitycompleteedition",
@@ -14968,8 +15107,8 @@
       "created": 1798498412266,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:pillarsofeternityiideadfireultimateedition",
@@ -14990,8 +15129,8 @@
       "created": 1798498412266,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:pitofgoblin",
@@ -15012,8 +15151,8 @@
       "created": 1798498412265,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:planetcoaster2",
@@ -15034,8 +15173,8 @@
       "created": 1798498412264,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:planetoflanaii",
@@ -15056,8 +15195,8 @@
       "created": 1798498412264,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:plantsvszombies",
@@ -15204,8 +15343,8 @@
       "created": 1798498412258,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:pragmata",
@@ -15248,8 +15387,8 @@
       "created": 1798498412257,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:princeofpersiathelostcrown",
@@ -15292,8 +15431,8 @@
       "created": 1798498412256,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:psychonauts2",
@@ -15314,8 +15453,8 @@
       "created": 1798498412255,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:quake",
@@ -15336,8 +15475,8 @@
       "created": 1798498412254,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:quakeii",
@@ -15358,8 +15497,8 @@
       "created": 1798498412253,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:quantumbreak",
@@ -15422,8 +15561,8 @@
       "created": 1798498412251,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:rabbidspartyoflegends",
@@ -15465,8 +15604,8 @@
       "created": 1798498412250,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:rage2",
@@ -15487,8 +15626,8 @@
       "created": 1798498412249,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:rarereplay",
@@ -15593,8 +15732,8 @@
       "created": 1798498412244,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:remnantii",
@@ -15615,8 +15754,8 @@
       "created": 1798498412244,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:replaced",
@@ -15658,8 +15797,8 @@
       "created": 1798498412240,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:residentevilrequiem",
@@ -15680,8 +15819,8 @@
       "created": 1798498412236,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:residentevilreverse",
@@ -15702,8 +15841,8 @@
       "created": 1798498412237,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:resonanceaplaguetalelegacy",
@@ -15766,8 +15905,8 @@
       "created": 1798498412232,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ridersrepublic",
@@ -15810,8 +15949,8 @@
       "created": 1798498412231,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:riskurbanassault",
@@ -15853,8 +15992,8 @@
       "created": 1798498412229,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:roadsideresearchgamepreview",
@@ -15917,8 +16056,8 @@
       "created": 1798498412227,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:routine",
@@ -16086,8 +16225,8 @@
       "created": 1798498412221,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:seaofthieves2026edition",
@@ -16108,8 +16247,8 @@
       "created": 1798498412220,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:shadowrundragonfalldirectorscut",
@@ -16172,8 +16311,8 @@
       "created": 1798498412219,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:shapeofdreams",
@@ -16194,8 +16333,8 @@
       "created": 1798498412217,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:shelldiver",
@@ -16323,8 +16462,8 @@
       "created": 1798498412213,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:skullandbones",
@@ -16345,8 +16484,8 @@
       "created": 1798498412212,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:sleddinggame",
@@ -16409,8 +16548,8 @@
       "created": 1798498412209,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:solarpunk",
@@ -16431,8 +16570,8 @@
       "created": 1798498412208,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:sonicxshadowgenerations",
@@ -16453,8 +16592,8 @@
       "created": 1798498412206,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:southofmidnight",
@@ -16539,8 +16678,8 @@
       "created": 1798498412204,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:speedrunners2kingofspeed",
@@ -16561,8 +16700,8 @@
       "created": 1798498412203,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:splitfiction",
@@ -16605,8 +16744,8 @@
       "created": 1798498412201,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ssx",
@@ -16627,8 +16766,8 @@
       "created": 1798498412199,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:stacking",
@@ -16649,8 +16788,8 @@
       "created": 1798498412199,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:stardewvalley",
@@ -16671,8 +16810,8 @@
       "created": 1798498412193,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:starfield",
@@ -16693,8 +16832,8 @@
       "created": 1798498412192,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:starlinkbattleforatlas",
@@ -16736,8 +16875,8 @@
       "created": 1798498412191,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:starseekerastroneerexpeditionsgamepreview",
@@ -16779,8 +16918,8 @@
       "created": 1798498412198,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:starwarsbattlefront",
@@ -16801,8 +16940,8 @@
       "created": 1798498412197,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:starwarsbattlefrontii",
@@ -16823,8 +16962,8 @@
       "created": 1798498412196,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:starwarsjedisurvivor",
@@ -16845,8 +16984,8 @@
       "created": 1798498412195,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:starwarsoutlaws",
@@ -16952,8 +17091,8 @@
       "created": 1798498412188,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:streetsofrage4",
@@ -16974,8 +17113,8 @@
       "created": 1798498412188,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:subnautica2gamepreview",
@@ -17080,8 +17219,8 @@
       "created": 1798498412183,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:supermeatboy3d",
@@ -17102,8 +17241,8 @@
       "created": 1798498412185,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:supermegabaseball3",
@@ -17124,8 +17263,8 @@
       "created": 1798498412184,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:supermegabaseball4",
@@ -17146,8 +17285,8 @@
       "created": 1798498412184,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:symphonia",
@@ -17189,8 +17328,8 @@
       "created": 1798498412181,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:tamashika",
@@ -17211,8 +17350,8 @@
       "created": 1798498412181,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:tanukiponssummer",
@@ -17254,8 +17393,8 @@
       "created": 1798498412179,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:tekken8",
@@ -17340,8 +17479,8 @@
       "created": 1798498412176,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:terratechlegion",
@@ -17383,8 +17522,8 @@
       "created": 1798498412175,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thealters",
@@ -17405,8 +17544,8 @@
       "created": 1798498412174,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thebardstalearpgremasteredandresnarkled",
@@ -17490,8 +17629,8 @@
       "created": 1798498412171,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thecrew2",
@@ -17512,8 +17651,8 @@
       "created": 1798498412171,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thecrewmotorfest",
@@ -17534,8 +17673,8 @@
       "created": 1798498412170,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theelderscrollsiiimorrowind",
@@ -17556,8 +17695,8 @@
       "created": 1798498412169,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theelderscrollsivoblivion",
@@ -17578,8 +17717,8 @@
       "created": 1798498412169,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theelderscrollsivoblivionremastered",
@@ -17600,8 +17739,8 @@
       "created": 1798498412168,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theelderscrollsonlinestandardedition",
@@ -17622,8 +17761,8 @@
       "created": 1798498412167,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theelderscrollsvskyrimspecialedition",
@@ -17644,8 +17783,8 @@
       "created": 1798498412167,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thefinals",
@@ -17666,8 +17805,8 @@
       "created": 1798498412165,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thefirstdescendant",
@@ -17688,8 +17827,8 @@
       "created": 1798498412164,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thegunk",
@@ -17752,8 +17891,8 @@
       "created": 1798498412163,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thelongdark",
@@ -17774,8 +17913,8 @@
       "created": 1798498412162,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theouterworlds",
@@ -17796,8 +17935,8 @@
       "created": 1798498412161,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theouterworlds2",
@@ -17818,8 +17957,8 @@
       "created": 1798498412161,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theouterworldsspacerschoiceedition",
@@ -17840,8 +17979,8 @@
       "created": 1798498412160,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theplanetcrafter",
@@ -17862,8 +18001,8 @@
       "created": 1798498412159,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:therogueprinceofpersia",
@@ -17884,8 +18023,8 @@
       "created": 1798498412159,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theroyalwrit",
@@ -17906,8 +18045,8 @@
       "created": 1798498412158,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:theseanceofblakemanor",
@@ -17949,8 +18088,8 @@
       "created": 1798498412157,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:thesims4eaplayedition",
@@ -17971,8 +18110,8 @@
       "created": 1798498412156,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:thetalosprinciple2",
@@ -17993,8 +18132,8 @@
       "created": 1798498412155,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thethaumaturge",
@@ -18015,8 +18154,8 @@
       "created": 1798498412155,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thewalkingdeadanewfrontierthecompleteseasonepisodes15",
@@ -18037,8 +18176,8 @@
       "created": 1798498412154,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thewalkingdeadmichonnethecompleteseason",
@@ -18059,8 +18198,8 @@
       "created": 1798498412154,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thewalkingdeadseasontwo",
@@ -18081,8 +18220,8 @@
       "created": 1798498412153,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thewalkingdeadthecompletefirstseason",
@@ -18103,8 +18242,8 @@
       "created": 1798498412152,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thewalkingdeadthefinalseasonthecompleteseason",
@@ -18125,8 +18264,8 @@
       "created": 1798498412152,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:thronefall",
@@ -18147,8 +18286,8 @@
       "created": 1798498412150,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:tinybookshop",
@@ -18169,8 +18308,8 @@
       "created": 1798498412149,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:titanfall2",
@@ -18191,8 +18330,8 @@
       "created": 1798498412148,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:toat",
@@ -18213,8 +18352,8 @@
       "created": 1798498412148,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:tombraiderdefinitiveedition",
@@ -18277,8 +18416,8 @@
       "created": 1798498412144,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:tomclancysrainbowsixextraction",
@@ -18404,8 +18543,8 @@
       "created": 1798498412142,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:tormenttidesofnumenera",
@@ -18489,8 +18628,8 @@
       "created": 1798498412139,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:trackmaniaturbo",
@@ -18511,8 +18650,8 @@
       "created": 1798498412139,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:trailmakers",
@@ -18533,8 +18672,8 @@
       "created": 1798498412138,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:transference",
@@ -18555,8 +18694,8 @@
       "created": 1798498412137,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:trepang2",
@@ -18577,8 +18716,8 @@
       "created": 1798498412137,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:trialsfusion",
@@ -18599,8 +18738,8 @@
       "created": 1798498412136,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:trialsofmana",
@@ -18621,8 +18760,8 @@
       "created": 1798498412135,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:trialsoftheblooddragon",
@@ -18643,8 +18782,8 @@
       "created": 1798498412135,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:trialsrising",
@@ -18665,8 +18804,8 @@
       "created": 1798498412134,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:tunic",
@@ -18687,8 +18826,8 @@
       "created": 1798498412134,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:ufc5",
@@ -18731,8 +18870,8 @@
       "created": 1798498412132,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:undisputed",
@@ -18775,8 +18914,8 @@
       "created": 1798498412131,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:valiantheartsthegreatwar",
@@ -18797,8 +18936,8 @@
       "created": 1798498412129,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:valorant",
@@ -18819,8 +18958,8 @@
       "created": 1798498412127,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:valormortis",
@@ -18841,8 +18980,8 @@
       "created": 1798498412128,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:vampirecrawlerstheturbowildcardfromvampiresurvivors",
@@ -18863,8 +19002,8 @@
       "created": 1798498412127,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:vampiresurvivors",
@@ -18885,8 +19024,8 @@
       "created": 1798498412126,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:vaporworldoverthemindgamepreview",
@@ -18928,8 +19067,8 @@
       "created": 1798498412125,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:visionsofmana",
@@ -18950,8 +19089,8 @@
       "created": 1798498412124,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:vivapinata",
@@ -18972,8 +19111,8 @@
       "created": 1798498412124,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:vivapinatatip",
@@ -19036,8 +19175,8 @@
       "created": 1798498412122,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:warhammer40000darktide",
@@ -19058,8 +19197,8 @@
       "created": 1798498412120,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:warhammer40000roguetrader",
@@ -19080,8 +19219,8 @@
       "created": 1798498412122,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:warhammer40000spacemarine2",
@@ -19124,8 +19263,8 @@
       "created": 1798498412120,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:warhammervermintide2",
@@ -19167,8 +19306,8 @@
       "created": 1798498412121,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:wasteland2directorscut",
@@ -19252,8 +19391,8 @@
       "created": 1798498412115,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:welldweller",
@@ -19295,8 +19434,8 @@
       "created": 1798498412114,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:wheelworld",
@@ -19317,8 +19456,8 @@
       "created": 1798498412113,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:wherewindsmeet",
@@ -19339,8 +19478,8 @@
       "created": 1798498412113,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:wildheartsstandardedition",
@@ -19361,8 +19500,8 @@
       "created": 1798498412112,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:windsofarcanaruination",
@@ -19404,8 +19543,8 @@
       "created": 1798498412110,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:wolfenstein3d",
@@ -19447,8 +19586,8 @@
       "created": 1798498412109,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:wolfensteintheneworder",
@@ -19532,8 +19671,8 @@
       "created": 1798498412106,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:worldoftanksmodernarmor",
@@ -19554,8 +19693,8 @@
       "created": 1798498412106,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:worldofwarshipslegends",
@@ -19576,8 +19715,8 @@
       "created": 1798498412105,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:worldwarzyear1edition",
@@ -19640,8 +19779,8 @@
       "created": 1798498412104,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:wwe2k26",
@@ -19662,8 +19801,8 @@
       "created": 1798498412103,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:youngsuns",
@@ -19705,8 +19844,8 @@
       "created": 1798498412102,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "Wikipedia"
+      "coverSource": "Wikipedia",
+      "players": 1
     },
     {
       "id": "xbox:zombi",
@@ -19727,8 +19866,8 @@
       "created": 1798498412102,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:zombiearmy4deadwar",
@@ -19749,8 +19888,8 @@
       "created": 1798498412101,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:zootycoonultimateanimalcollection",
@@ -19792,8 +19931,8 @@
       "created": 1798498412100,
       "source": "xbox-list",
       "xboxListed": true,
-      "players": 1,
-      "coverSource": "PlayStation"
+      "coverSource": "PlayStation",
+      "players": 1
     },
     {
       "id": "xbox:zumasrevenge",
