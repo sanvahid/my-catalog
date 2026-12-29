@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:46:57.336Z",
+  "updatedAt": "2026-12-29T10:47:51.920Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1954,7 +1954,9 @@
       "id": "list:18",
       "name": "Assassin's Creed Mirage",
       "platform": "PS4 / PS5 / Xbox",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": 65.5,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -1965,15 +1967,8 @@
         "#PS5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999983,
-      "source": "user-list",
-      "coverLookup": "Assassin's Creed Mirage",
-      "year": "",
-      "players": "",
-      "volumeGB": 65.5,
-      "xboxListed": true,
-      "coop": ""
+      "cover": "./images/ps4/assassin-s-creed-mirage.webp",
+      "created": 1799999999983
     },
     {
       "id": "list:180",
