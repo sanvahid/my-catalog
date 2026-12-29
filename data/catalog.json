@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:33:10.017Z",
+  "updatedAt": "2026-12-29T13:33:44.838Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -498,7 +498,9 @@
       "id": "list:119",
       "name": "Marvel’s Avengers",
       "platform": "PS4",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -506,13 +508,8 @@
         "#PlayStation"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999882,
-      "source": "user-list",
-      "coverLookup": "Marvel’s Avengers",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/marvel-s-avengers.webp",
+      "created": 1799999999882
     },
     {
       "id": "list:12",
