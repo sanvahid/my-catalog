@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:19:11.763Z",
+  "updatedAt": "2026-12-29T13:20:14.321Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4099,7 +4099,9 @@
       "id": "list:81",
       "name": "God of War III Remastered",
       "platform": "PS4",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -4107,13 +4109,8 @@
         "#PlayStation"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999920,
-      "source": "user-list",
-      "coverLookup": "God of War III Remastered",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/god-of-war-iii-remastered.webp",
+      "created": 1799999999920
     },
     {
       "id": "list:82",
