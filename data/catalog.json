@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:13:10.159Z",
+  "updatedAt": "2026-12-29T14:18:35.076Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -686,7 +686,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/middle-earth-shadow-of-war.webp",
-      "created": 1799999999875
+      "created": 1799999999875,
+      "coop": "",
+      "coverLookup": "Middle-earth: Shadow of War",
+      "xboxListed": true
     },
     {
       "id": "list:127",
@@ -791,7 +794,8 @@
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
       "cover": "./images/ps4/mount-blade-ii-bannerlord.webp",
-      "created": 1799999999871
+      "created": 1799999999871,
+      "coop": ""
     },
     {
       "id": "list:131",
@@ -962,7 +966,8 @@
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
       "cover": "./images/ps4/outlast-2.webp",
-      "created": 1799999999863
+      "created": 1799999999863,
+      "coop": ""
     },
     {
       "id": "list:139",
@@ -981,7 +986,10 @@
       ],
       "description": "بازی همکاری گروهی و آشپزی سریع؛ بازیکنان باید سفارش‌ها را در آشپزخانه‌های شلوغ آماده کنند.",
       "cover": "./images/ps4/overcooked-2.webp",
-      "created": 1799999999862
+      "created": 1799999999862,
+      "coop": "localMulti",
+      "coverLookup": "Overcooked! 2",
+      "xboxListed": true
     },
     {
       "id": "list:14",
@@ -1020,7 +1028,8 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/payday-2-crimewave-edition.webp",
-      "created": 1799999999861
+      "created": 1799999999861,
+      "coop": ""
     },
     {
       "id": "list:141",
@@ -1057,7 +1066,8 @@
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
       "cover": "./images/ps4/pes-2018.webp",
-      "created": 1799999999859
+      "created": 1799999999859,
+      "coop": ""
     },
     {
       "id": "list:143",
@@ -1094,7 +1104,8 @@
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
       "cover": "./images/ps4/ratchet-clank.webp",
-      "created": 1799999999857
+      "created": 1799999999857,
+      "coop": ""
     },
     {
       "id": "list:145",
@@ -1521,7 +1532,8 @@
       ],
       "description": "اکشن ماجراجویی با محوریت شمشیرزنی دقیق، دفاع و زمان‌بندی در ژاپن فئودال.",
       "cover": "./images/ps4/sekiro-shadows-die-twice.webp",
-      "created": 1799999999840
+      "created": 1799999999840,
+      "coop": ""
     },
     {
       "id": "list:162",
@@ -1603,7 +1615,8 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/sleeping-dogs-definitive-edition.webp",
-      "created": 1799999999836
+      "created": 1799999999836,
+      "coop": ""
     },
     {
       "id": "list:166",
@@ -1643,7 +1656,8 @@
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
       "cover": "./images/ps4/sniper-ghost-warrior-contracts.webp",
-      "created": 1799999999834
+      "created": 1799999999834,
+      "coop": ""
     },
     {
       "id": "list:168",
@@ -2291,7 +2305,28 @@
       ],
       "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
       "cover": "./images/ps4/uncharted-drake-s-fortune.webp",
-      "created": 1799999999807
+      "created": 1799999999807,
+      "coop": ""
+    },
+    {
+      "id": "list:195",
+      "name": "Uncharted 2: Among Thieves",
+      "platform": "PS4",
+      "genre": "ماجراجویی داستانی",
+      "tags": [
+        "#داستانی",
+        "#ماجراجویی",
+        "#PS4",
+        "#PlayStation"
+      ],
+      "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
+      "cover": null,
+      "created": 1799999999806,
+      "source": "user-list",
+      "coverLookup": "Uncharted 2: Among Thieves",
+      "year": "",
+      "players": 1,
+      "coop": ""
     },
     {
       "id": "list:196",
@@ -2308,7 +2343,8 @@
       ],
       "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
       "cover": "./images/ps4/uncharted-the-nathan-drake-collection.webp",
-      "created": 1799999999805
+      "created": 1799999999805,
+      "coop": ""
     },
     {
       "id": "list:197",
@@ -2325,7 +2361,8 @@
       ],
       "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
       "cover": "./images/ps4/uncharted-4-a-thief-s-end.webp",
-      "created": 1799999999804
+      "created": 1799999999804,
+      "coop": ""
     },
     {
       "id": "list:198",
@@ -2456,7 +2493,8 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/wanted-dead.webp",
-      "created": 1799999999800
+      "created": 1799999999800,
+      "coop": ""
     },
     {
       "id": "list:202",
@@ -2499,7 +2537,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/watch-dogs-2.webp",
-      "created": 1799999999798
+      "created": 1799999999798,
+      "coop": "",
+      "coverLookup": "Watch Dogs2",
+      "xboxListed": true
     },
     {
       "id": "list:204",
@@ -2516,7 +2557,8 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/watch-dogs-complete-edition.webp",
-      "created": 1799999999797
+      "created": 1799999999797,
+      "coop": ""
     },
     {
       "id": "list:205",
@@ -2535,7 +2577,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/watch-dogs-legion.webp",
-      "created": 1799999999796
+      "created": 1799999999796,
+      "coop": "",
+      "coverLookup": "Watch Dogs: Legion",
+      "xboxListed": true
     },
     {
       "id": "list:206",
@@ -2555,7 +2600,10 @@
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
       "cover": "./images/ps4/wo-long-fallen-dynasty.webp",
-      "created": 1799999999795
+      "created": 1799999999795,
+      "coop": "",
+      "coverLookup": "Wo Long fallen Dynasty",
+      "xboxListed": true
     },
     {
       "id": "list:207",
@@ -2572,7 +2620,8 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/world-war-z-aftermath.webp",
-      "created": 1799999999794
+      "created": 1799999999794,
+      "coop": ""
     },
     {
       "id": "list:208",
@@ -4431,7 +4480,7 @@
       "id": "ps5:007_firstlight",
       "name": "007 FIRSTLIGHT",
       "platform": "PS5",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": 47.3,
       "players": 1,
       "tags": [
@@ -4442,7 +4491,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/007-firstlight.webp",
-      "created": 1798502282571
+      "created": 1798502282571,
+      "coop": "",
+      "coverLookup": "007 FIRSTLIGHT",
+      "source": "ps5-list"
     },
     {
       "id": "ps5:a_plague_tale_requiem",
@@ -4488,7 +4540,7 @@
       "id": "ps5:assassin_s_creed_black_flag_resynced",
       "name": "Assassin's Creed Black Flag Resynced",
       "platform": "PS5",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": 59.9,
       "players": 1,
       "tags": [
@@ -4499,13 +4551,16 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-black-flag-resynced.webp",
-      "created": 1798502282572
+      "created": 1798502282572,
+      "coop": "",
+      "coverLookup": "Assassin's Creed Black Flag Resynced",
+      "source": "ps5-list"
     },
     {
       "id": "ps5:assassin_s_creed_shadows",
       "name": "Assassin’s Creed Shadows",
       "platform": "PS5",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": 143,
       "players": 1,
       "tags": [
@@ -4516,7 +4571,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/assassin-s-creed-shadows.webp",
-      "created": 1798502282572
+      "created": 1798502282572,
+      "coop": "",
+      "coverLookup": "Assassin’s Creed Shadows",
+      "source": "ps5-list"
     },
     {
       "id": "ps5:assetto_corsa_competizione",
@@ -4746,7 +4804,7 @@
       "id": "ps5:clair_obscur_expedition_33",
       "name": "Clair Obscur Expedition 33",
       "platform": "PS5",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": 41.1,
       "players": 1,
       "tags": [
@@ -4757,7 +4815,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/clair-obscur-expedition-33.webp",
-      "created": 1798502282551
+      "created": 1798502282551,
+      "coop": "",
+      "coverLookup": "Clair Obscur Expedition 33",
+      "source": "ps5-list"
     },
     {
       "id": "ps5:crimson_desert",
@@ -4886,7 +4947,7 @@
       "id": "ps5:dispatch_farsi",
       "name": "Dispatch Farsi",
       "platform": "PS5",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": 14.7,
       "players": 1,
       "tags": [
@@ -4897,7 +4958,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/dispatch-farsi.webp",
-      "created": 1798502282554
+      "created": 1798502282554,
+      "coop": "",
+      "coverLookup": "Dispatch Farsi",
+      "source": "ps5-list"
     },
     {
       "id": "ps5:doom_the_dark_ages",
@@ -4944,7 +5008,7 @@
       "id": "ps5:dragon_s_dogma_2",
       "name": "Dragon's Dogma 2",
       "platform": "PS5",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": 62.7,
       "players": 1,
       "tags": [
@@ -4955,7 +5019,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/dragon-s-dogma-2.webp",
-      "created": 1798502282555
+      "created": 1798502282555,
+      "coop": "",
+      "coverLookup": "Dragon's Dogma 2",
+      "source": "ps5-list"
     },
     {
       "id": "ps5:dying_light_2",
@@ -5487,7 +5554,7 @@
       "id": "ps5:marvel_s_wolverine",
       "name": "Marvel’s Wolverine",
       "platform": "PS5",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": 94.6,
       "players": 1,
       "tags": [
@@ -5498,7 +5565,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/marvel-s-wolverine.webp",
-      "created": 1798502282575
+      "created": 1798502282575,
+      "coop": "",
+      "coverLookup": "Marvel’s Wolverine",
+      "source": "ps5-list"
     },
     {
       "id": "ps5:metal_gear_solid_snake_eater",
@@ -6093,7 +6163,7 @@
       "id": "ps5:silent_hill_townfall",
       "name": "Silent Hill: Townfall",
       "platform": "PS5",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": 50.6,
       "players": 1,
       "tags": [
@@ -6104,7 +6174,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/silent-hill-townfall.webp",
-      "created": 1798502282575
+      "created": 1798502282575,
+      "coop": "",
+      "coverLookup": "Silent Hill: Townfall",
+      "source": "ps5-list"
     },
     {
       "id": "ps5:sinking_city_2_farsi",
@@ -6253,7 +6326,7 @@
       "id": "ps5:syberia_twb_farsi",
       "name": "Syberia TWB Farsi",
       "platform": "PS5",
-      "genre": "اکشن، ماجراجویی",
+      "genre": "اکشن و ماجراجویی",
       "volumeGB": 18.3,
       "players": 1,
       "tags": [
@@ -6264,7 +6337,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/syberia-twb-farsi.webp",
-      "created": 1798502282565
+      "created": 1798502282565,
+      "coop": "",
+      "coverLookup": "Syberia TWB Farsi",
+      "source": "ps5-list"
     },
     {
       "id": "ps5:tekken_8",
