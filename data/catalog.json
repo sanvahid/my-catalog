@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:57:21.627Z",
+  "updatedAt": "2026-12-29T13:57:39.553Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2544,7 +2544,9 @@
       "id": "list:206",
       "name": "Wo Long: Fallen Dynasty",
       "platform": "PS4 / PS5 / Xbox",
-      "genre": "نقش‌آفرینی و ماجراجویی",
+      "genre": "ماجراجویی، نقش‌آفرینی",
+      "volumeGB": 39.8,
+      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -2555,15 +2557,8 @@
         "#PS5"
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
-      "cover": null,
-      "created": 1799999999795,
-      "source": "user-list",
-      "coverLookup": "Wo Long: Fallen Dynasty",
-      "year": "",
-      "players": "",
-      "volumeGB": 39.8,
-      "xboxListed": true,
-      "coop": ""
+      "cover": "./images/ps4/wo-long-fallen-dynasty.webp",
+      "created": 1799999999795
     },
     {
       "id": "list:207",
