@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:15:16.862Z",
+  "updatedAt": "2026-12-29T00:15:39.780Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4109,7 +4109,8 @@
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
       "cover": "./images/ps4/angry-birds-star-wars.webp",
-      "created": 1799999999993
+      "created": 1799999999993,
+      "coop": ""
     },
     {
       "id": "list:80",
