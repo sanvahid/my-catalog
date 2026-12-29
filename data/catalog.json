@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:10:57.175Z",
+  "updatedAt": "2026-12-29T13:17:10.488Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2966,7 +2966,8 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-advanced-warfare.webp",
-      "created": 1799999999969
+      "created": 1799999999969,
+      "coop": ""
     },
     {
       "id": "list:33",
@@ -3103,7 +3104,8 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-modern-warfare-remastered.webp",
-      "created": 1799999999962
+      "created": 1799999999962,
+      "coop": ""
     },
     {
       "id": "list:4",
@@ -3142,7 +3144,10 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-wwii.webp",
-      "created": 1799999999961
+      "created": 1799999999961,
+      "coop": "",
+      "coverLookup": "Call of Duty: WWII",
+      "xboxListed": true
     },
     {
       "id": "list:41",
@@ -3159,7 +3164,8 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-infinite-warfare.webp",
-      "created": 1799999999960
+      "created": 1799999999960,
+      "coop": ""
     },
     {
       "id": "list:42",
@@ -3178,7 +3184,10 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/call-of-duty-black-ops-6.webp",
-      "created": 1799999999959
+      "created": 1799999999959,
+      "coop": "",
+      "coverLookup": "Call of Duty: Black Ops 6",
+      "xboxListed": true
     },
     {
       "id": "list:43",
@@ -3261,7 +3270,10 @@
       ],
       "description": "اکشن ماورایی در ساختمانی اسرارآمیز؛ از توانایی‌های ویژه و محیط اطراف برای پیشروی استفاده کن.",
       "cover": "./images/ps4/control.webp",
-      "created": 1799999999955
+      "created": 1799999999955,
+      "coop": "",
+      "coverLookup": "Control",
+      "xboxListed": true
     },
     {
       "id": "list:47",
