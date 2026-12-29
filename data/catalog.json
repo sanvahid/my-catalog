@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:28:25.003Z",
+  "updatedAt": "2026-12-29T12:32:15.636Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2975,21 +2975,18 @@
       "id": "list:33",
       "name": "Call of Duty: Black Ops 4",
       "platform": "PS4",
-      "genre": "اکشن و تیراندازی",
+      "genre": "اکشن، تیراندازی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#اکشن",
         "#هیجانی",
         "#PS4",
         "#PlayStation"
       ],
-      "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
-      "cover": null,
-      "created": 1799999999968,
-      "source": "user-list",
-      "coverLookup": "Call of Duty: Black Ops 4",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "description": "# فقط زامبی در دست رس است #\nتجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
+      "cover": "./images/ps4/call-of-duty-black-ops-4.webp",
+      "created": 1799999999968
     },
     {
       "id": "list:34",
