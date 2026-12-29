@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:51:55.593Z",
+  "updatedAt": "2026-12-29T13:52:17.212Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1047,6 +1047,8 @@
       "name": "PES 2018",
       "platform": "PS4",
       "genre": "ورزشی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#ورزشی",
         "#مسابقه‌ای",
@@ -1054,13 +1056,8 @@
         "#PlayStation"
       ],
       "description": "یک بازی ورزشی با تیم‌ها، مسابقه‌ها و حالت‌های مختلف برای تجربه انفرادی یا رقابت با دیگران.",
-      "cover": null,
-      "created": 1799999999859,
-      "source": "user-list",
-      "coverLookup": "PES 2018",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/pes-2018.webp",
+      "created": 1799999999859
     },
     {
       "id": "list:143",
