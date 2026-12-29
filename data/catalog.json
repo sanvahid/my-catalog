@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:00:37.324Z",
+  "updatedAt": "2026-12-29T14:01:17.649Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -5507,8 +5507,9 @@
       "id": "ps5:marvel_s_wolverine",
       "name": "Marvel’s Wolverine",
       "platform": "PS5",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
       "volumeGB": 94.6,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -5516,12 +5517,8 @@
         "#PlayStation5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "coverLookup": "Marvel’s Wolverine",
-      "created": 1798502282575,
-      "source": "ps5-list",
-      "players": 1,
-      "coop": ""
+      "cover": "./images/ps4/marvel-s-wolverine.webp",
+      "created": 1798502282575
     },
     {
       "id": "ps5:metal_gear_solid_snake_eater",
