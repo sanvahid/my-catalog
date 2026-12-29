@@ -56,7 +56,7 @@ button.danger{background:#542633;color:#ffdce0;border:1px solid #85404c}
 .list .card{display:grid;grid-template-columns:90px 1fr}.list .cover,.list .placeholder{height:120px;aspect-ratio:auto}.list .info{display:flex;flex-direction:column;justify-content:center}
 .empty{text-align:center;padding:45px 15px;color:var(--muted);border:1px dashed var(--line);border-radius:15px}
 dialog{background:var(--panel);color:var(--txt);border:1px solid var(--line);border-radius:18px;width:min(560px,calc(100% - 24px));padding:0;max-height:90vh}
-dialog::backdrop{background:#020617cc}.modalhead{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.modalbody{padding:16px;display:grid;gap:10px;overflow:auto;max-height:70vh}.modalbody label{font-size:12px;color:var(--muted);display:grid;gap:6px}.row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.modalfoot{padding:12px 16px;border-top:1px solid var(--line);display:flex;gap:8px;justify-content:flex-end}
+dialog::backdrop{background:#020617cc}.modalhead{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.modalbody{padding:16px;display:grid;gap:10px;overflow:auto;max-height:70vh}.modalbody label{font-size:12px;color:var(--muted);display:grid;gap:6px}.row{display:block}.platform-picker{width:100%;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));align-items:stretch;gap:8px;margin:10px 0;padding:13px}.platform-picker legend{grid-column:1/-1}.platform-choice{justify-content:space-between;min-width:0;min-height:42px;padding:9px 11px;background:#202c43;border-color:#354663;color:var(--txt);font-size:12px}.genre-picker{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}.genre-picker .platform-choice{font-size:12px}.platform-choice:has(input:checked){background:#203d62;border-color:#69a7ff;color:#eaf3ff}.platform-choice input{flex:0 0 18px;accent-color:#69a7ff}.note-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.note-field{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--panel2)}.note-field label{display:grid;gap:7px;font-size:12px}.note-field.warning{border-color:#a53b4a}.note-field.warning strong{color:#ff737f}.note-field.info{border-color:#287c58}.note-field.info strong{color:#48d69a}.note-field textarea{min-height:76px}@media(max-width:520px){.note-fields{grid-template-columns:1fr}}.modalfoot{padding:12px 16px;border-top:1px solid var(--line);display:flex;gap:8px;justify-content:flex-end}
 #viewer{width:min(95vw,850px);background:#050914;border:0;text-align:center}#viewer img{max-width:100%;max-height:78vh;object-fit:contain;touch-action:pan-x pan-y pinch-zoom}
 #viewer .closeview{position:sticky;top:0;float:left;margin:8px;background:#26344c;color:white}
 .note{font-size:11px;color:var(--muted);line-height:1.8;margin-top:12px}
@@ -105,13 +105,13 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <input type="hidden" id="gameId">
 <label>نام بازی *<input id="gameName" required placeholder="مثلاً God of War Ragnarök"></label>
 <div class="row">
-<fieldset class="platform-picker"><legend>پلتفرم بازی (چند انتخابی)</legend>
+<fieldset class="platform-picker"><legend>۱) پلتفرم بازی — هر تعداد لازم است انتخاب کن</legend>
 <label class="platform-choice"><input type="checkbox" name="platformChoice" value="PS4"> PS4</label>
 <label class="platform-choice"><input type="checkbox" name="platformChoice" value="PS5"> PS5</label>
 <label class="platform-choice"><input type="checkbox" name="platformChoice" value="Xbox"> Xbox</label>
 
 </fieldset>
-<fieldset class="platform-picker genre-picker"><legend>ژانر بازی (امکان انتخاب چند مورد)</legend>
+<fieldset class="platform-picker genre-picker"><legend>۲) ژانر بازی — امکان انتخاب چند مورد</legend>
 <label class="platform-choice"><input type="checkbox" name="genreChoice" value="اکشن"> اکشن</label>
 <label class="platform-choice"><input type="checkbox" name="genreChoice" value="ماجراجویی"> ماجراجویی</label>
 <label class="platform-choice"><input type="checkbox" name="genreChoice" value="نقش‌آفرینی"> نقش‌آفرینی (RPG)</label>
@@ -138,7 +138,10 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <label>تعداد بازیکن آفلاین<select id="players"><option value="1">یک نفره</option><option value="2">دو نفره (آفلاین، روی یک دستگاه)</option></select></label>
 <label>هشتگ‌ها<input id="tags" placeholder="#اکشن، #جهان_باز، #دونفره"></label>
 <label>توضیحات<textarea id="description" rows="3" placeholder="توضیح کوتاه برای مشتری…"></textarea></label>
-<label>نوع نکته مهم<select id="importantNoteType"><option value="warning">🔴 اخطار (قرمز)</option><option value="info">🟢 اطلاعات مهم (سبز)</option></select></label><label>متن نکته مهم (اختیاری)<textarea id="importantNote" rows="2" maxlength="500" placeholder="اگر برای این بازی نکته‌ای لازم است بنویس"></textarea></label>
+<div class="note-fields">
+<div class="note-field warning"><label><strong>🔴 اخطار (قرمز) — اختیاری</strong><textarea id="warningNote" rows="3" maxlength="500" placeholder="متن اخطار را اینجا بنویس؛ خالی باشد نمایش داده نمی‌شود."></textarea></label></div>
+<div class="note-field info"><label><strong>🟢 اطلاعات مهم (سبز) — اختیاری</strong><textarea id="infoNote" rows="3" maxlength="500" placeholder="اطلاعات مهم را اینجا بنویس؛ خالی باشد نمایش داده نمی‌شود."></textarea></label></div>
+</div>
 <label>عکس کاور<input id="coverFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
 <div id="imageHint" class="note">برای بهترین نتیجه، عکس عمودی کاور بازی را انتخاب کن.</div><button type="button" class="danger" id="deleteCoverBtn" style="display:none">حذف کاور فعلی از سایت</button>
 </div>
@@ -452,7 +455,7 @@ async function render(){
  ${g.cover?`<img class="cover" src="${g.cover}" alt="${esc(g.name)}" data-view="${g.id}">`:`<div class="placeholder">🎮</div>`}
  <div class="info"><div class="name">${esc(g.name)}</div><div class="meta">${esc(g.platform)}${g.genre?' · '+esc(canonicalGenres(g.genre).join('، ')):''}${g.year?' · '+esc(g.year):''}${' · '+(Number(g.players)===2?'دو نفره آفلاین':'یک نفره')}${Number(g.volumeGB)>0?' · حجم '+esc(g.volumeGB)+' گیگابایت':''}</div>
  ${g.description?`<div class="meta">${esc(g.description)}</div>`:''}
- ${g.importantNote?`<div class="important-note ${g.importantNoteType==='info'?'info':'warning'}">${g.importantNoteType==='info'?'●':'⚠'} ${esc(g.importantNote)}</div>`:''}
+ ${(g.warningNote|| (g.importantNote&&g.importantNoteType!=='info'))?`<div class="important-note warning">⚠ ${esc(g.warningNote||g.importantNote)}</div>`:''}${(g.infoNote|| (g.importantNote&&g.importantNoteType==='info'))?`<div class="important-note info">● ${esc(g.infoNote||g.importantNote)}</div>`:''}
  <div class="tags">${(g.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
  <div class="actions">${isAdmin?`<button class="secondary" data-edit="${g.id}">ویرایش</button><button class="danger" data-del="${g.id}">حذف</button>`:''}${!isAdmin?`<button class="report-btn" data-report="${g.id}">گزارش اشتباه اطلاعات</button>`:''}<button class="secondary" data-gameplay="${g.id}">▶ گیم‌پلی بازی</button>${isAdmin&&!g.cover?`<button class="secondary" data-google="${g.id}">جست‌وجوی کاور در گوگل</button>`:''}${g.storeUrl?`<button class="secondary" data-store="${g.id}">فروشگاه</button>`:''}</div></div></article>`).join(''):'<div class="empty">هنوز بازی‌ای اضافه نکرده‌ای.<br>از «افزودن بازی» شروع کن.</div>';
  root.querySelectorAll('[data-view]').forEach(el=>el.onclick=()=>{let g=games.find(x=>x.id===el.dataset.view);$('viewerImg').src=g.cover;$('viewerName').textContent=g.name;$('viewer').showModal()});
@@ -464,7 +467,7 @@ async function render(){
  root.querySelectorAll('[data-report]').forEach(el=>el.onclick=()=>openReport(games.find(x=>x.id===el.dataset.report)));
  root.querySelectorAll('[data-gameplay]').forEach(el=>el.onclick=()=>{const g=games.find(x=>x.id===el.dataset.gameplay);if(g)window.open('https://www.google.com/search?q='+encodeURIComponent(g.name+' گیم پلی'),'_blank','noopener')});
 }
-function openForm(g=null){$('gameForm').reset();coverData=null;coverDeleteRequested=false;$('gameId').value=g?.id||'';$('formTitle').textContent=g?'ویرایش بازی':'افزودن بازی';$('gameName').value=g?.name||'';const selectedPlatforms=String(g?.platform||'PS5').split(/\s*\/\s*|,|،/).map(x=>x.trim());document.querySelectorAll('input[name="platformChoice"]').forEach(cb=>cb.checked=selectedPlatforms.includes(cb.value));const oldGenres=canonicalGenres(g?.genre||'');document.querySelectorAll('input[name="genreChoice"]').forEach(cb=>cb.checked=oldGenres.includes(cb.value));const knownGenres=[...document.querySelectorAll('input[name="genreChoice"]')].map(cb=>cb.value);$('genreCustom').value=oldGenres.filter(x=>!knownGenres.includes(x)).join('، ');$('volumeGB').value=g?.volumeGB??'';$('players').value=String(g?.players||((g?.coop==='local2'||g?.coop==='localMulti')?2:1));$('tags').value=(g?.tags||[]).join(' ');$('description').value=g?.description||'';$('importantNote').value=g?.importantNote||'';$('importantNoteType').value=g?.importantNoteType==='info'?'info':'warning';coverData=g?.cover||null;$('imageHint').textContent=g?.cover?'کاور فعلی حفظ می‌شود؛ برای تغییر، عکس جدید انتخاب کن.':'برای بهترین نتیجه، عکس عمودی کاور بازی را انتخاب کن.';$('deleteCoverBtn').style.display=(g?.cover&&String(g.cover).startsWith('./images/ps4/'))?'inline-flex':'none';$('editor').showModal()}
+function openForm(g=null){$('gameForm').reset();coverData=null;coverDeleteRequested=false;$('gameId').value=g?.id||'';$('formTitle').textContent=g?'ویرایش بازی':'افزودن بازی';$('gameName').value=g?.name||'';const selectedPlatforms=String(g?.platform||'PS5').split(/\s*\/\s*|,|،/).map(x=>x.trim());document.querySelectorAll('input[name="platformChoice"]').forEach(cb=>cb.checked=selectedPlatforms.includes(cb.value));const oldGenres=canonicalGenres(g?.genre||'');document.querySelectorAll('input[name="genreChoice"]').forEach(cb=>cb.checked=oldGenres.includes(cb.value));const knownGenres=[...document.querySelectorAll('input[name="genreChoice"]')].map(cb=>cb.value);$('genreCustom').value=oldGenres.filter(x=>!knownGenres.includes(x)).join('، ');$('volumeGB').value=g?.volumeGB??'';$('players').value=String(g?.players||((g?.coop==='local2'||g?.coop==='localMulti')?2:1));$('tags').value=(g?.tags||[]).join(' ');$('description').value=g?.description||'';$('warningNote').value=g?.warningNote||(g?.importantNote&&g?.importantNoteType!=='info'?g.importantNote:'')||'';$('infoNote').value=g?.infoNote||(g?.importantNote&&g?.importantNoteType==='info'?g.importantNote:'')||'';coverData=g?.cover||null;$('imageHint').textContent=g?.cover?'کاور فعلی حفظ می‌شود؛ برای تغییر، عکس جدید انتخاب کن.':'برای بهترین نتیجه، عکس عمودی کاور بازی را انتخاب کن.';$('deleteCoverBtn').style.display=(g?.cover&&String(g.cover).startsWith('./images/ps4/'))?'inline-flex':'none';$('editor').showModal()}
 function editGame(g){openForm(g)}
 
 async function fetchCoverJson(sourceUrl){
@@ -580,7 +583,7 @@ $('gameForm').onsubmit=e=>{
  const existingPromise=allGames();
  const id=$('gameId').value||crypto.randomUUID();
  const name=$('gameName').value.trim();
- const formData={id,name,platform:[...document.querySelectorAll('input[name="platformChoice"]:checked')].map(cb=>cb.value).join(' / '),genre:[...new Set([...document.querySelectorAll('input[name="genreChoice"]:checked')].map(cb=>cb.value).concat($('genreCustom').value.split(/[،,;]+/).map(x=>x.trim()).filter(Boolean)))].join('، '),volumeGB:$('volumeGB').value.trim()===''?null:Number($('volumeGB').value),players:Number($('players').value),tags:cleanTags($('tags').value),description:$('description').value.trim(),importantNote:$('importantNote').value.trim(),importantNoteType:$('importantNoteType').value};
+ const formData={id,name,platform:[...document.querySelectorAll('input[name="platformChoice"]:checked')].map(cb=>cb.value).join(' / '),genre:[...new Set([...document.querySelectorAll('input[name="genreChoice"]:checked')].map(cb=>cb.value).concat($('genreCustom').value.split(/[،,;]+/).map(x=>x.trim()).filter(Boolean)))].join('، '),volumeGB:$('volumeGB').value.trim()===''?null:Number($('volumeGB').value),players:Number($('players').value),tags:cleanTags($('tags').value),description:$('description').value.trim(),warningNote:$('warningNote').value.trim(),infoNote:$('infoNote').value.trim(),importantNote:'',importantNoteType:''};
  const wasDelete=coverDeleteRequested;
  const selectedCover=coverData;
  $('editor').close();
