@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:21:11.269Z",
+  "updatedAt": "2026-12-29T13:25:18.770Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -3616,7 +3616,8 @@
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
       "cover": "./images/ps4/dmc-devil-may-cry-definitive-edition.webp",
-      "created": 1799999999941
+      "created": 1799999999941,
+      "coop": ""
     },
     {
       "id": "list:61",
@@ -3793,7 +3794,8 @@
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
       "cover": "./images/ps4/expeditions-a-mudrunner-game.webp",
-      "created": 1799999999933
+      "created": 1799999999933,
+      "coop": ""
     },
     {
       "id": "list:69",
@@ -3878,7 +3880,10 @@
       ],
       "description": "تجربه‌ای اکشن با مأموریت‌ها و درگیری‌های پرتحرک؛ مناسب علاقه‌مندان بازی‌های هیجانی.",
       "cover": "./images/ps4/far-cry-3-classic-edition.webp",
-      "created": 1799999999930
+      "created": 1799999999930,
+      "coop": "",
+      "coverLookup": "FARCRY 3 Classic Edition",
+      "xboxListed": true
     },
     {
       "id": "list:72",
@@ -4110,7 +4115,8 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/god-of-war-iii-remastered.webp",
-      "created": 1799999999920
+      "created": 1799999999920,
+      "coop": ""
     },
     {
       "id": "list:82",
@@ -4194,7 +4200,8 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/guns-gore-cannoli.webp",
-      "created": 1799999999916
+      "created": 1799999999916,
+      "coop": ""
     },
     {
       "id": "list:86",
@@ -4236,7 +4243,8 @@
       ],
       "description": "بازی شبیه‌سازی با تمرکز بر مدیریت، ساخت‌وساز یا انجام فعالیت‌های نزدیک به دنیای واقعی.",
       "cover": "./images/ps4/harvest-moon-light-of-hope.webp",
-      "created": 1799999999914
+      "created": 1799999999914,
+      "coop": ""
     },
     {
       "id": "list:88",
