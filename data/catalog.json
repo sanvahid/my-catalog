@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:26:37.920Z",
+  "updatedAt": "2026-12-29T13:27:19.916Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4412,7 +4412,9 @@
       "id": "list:95",
       "name": "Ice Age: Scrat’s Nutty Adventure",
       "platform": "PS4",
-      "genre": "خانوادگی و پلتفرمر",
+      "genre": "پلتفرمر، خانوادگی و مهمانی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -4420,13 +4422,8 @@
         "#PlayStation"
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
-      "cover": null,
-      "created": 1799999999906,
-      "source": "user-list",
-      "coverLookup": "Ice Age: Scrat’s Nutty Adventure",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/ice-age-scrat-s-nutty-adventure.webp",
+      "created": 1799999999906
     },
     {
       "id": "list:96",
