@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:54:24.074Z",
+  "updatedAt": "2026-12-29T13:54:37.924Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2292,26 +2292,6 @@
       "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
       "cover": "./images/ps4/uncharted-drake-s-fortune.webp",
       "created": 1799999999807
-    },
-    {
-      "id": "list:195",
-      "name": "Uncharted 2: Among Thieves",
-      "platform": "PS4",
-      "genre": "ماجراجویی داستانی",
-      "tags": [
-        "#داستانی",
-        "#ماجراجویی",
-        "#PS4",
-        "#PlayStation"
-      ],
-      "description": "ماجراجویی داستان‌محور با شخصیت‌پردازی، اکتشاف محیط و پیشروی در مأموریت‌های مختلف.",
-      "cover": null,
-      "created": 1799999999806,
-      "source": "user-list",
-      "coverLookup": "Uncharted 2: Among Thieves",
-      "year": "",
-      "players": "",
-      "coop": ""
     },
     {
       "id": "list:196",
