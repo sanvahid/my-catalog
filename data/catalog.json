@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:50:23.121Z",
+  "updatedAt": "2026-12-29T13:50:55.693Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -951,7 +951,9 @@
       "id": "list:138",
       "name": "Outlast 2",
       "platform": "PS4",
-      "genre": "ترس و بقا",
+      "genre": "ترسناک، بقا",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -959,13 +961,8 @@
         "#PlayStation"
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
-      "cover": null,
-      "created": 1799999999863,
-      "source": "user-list",
-      "coverLookup": "Outlast 2",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/outlast-2.webp",
+      "created": 1799999999863
     },
     {
       "id": "list:139",
