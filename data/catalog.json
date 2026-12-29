@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:53:09.025Z",
+  "updatedAt": "2026-12-29T13:53:25.104Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1592,7 +1592,9 @@
       "id": "list:165",
       "name": "Sleeping Dogs: Definitive Edition",
       "platform": "PS4",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -1600,13 +1602,8 @@
         "#PlayStation"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999836,
-      "source": "user-list",
-      "coverLookup": "Sleeping Dogs: Definitive Edition",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/sleeping-dogs-definitive-edition.webp",
+      "created": 1799999999836
     },
     {
       "id": "list:166",
