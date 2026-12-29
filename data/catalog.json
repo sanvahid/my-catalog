@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:09:09.222Z",
+  "updatedAt": "2026-12-29T14:10:53.688Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -6262,8 +6262,9 @@
       "id": "ps5:syberia_twb_farsi",
       "name": "Syberia TWB Farsi",
       "platform": "PS5",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
       "volumeGB": 18.3,
+      "players": 1,
       "tags": [
         "#بازی_ویدیویی",
         "#ماجراجویی",
@@ -6271,12 +6272,8 @@
         "#PlayStation5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "coverLookup": "Syberia TWB Farsi",
-      "created": 1798502282565,
-      "source": "ps5-list",
-      "players": 1,
-      "coop": ""
+      "cover": "./images/ps4/syberia-twb-farsi.webp",
+      "created": 1798502282565
     },
     {
       "id": "ps5:tekken_8",
