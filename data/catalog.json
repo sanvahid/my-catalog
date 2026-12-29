@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:59:12.939Z",
+  "updatedAt": "2026-12-29T00:00:37.798Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2901,6 +2901,8 @@
       "name": "Ace Combat 7: Skies Unknown",
       "platform": "PS4 / Xbox",
       "genre": "مسابقه‌ای",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#رانندگی",
         "#مسابقه‌ای",
@@ -2910,14 +2912,8 @@
         "#XboxGame"
       ],
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
-      "cover": null,
-      "created": 1799999999998,
-      "source": "user-list",
-      "coverLookup": "Ace Combat 7: Skies Unknown",
-      "year": "",
-      "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "cover": "./images/ps4/ace-combat-7-skies-unknown.webp",
+      "created": 1799999999998
     },
     {
       "id": "list:30",
