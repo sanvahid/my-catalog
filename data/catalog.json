@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:25:18.770Z",
+  "updatedAt": "2026-12-29T13:26:37.920Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -4270,7 +4270,9 @@
       "id": "list:89",
       "name": "Hellblade: Senua’s Sacrifice",
       "platform": "PS4 / Xbox",
-      "genre": "نقش‌آفرینی و ماجراجویی",
+      "genre": "ماجراجویی، نقش‌آفرینی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -4280,14 +4282,8 @@
         "#XboxGame"
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
-      "cover": null,
-      "created": 1799999999912,
-      "source": "user-list",
-      "coverLookup": "Hellblade: Senua’s Sacrifice",
-      "year": "",
-      "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "cover": "./images/ps4/hellblade-senua-s-sacrifice.webp",
+      "created": 1799999999912
     },
     {
       "id": "list:9",
