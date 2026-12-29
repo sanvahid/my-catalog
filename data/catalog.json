@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:28:46.735Z",
+  "updatedAt": "2026-12-29T13:31:40.475Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -111,7 +111,9 @@
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
       "cover": "./images/ps4/kena-bridge-of-spirits.webp",
-      "created": 1799999999900
+      "created": 1799999999900,
+      "coop": "",
+      "coverLookup": "Kena Bridge of Spirits"
     },
     {
       "id": "list:102",
@@ -214,7 +216,8 @@
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
       "cover": "./images/ps4/the-lego-ninjago-movie-videogame.webp",
-      "created": 1799999999895
+      "created": 1799999999895,
+      "coop": ""
     },
     {
       "id": "list:107",
@@ -4276,7 +4279,10 @@
       ],
       "description": "ماجراجویی نقش‌آفرینی با پیشرفت شخصیت، مهارت‌ها و اکتشاف محیط‌های گوناگون.",
       "cover": "./images/ps4/hellblade-senua-s-sacrifice.webp",
-      "created": 1799999999912
+      "created": 1799999999912,
+      "coop": "",
+      "coverLookup": "Hellblade: Senua's Sacrifice",
+      "xboxListed": true
     },
     {
       "id": "list:9",
@@ -4416,7 +4422,8 @@
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
       "cover": "./images/ps4/ice-age-scrat-s-nutty-adventure.webp",
-      "created": 1799999999906
+      "created": 1799999999906,
+      "coop": ""
     },
     {
       "id": "list:96",
@@ -4453,7 +4460,8 @@
       ],
       "description": "بازی اکشن با مبارزه‌های سریع، مهارت‌های متنوع و چالش‌هایی که واکنش و زمان‌بندی را می‌طلبند.",
       "cover": "./images/ps4/injustice-2-legendary-edition.webp",
-      "created": 1799999999904
+      "created": 1799999999904,
+      "coop": ""
     },
     {
       "id": "list:98",
