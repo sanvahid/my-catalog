@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:52:17.212Z",
+  "updatedAt": "2026-12-29T13:52:34.105Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1083,7 +1083,9 @@
       "id": "list:144",
       "name": "Ratchet & Clank",
       "platform": "PS4",
-      "genre": "خانوادگی و پلتفرمر",
+      "genre": "پلتفرمر، خانوادگی و مهمانی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -1091,13 +1093,8 @@
         "#PlayStation"
       ],
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
-      "cover": null,
-      "created": 1799999999857,
-      "source": "user-list",
-      "coverLookup": "Ratchet & Clank",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/ratchet-clank.webp",
+      "created": 1799999999857
     },
     {
       "id": "list:145",
