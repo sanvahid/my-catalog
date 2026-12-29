@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:42:32.800Z",
+  "updatedAt": "2026-12-29T13:45:15.584Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -664,7 +664,10 @@
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
       "cover": "./images/ps4/metro-exodus.webp",
-      "created": 1799999999876
+      "created": 1799999999876,
+      "coop": "",
+      "coverLookup": "Metro Exodus",
+      "xboxListed": true
     },
     {
       "id": "list:126",
