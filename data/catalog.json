@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:05:44.953Z",
+  "updatedAt": "2026-12-29T13:09:57.606Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -3247,7 +3247,9 @@
       "id": "list:46",
       "name": "Control",
       "platform": "PS4 / PS5 / Xbox",
-      "genre": "نقش‌آفرینی و ماجراجویی",
+      "genre": "ماجراجویی، نقش‌آفرینی",
+      "volumeGB": 26.8,
+      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -3259,14 +3261,7 @@
       ],
       "description": "اکشن ماورایی در ساختمانی اسرارآمیز؛ از توانایی‌های ویژه و محیط اطراف برای پیشروی استفاده کن.",
       "cover": "./images/ps4/control.webp",
-      "created": 1799999999955,
-      "source": "user-list",
-      "coverLookup": "Control",
-      "year": "",
-      "players": "",
-      "volumeGB": 26.8,
-      "xboxListed": true,
-      "coop": ""
+      "created": 1799999999955
     },
     {
       "id": "list:47",
