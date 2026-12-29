@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:40:55.571Z",
+  "updatedAt": "2026-12-29T10:41:44.426Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -999,7 +999,9 @@
       "id": "list:14",
       "name": "Assassin's Creed IV: Black Flag",
       "platform": "PS4 / Xbox",
-      "genre": "اکشن و ماجراجویی",
+      "genre": "اکشن، ماجراجویی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -1009,14 +1011,8 @@
         "#XboxGame"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": null,
-      "created": 1799999999987,
-      "source": "user-list",
-      "coverLookup": "Assassin's Creed IV: Black Flag",
-      "year": "",
-      "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "cover": "./images/ps4/assassin-s-creed-iv-black-flag.webp",
+      "created": 1799999999987
     },
     {
       "id": "list:140",
