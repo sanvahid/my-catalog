@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:52:34.105Z",
+  "updatedAt": "2026-12-29T13:53:09.025Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1510,7 +1510,9 @@
       "id": "list:161",
       "name": "Sekiro: Shadows Die Twice",
       "platform": "PS4",
-      "genre": "نقش‌آفرینی و ماجراجویی",
+      "genre": "ماجراجویی، نقش‌آفرینی",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#نقش_آفرینی",
         "#ماجراجویی",
@@ -1518,13 +1520,8 @@
         "#PlayStation"
       ],
       "description": "اکشن ماجراجویی با محوریت شمشیرزنی دقیق، دفاع و زمان‌بندی در ژاپن فئودال.",
-      "cover": null,
-      "created": 1799999999840,
-      "source": "user-list",
-      "coverLookup": "Sekiro: Shadows Die Twice",
-      "year": "",
-      "players": "",
-      "coop": ""
+      "cover": "./images/ps4/sekiro-shadows-die-twice.webp",
+      "created": 1799999999840
     },
     {
       "id": "list:162",
