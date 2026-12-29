@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:16:35.095Z",
+  "updatedAt": "2026-12-29T00:27:50.476Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -52,8 +52,8 @@
       "coverLookup": "A Plague Tale: Innocence",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:10",
@@ -157,8 +157,8 @@
       "coverLookup": "LEGO DC Super-Villains",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": "local2"
+      "coop": "local2",
+      "xboxListed": true
     },
     {
       "id": "list:104",
@@ -200,8 +200,8 @@
       "coverLookup": "The LEGO Movie Videogame",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:106",
@@ -283,8 +283,8 @@
       "coverLookup": "LEGO Worlds",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": "local2"
+      "coop": "local2",
+      "xboxListed": true
     },
     {
       "id": "list:11",
@@ -306,8 +306,8 @@
       "coverLookup": "Assassin's Creed Origins",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:110",
@@ -371,8 +371,8 @@
       "coverLookup": "Limbo",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:113",
@@ -456,8 +456,8 @@
       "coverLookup": "Mafia: Definitive Edition",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:117",
@@ -479,8 +479,8 @@
       "coverLookup": "Mafia II: Definitive Edition",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:118",
@@ -502,8 +502,8 @@
       "coverLookup": "Mafia III",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:119",
@@ -669,8 +669,8 @@
       "coverLookup": "Metro Exodus",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:126",
@@ -692,8 +692,8 @@
       "coverLookup": "Middle-earth: Shadow of War",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:127",
@@ -715,8 +715,8 @@
       "coverLookup": "Minecraft",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": "localMulti"
+      "coop": "localMulti",
+      "xboxListed": true
     },
     {
       "id": "list:128",
@@ -738,8 +738,8 @@
       "coverLookup": "Mortal Kombat 11",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:129",
@@ -781,8 +781,8 @@
       "coverLookup": "Assassin's Creed III Remastered",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:130",
@@ -825,8 +825,8 @@
       "coverLookup": "NBA 2K26",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 117
     },
     {
@@ -869,8 +869,8 @@
       "coverLookup": "Need for Speed Payback",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:134",
@@ -892,8 +892,8 @@
       "coverLookup": "Need for Speed Rivals",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:135",
@@ -915,8 +915,8 @@
       "coverLookup": "Need for Speed Heat",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:136",
@@ -998,8 +998,8 @@
       "coverLookup": "Overcooked! 2",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": "localMulti"
+      "coop": "localMulti",
+      "xboxListed": true
     },
     {
       "id": "list:14",
@@ -1021,8 +1021,8 @@
       "coverLookup": "Assassin's Creed IV: Black Flag",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:140",
@@ -1144,8 +1144,8 @@
       "coverLookup": "Rayman Legends",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": "localMulti"
+      "coop": "localMulti",
+      "xboxListed": true
     },
     {
       "id": "list:146",
@@ -1189,8 +1189,8 @@
       "coverLookup": "Red Dead Redemption 2",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:148",
@@ -1213,8 +1213,8 @@
       "coverLookup": "Resident Evil 2",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 23
     },
     {
@@ -1238,8 +1238,8 @@
       "coverLookup": "Resident Evil 3",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 21.5
     },
     {
@@ -1262,8 +1262,8 @@
       "coverLookup": "Assassin's Creed Odyssey",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:150",
@@ -1286,8 +1286,8 @@
       "coverLookup": "Resident Evil 4",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 76.4
     },
     {
@@ -1310,8 +1310,8 @@
       "coverLookup": "Resident Evil 5",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:152",
@@ -1333,8 +1333,8 @@
       "coverLookup": "Resident Evil 6",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:153",
@@ -1356,8 +1356,8 @@
       "coverLookup": "Resident Evil 7: Biohazard",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:154",
@@ -1399,8 +1399,8 @@
       "coverLookup": "Resident Evil Revelations",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:156",
@@ -1422,8 +1422,8 @@
       "coverLookup": "Resident Evil Revelations 2",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:157",
@@ -1446,8 +1446,8 @@
       "coverLookup": "Resident Evil Village",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 41.5
     },
     {
@@ -1510,8 +1510,8 @@
       "coverLookup": "Assassin's Creed Syndicate",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:160",
@@ -1533,8 +1533,8 @@
       "coverLookup": "Rocket League",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:161",
@@ -1596,8 +1596,8 @@
       "coverLookup": "Shadow of the Tomb Raider",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:164",
@@ -1661,8 +1661,8 @@
       "coverLookup": "Sniper Elite 4",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:167",
@@ -1705,8 +1705,8 @@
       "coverLookup": "SnowRunner",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 37.2
     },
     {
@@ -1729,8 +1729,8 @@
       "coverLookup": "Sonic Forces",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:17",
@@ -1752,8 +1752,8 @@
       "coverLookup": "Assassin's Creed Unity",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:170",
@@ -1817,8 +1817,8 @@
       "coverLookup": "SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:173",
@@ -1840,8 +1840,8 @@
       "coverLookup": "Spyro Reignited Trilogy",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:174",
@@ -1863,8 +1863,8 @@
       "coverLookup": "Star Wars Jedi: Fallen Order",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:175",
@@ -1993,8 +1993,8 @@
       "coverLookup": "Assassin's Creed Mirage",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 65.5
     },
     {
@@ -2017,8 +2017,8 @@
       "coverLookup": "Tekken 7",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:181",
@@ -2060,8 +2060,8 @@
       "coverLookup": "The Evil Within",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:183",
@@ -2083,8 +2083,8 @@
       "coverLookup": "The Evil Within 2",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:184",
@@ -2210,8 +2210,8 @@
       "coverLookup": "The Witcher 3: Wild Hunt – Complete Edition",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:19",
@@ -2233,8 +2233,8 @@
       "coverLookup": "Assassin's Creed Rogue Remastered",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:190",
@@ -2316,8 +2316,8 @@
       "coverLookup": "UFC 4",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:194",
@@ -2419,8 +2419,8 @@
       "coverLookup": "Unravel",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:199",
@@ -2442,16 +2442,14 @@
       "coverLookup": "Unravel Two",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": "local2"
+      "coop": "local2",
+      "xboxListed": true
     },
     {
       "id": "list:2",
       "name": "A Way Out",
       "platform": "PS4 / Xbox",
       "genre": "پلتفرمر، خانوادگی و مهمانی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -2463,9 +2461,13 @@
       "description": "ماجرایی دونفره و داستان‌محور؛ دو بازیکن باید با همکاری و هماهنگی مسیر فرار و ادامه داستان را پیش ببرند.",
       "cover": "./images/a-way-out-1798499309924.jpg",
       "created": 1799999999999,
+      "source": "user-list",
       "coverLookup": "A Way Out",
-      "xboxListed": true,
-      "coop": "local2"
+      "year": "",
+      "players": 1,
+      "coop": "local2",
+      "volumeGB": null,
+      "xboxListed": true
     },
     {
       "id": "list:20",
@@ -2487,8 +2489,8 @@
       "coverLookup": "Assassin's Creed: The Ezio Collection",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:200",
@@ -2553,8 +2555,8 @@
       "coverLookup": "Watch Dogs",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:203",
@@ -2576,8 +2578,8 @@
       "coverLookup": "Watch Dogs 2",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:204",
@@ -2619,8 +2621,8 @@
       "coverLookup": "Watch Dogs: Legion",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:206",
@@ -2643,8 +2645,8 @@
       "coverLookup": "Wo Long: Fallen Dynasty",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 39.8
     },
     {
@@ -2727,8 +2729,8 @@
       "coverLookup": "Assassin's Creed Valhalla",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:22",
@@ -2790,8 +2792,8 @@
       "coverLookup": "Batman: Arkham Knight",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:25",
@@ -2833,8 +2835,8 @@
       "coverLookup": "Battlefield V",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:27",
@@ -2901,8 +2903,6 @@
       "name": "Ace Combat 7: Skies Unknown",
       "platform": "PS4 / Xbox",
       "genre": "مسابقه‌ای",
-      "volumeGB": null,
-      "players": "",
       "tags": [
         "#رانندگی",
         "#مسابقه‌ای",
@@ -2914,10 +2914,12 @@
       "description": "یک تجربه رانندگی و مسابقه‌ای با خودروها و مسیرهای متنوع؛ مناسب علاقه‌مندان رقابت و ثبت رکورد.",
       "cover": "./images/ps4/ace-combat-7-skies-unknown.webp",
       "created": 1799999999998,
-      "coop": "",
       "source": "user-list",
       "coverLookup": "Ace Combat 7: Skies Unknown",
       "year": "",
+      "players": "",
+      "coop": "",
+      "volumeGB": null,
       "xboxListed": true
     },
     {
@@ -2940,8 +2942,8 @@
       "coverLookup": "Burnout Paradise Remastered",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:31",
@@ -3023,8 +3025,8 @@
       "coverLookup": "Call of Duty: Black Ops Cold War",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:35",
@@ -3090,8 +3092,8 @@
       "coverLookup": "Call of Duty: Black Ops III",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:38",
@@ -3173,8 +3175,8 @@
       "coverLookup": "Call of Duty: WWII",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:41",
@@ -3216,8 +3218,8 @@
       "coverLookup": "Call of Duty: Black Ops 6",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:43",
@@ -3259,8 +3261,8 @@
       "coverLookup": "Child of Light",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:45",
@@ -3303,8 +3305,8 @@
       "coverLookup": "Control",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 26.8
     },
     {
@@ -3328,8 +3330,8 @@
       "coverLookup": "Crash Bandicoot 4: It’s About Time",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 21.1
     },
     {
@@ -3352,8 +3354,8 @@
       "coverLookup": "Crash Bandicoot N. Sane Trilogy",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:49",
@@ -3375,8 +3377,8 @@
       "coverLookup": "Crash Team Racing Nitro-Fueled",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": "localMulti"
+      "coop": "localMulti",
+      "xboxListed": true
     },
     {
       "id": "list:5",
@@ -3418,8 +3420,8 @@
       "coverLookup": "Cuphead",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": "local2"
+      "coop": "local2",
+      "xboxListed": true
     },
     {
       "id": "list:51",
@@ -3442,8 +3444,8 @@
       "coverLookup": "Cyberpunk 2077",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 145
     },
     {
@@ -3629,8 +3631,8 @@
       "coverLookup": "Alan Wake Remastered",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 29
     },
     {
@@ -3673,8 +3675,8 @@
       "coverLookup": "DIRT 5",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": "local2"
+      "coop": "local2",
+      "xboxListed": true
     },
     {
       "id": "list:62",
@@ -3696,8 +3698,8 @@
       "coverLookup": "DOOM",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:63",
@@ -3739,8 +3741,8 @@
       "coverLookup": "Dying Light 2 Stay Human",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:65",
@@ -3763,8 +3765,8 @@
       "coverLookup": "EA SPORTS FC 27",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 68.4
     },
     {
@@ -3787,8 +3789,8 @@
       "coverLookup": "eFootball",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:67",
@@ -3810,8 +3812,8 @@
       "coverLookup": "Elden Ring",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:68",
@@ -3858,8 +3860,6 @@
       "name": "Alien: Isolation",
       "platform": "PS4",
       "genre": "ترس و بقا",
-      "volumeGB": null,
-      "players": "",
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -3869,10 +3869,12 @@
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
       "cover": "./images/ps4/alien-isolation.webp",
       "created": 1799999999994,
-      "coop": "",
       "source": "user-list",
       "coverLookup": "Alien: Isolation",
-      "year": ""
+      "year": "",
+      "players": "",
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:70",
@@ -3894,8 +3896,8 @@
       "coverLookup": "Fallout 4",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:71",
@@ -3919,8 +3921,8 @@
       "coverLookup": "Far Cry 3 Classic Edition",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:72",
@@ -3942,8 +3944,8 @@
       "coverLookup": "Far Cry 5",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:73",
@@ -3965,8 +3967,8 @@
       "coverLookup": "Far Cry New Dawn",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:74",
@@ -3988,8 +3990,8 @@
       "coverLookup": "Far Cry Primal",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:75",
@@ -4031,8 +4033,8 @@
       "coverLookup": "Gang Beasts",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": "localMulti"
+      "coop": "localMulti",
+      "xboxListed": true
     },
     {
       "id": "list:77",
@@ -4099,8 +4101,6 @@
       "name": "Angry Birds Star Wars",
       "platform": "PS4",
       "genre": "پلتفرمر، خانوادگی و مهمانی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -4110,7 +4110,12 @@
       "description": "تجربه‌ای سرگرم‌کننده با مراحل متنوع، پرش، اکتشاف و چالش‌های مناسب بازی تفریحی.",
       "cover": "./images/ps4/angry-birds-star-wars.webp",
       "created": 1799999999993,
-      "coop": ""
+      "source": "user-list",
+      "coverLookup": "Angry Birds Star Wars",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": null
     },
     {
       "id": "list:80",
@@ -4195,8 +4200,8 @@
       "coverLookup": "Grand Theft Auto V",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 89.4
     },
     {
@@ -4262,8 +4267,8 @@
       "coverLookup": "Hades",
       "year": "",
       "players": "",
-      "xboxListed": true,
       "coop": "",
+      "xboxListed": true,
       "volumeGB": 8
     },
     {
@@ -4326,8 +4331,8 @@
       "coverLookup": "Hellblade: Senua’s Sacrifice",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:9",
@@ -4389,8 +4394,8 @@
       "coverLookup": "Hogwarts Legacy",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:92",
@@ -4532,8 +4537,8 @@
       "coverLookup": "Inside",
       "year": "",
       "players": "",
-      "xboxListed": true,
-      "coop": ""
+      "coop": "",
+      "xboxListed": true
     },
     {
       "id": "list:99",
