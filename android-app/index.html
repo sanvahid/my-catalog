@@ -89,13 +89,13 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <body>
 <div id="loadingOverlay" role="status" aria-live="polite"><div class="loader-ring"></div><span id="loadingText">در حال بارگذاری کاتالوگ…</span></div>
 <button id="scrollTopBtn" type="button" title="رفتن به بالای صفحه" aria-label="رفتن به بالای صفحه">↑</button>
-<header><div class="brandhead"><h1>🎮 کاتالوگ بازی‌های فروشگاه پلات گیم <span class="site-version" title="نسخه فعلی سایت">نسخه 1.0.7</span></h1><p>انتخاب و مشاهده بازی‌های فروشگاه</p><div class="store-contact"><a class="contact-link" id="phoneLink" href="tel:"><span>☎</span><span id="phoneText">ثبت شماره تماس</span></a><a class="contact-link" id="emailLink" href="mailto:"><span>✉</span><span id="emailText">ثبت ایمیل</span></a><div class="contact-address"><span>📍</span><span id="addressText">آدرس فروشگاه ثبت نشده</span></div><button type="button" class="contact-edit admin-only" id="editStoreInfo">✎ ویرایش اطلاعات</button><button type="button" class="secondary" id="githubLoginBtn">ورود مدیریت با GitHub</button><button type="button" class="secondary admin-only" id="githubLogoutBtn">خروج مدیریت</button><span class="admin-only" id="adminStatus">حالت مدیریت فعال است</span></div></div></header>
+<header><div class="brandhead"><h1>🎮 کاتالوگ بازی‌های فروشگاه پلات گیم <span class="site-version" title="نسخه فعلی سایت">نسخه 1.0.8</span></h1><p>انتخاب و مشاهده بازی‌های فروشگاه</p><div class="store-contact"><a class="contact-link" id="phoneLink" href="tel:"><span>☎</span><span id="phoneText">ثبت شماره تماس</span></a><a class="contact-link" id="emailLink" href="mailto:"><span>✉</span><span id="emailText">ثبت ایمیل</span></a><div class="contact-address"><span>📍</span><span id="addressText">آدرس فروشگاه ثبت نشده</span></div><button type="button" class="contact-edit admin-only" id="editStoreInfo">✎ ویرایش اطلاعات</button><button type="button" class="secondary" id="githubLoginBtn">ورود مدیریت با GitHub</button><button type="button" class="secondary admin-only" id="githubLogoutBtn">خروج مدیریت</button><span class="admin-only" id="adminStatus">حالت مدیریت فعال است</span></div></div></header>
 <main>
 <section class="toolbar">
 <div class="search-wrap"><input id="search" placeholder="جست‌وجوی نام بازی، ژانر یا هشتگ…" autocomplete="off"><button type="button" id="clearSearch" aria-label="پاک‌کردن جست‌وجو" title="پاک‌کردن جست‌وجو">×</button></div>
 <button class="admin-only" id="addBtn">＋ افزودن بازی</button>
 <button class="secondary admin-only" id="loadAllBtn">🖼 دریافت عکس کاورها (PS4 و PS5)</button>
-<button type="button" class="android-download" id="installAppBtn">⬇ نصب برنامه روی گوشی</button>\n<button type="button" class="secondary customer-only" id="enableGameNotificationsBtn">🔔 فعال‌سازی اعلان بازی‌های جدید</button><span id="notificationStatus" class="note customer-only" aria-live="polite"></span><div class="quick-actions"><button type="button" class="secondary admin-only" id="backupBtn">⬇ پشتیبان‌گرفتن</button><button type="button" class="secondary admin-only" id="importBtn">♻ بازیابی اطلاعات</button><button type="button" class="secondary report-btn admin-only" id="reportsBtn">✉ گزارش کاربران</button><input id="importFile" type="file" accept="application/json" hidden></div>
+<button type="button" class="android-download" id="installAppBtn">⬇ نصب برنامه روی گوشی</button>\n<div class="quick-actions"><button type="button" class="secondary admin-only" id="backupBtn">⬇ پشتیبان‌گرفتن</button><button type="button" class="secondary admin-only" id="importBtn">♻ بازیابی اطلاعات</button><button type="button" class="secondary report-btn admin-only" id="reportsBtn">✉ گزارش کاربران</button><input id="importFile" type="file" accept="application/json" hidden></div>
 </section>
 <div class="filters">
 <select id="sort"><option value="new">جدیدترین اضافه‌شده</option><option value="az">نام انگلیسی: A تا Z</option><option value="za">نام انگلیسی: Z تا A</option><option value="sizeAsc">حجم: کم به زیاد</option><option value="sizeDesc">حجم: زیاد به کم</option></select>
@@ -737,17 +737,75 @@ if ('serviceWorker' in navigator) {
 <script>
 let platGameInstallPrompt=null;
 function platGameIsInstalled(){return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone===true;}
-function updatePlatGameInstallButton(){const b=document.getElementById('installAppBtn');if(!b)return;if(platGameIsInstalled()){b.hidden=true;return;}b.hidden=false;if(!platGameInstallPrompt)b.textContent='⬇ نصب برنامه روی گوشی';}
-window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();platGameInstallPrompt=event;const b=document.getElementById('installAppBtn');if(b){b.hidden=platGameIsInstalled();b.textContent='⬇ نصب مستقیم برنامه روی گوشی';}});
-window.addEventListener('appinstalled',()=>{platGameInstallPrompt=null;const b=document.getElementById('installAppBtn');if(b)b.hidden=true;});
+function updatePlatGameInstallButton(){
+ const b=document.getElementById('installAppBtn'); if(!b)return;
+ if(platGameIsInstalled()){b.hidden=true;return;}
+ b.hidden=false;
+ if(!platGameInstallPrompt)b.textContent='⬇ نصب برنامه روی گوشی';
+}
+window.addEventListener('beforeinstallprompt',event=>{
+ event.preventDefault(); platGameInstallPrompt=event;
+ const b=document.getElementById('installAppBtn');
+ if(b&&!platGameIsInstalled()){b.hidden=false;b.textContent='⬇ نصب مستقیم برنامه روی گوشی';}
+});
+window.addEventListener('appinstalled',()=>{
+ platGameInstallPrompt=null;
+ localStorage.setItem('platgame_pwa_installed','1');
+ const b=document.getElementById('installAppBtn'); if(b){b.hidden=true;}
+});
 document.addEventListener('DOMContentLoaded',()=>{
- const b=document.getElementById('installAppBtn');updatePlatGameInstallButton();
- if(b)b.addEventListener('click',async()=>{if(platGameIsInstalled()){b.hidden=true;return;}if(platGameInstallPrompt){const ev=platGameInstallPrompt;platGameInstallPrompt=null;await ev.prompt();await ev.userChoice;updatePlatGameInstallButton();return;}alert('این مرورگر هنوز پنجره نصب مستقیم را ارائه نکرده است. مطمئن شو برنامه از HTTPS باز شده و manifest و Service Worker بارگذاری شده‌اند. در مرورگرهای ناسازگار، نصب مستقیم پشتیبانی نمی‌شود.');});
- const nb=document.getElementById('enableGameNotificationsBtn'),ns=document.getElementById('notificationStatus');
- let knownIds=new Set();try{knownIds=new Set(JSON.parse(localStorage.getItem('platgame_notified_game_ids')||'[]'));}catch{}
- if(nb)nb.addEventListener('click',async()=>{if(!('Notification' in window)){if(ns)ns.textContent='این مرورگر اعلان را پشتیبانی نمی‌کند.';return;}try{const p=await Notification.requestPermission();if(p!=='granted'){if(ns)ns.textContent='اجازه اعلان داده نشد.';return;}if(!knownIds.size){try{const base=await fetch(API_BASE+'/api/catalog',{cache:'no-store'});const baseData=await base.json();if(Array.isArray(baseData.games))knownIds=new Set(baseData.games.map(g=>String(g.id)));}catch{}}localStorage.setItem('platgame_notified_game_ids',JSON.stringify([...knownIds]));if(ns)ns.textContent='اجازه اعلان ثبت شد. هنگام باز بودن برنامه، بازی‌های جدید بررسی می‌شوند.';nb.textContent='✓ اعلان‌ها فعال است';}catch(e){if(ns)ns.textContent='فعال‌سازی اعلان ناموفق بود: '+e.message;}});
- async function checkNewGames(){if(!('Notification'in window)||Notification.permission!=='granted')return;try{const r=await fetch(API_BASE+'/api/catalog',{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.games))return;const ids=new Set(d.games.map(g=>String(g.id)));if(!knownIds.size){knownIds=ids;localStorage.setItem('platgame_notified_game_ids',JSON.stringify([...ids]));return;}const added=d.games.filter(g=>!knownIds.has(String(g.id)));if(added.length&&'serviceWorker'in navigator){const reg=await navigator.serviceWorker.ready;await reg.showNotification('بازی جدید در PlatGame',{body:added.length===1?added[0].name:(added.length+' بازی جدید به کاتالوگ اضافه شد.'),icon:'./icons/icon-192.png',badge:'./icons/icon-192.png',tag:'platgame-new-games'});}knownIds=ids;localStorage.setItem('platgame_notified_game_ids',JSON.stringify([...ids]));}catch(e){console.debug('New game check failed',e);}}
- setInterval(checkNewGames,120000);
+ const b=document.getElementById('installAppBtn'); updatePlatGameInstallButton();
+ if(b)b.addEventListener('click',async()=>{
+  if(platGameIsInstalled()){b.hidden=true;return;}
+  if(platGameInstallPrompt){const ev=platGameInstallPrompt;platGameInstallPrompt=null;await ev.prompt();await ev.userChoice;updatePlatGameInstallButton();return;}
+  alert('برای نصب، از منوی مرورگر گزینه Install app یا Add to Home screen را انتخاب کن. نصب مستقیم در این مرورگر در دسترس نیست.');
+ });
+
+ // Notifications: try on first entry where supported. If the browser requires a user gesture,
+ // retry exactly once on the user's first interaction. Never prompt again after grant/denial.
+ if(!('Notification' in window))return;
+ const promptKey='platgame_notification_prompt_attempted_v108';
+ let knownIds=new Set();
+ try{knownIds=new Set(JSON.parse(localStorage.getItem('platgame_notified_game_ids')||'[]').map(String));}catch{}
+ async function seedKnownGames(){
+  try{const r=await fetch(API_BASE+'/api/catalog',{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(Array.isArray(d.games)){knownIds=new Set(d.games.map(g=>String(g.id)));localStorage.setItem('platgame_notified_game_ids',JSON.stringify([...knownIds]));}}
+  catch(e){console.debug('Notification baseline unavailable',e);}
+ }
+ async function checkNewGames(){
+  if(Notification.permission!=='granted')return;
+  try{
+   const r=await fetch(API_BASE+'/api/catalog',{cache:'no-store'});if(!r.ok)return;
+   const d=await r.json();if(!Array.isArray(d.games))return;
+   const added=d.games.filter(g=>!knownIds.has(String(g.id)));
+   if(!knownIds.size){knownIds=new Set(d.games.map(g=>String(g.id)));localStorage.setItem('platgame_notified_game_ids',JSON.stringify([...knownIds]));return;}
+   if(added.length&&'serviceWorker'in navigator){const reg=await navigator.serviceWorker.ready;await reg.showNotification('بازی جدید در PlatGame',{body:added.length===1?added[0].name:(added.length+' بازی جدید به کاتالوگ اضافه شد.'),icon:'./icons/icon-192.png',badge:'./icons/icon-192.png',tag:'platgame-new-games'});}
+   knownIds=new Set(d.games.map(g=>String(g.id)));localStorage.setItem('platgame_notified_game_ids',JSON.stringify([...knownIds]));
+  }catch(e){console.debug('New game check failed',e);}
+ }
+ let pollingStarted=false;
+ function startPolling(){if(pollingStarted||Notification.permission!=='granted')return;pollingStarted=true;seedKnownGames().then(()=>setInterval(checkNewGames,120000));}
+ if(Notification.permission==='granted'){startPolling();return;}
+ if(Notification.permission==='denied'||localStorage.getItem(promptKey))return;
+ let attempted=false;
+ async function askOnce(){
+  if(attempted||Notification.permission!=='default')return;
+  attempted=true;
+  try{
+   const result=await Notification.requestPermission();
+   localStorage.setItem(promptKey,'1');
+   if(result==='granted')startPolling();
+  }catch(err){
+   // Chromium may reject a prompt without a user gesture. Defer one attempt to first interaction.
+   attempted=false;
+   document.addEventListener('pointerdown',async()=>{
+    if(attempted||Notification.permission!=='default')return;
+    attempted=true;
+    try{const result=await Notification.requestPermission();localStorage.setItem(promptKey,'1');if(result==='granted')startPolling();}
+    catch(e){localStorage.setItem(promptKey,'1');console.debug('Notification permission unavailable',e);}
+   },{once:true,capture:true});
+  }
+ }
+ askOnce();
 });
 </script>
 </body></html>
