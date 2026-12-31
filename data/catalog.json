@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T10:59:43.250Z",
+  "updatedAt": "2026-12-31T11:44:11.802Z",
   "games": [
-    {
-      "id": "56712416-a720-4087-9f98-53dc39c91c8f",
-      "name": "aa",
-      "platform": "PS5",
-      "genre": "",
-      "volumeGB": null,
-      "players": 1,
-      "tags": [],
-      "description": "",
-      "warningNote": "",
-      "infoNote": "",
-      "importantNote": "",
-      "importantNoteType": "",
-      "cover": null,
-      "created": 1800000000001
-    },
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
       "name": "cod vanguard",
