@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T23:06:56.299Z",
+  "updatedAt": "2026-12-31T23:07:42.168Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -17,22 +17,6 @@
       "created": 1798379461495,
       "players": 1,
       "coop": ""
-    },
-    {
-      "id": "9609a990-0841-4c43-b2c8-5b0d4fe52a0b",
-      "name": "vahid",
-      "platform": "PS5",
-      "genre": "",
-      "volumeGB": null,
-      "players": 1,
-      "tags": [],
-      "description": "",
-      "warningNote": "",
-      "infoNote": "",
-      "importantNote": "",
-      "importantNoteType": "",
-      "cover": null,
-      "created": 1800000000001
     },
     {
       "id": "d1444493-35f9-45c6-b679-28be4cf871b6",
