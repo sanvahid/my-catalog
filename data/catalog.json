@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:44:57.707Z",
+  "updatedAt": "2026-12-31T11:45:50.917Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1355,7 +1355,7 @@
       "infoNote": "",
       "importantNote": "",
       "importantNoteType": "",
-      "cover": null,
+      "cover": "./images/resident-evil-6-1798717549097.webp",
       "created": 1799999999849
     },
     {
