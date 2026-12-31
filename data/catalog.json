@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:53:12.442Z",
+  "updatedAt": "2026-12-31T10:02:19.097Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -2009,6 +2009,8 @@
       "name": "Assassin's Creed Mirage",
       "platform": "PS4 / PS5 / Xbox",
       "genre": "اکشن، ماجراجویی",
+      "volumeGB": 65.5,
+      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2019,19 +2021,12 @@
         "#PS5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
-      "cover": "./images/ps4/assassin-s-creed-mirage.webp",
-      "created": 1799999999983,
-      "source": "user-list",
-      "coverLookup": "Assassin’s Creed Mirage",
-      "year": "",
-      "players": 1,
-      "coop": "",
-      "volumeGB": 65.5,
-      "xboxListed": true,
-      "warningNote": "sssssssssssss",
-      "infoNote": "zirnvis",
+      "warningNote": "",
+      "infoNote": "",
       "importantNote": "",
-      "importantNoteType": ""
+      "importantNoteType": "",
+      "cover": "./images/ps4/assassin-s-creed-mirage.webp",
+      "created": 1799999999983
     },
     {
       "id": "list:180",
@@ -6036,7 +6031,7 @@
       "id": "ps5:resident_evil_7",
       "name": "Resident Evil 7",
       "platform": "PS5",
-      "genre": "ترسناک، بقا",
+      "genre": "ترس و بقا",
       "volumeGB": 31.4,
       "players": 1,
       "tags": [
@@ -6051,7 +6046,10 @@
       "importantNote": "",
       "importantNoteType": "",
       "cover": "./images/resident-evil-7-1798710791020.webp",
-      "created": 1798502282534
+      "created": 1798502282534,
+      "coop": "",
+      "coverLookup": "Resident Evil 7",
+      "source": "ps5-list"
     },
     {
       "id": "ps5:returnal",
