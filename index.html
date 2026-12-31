@@ -10,7 +10,7 @@ window.__pgStandalone=(window.matchMedia&&matchMedia('(display-mode: standalone)
 if(window.__pgStandalone)document.documentElement.classList.add('pg-standalone');
 window.__pgPrompt=null;
 window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__pgPrompt=e;});
-window.addEventListener('appinstalled',function(){window.__pgPrompt=null;try{localStorage.setItem('platgame_pwa_installed','1')}catch(_){}var b=document.getElementById('androidDownloadBtn');if(b)b.style.display='none';});
+window.addEventListener('appinstalled',function(){window.__pgPrompt=null;});
 </script>
 <link rel="apple-touch-icon" href="./icons/icon-192.png">
 <title>کاتالوگ بازی‌ها | نسخه 1.0.10</title>
@@ -740,13 +740,12 @@ if ('serviceWorker' in navigator) {
 (function(){
  var b=document.getElementById('androidDownloadBtn');
  if(b){
-  var installed=false;try{installed=localStorage.getItem('platgame_pwa_installed')==='1';}catch(_){}
-  if(window.__pgStandalone||installed)b.style.display='none';
+  if(window.__pgStandalone)b.style.display='none';
   b.addEventListener('click',async function(e){
    e.preventDefault();
    var p=window.__pgPrompt;
-   if(p){window.__pgPrompt=null;p.prompt();try{var r=await p.userChoice;if(r&&r.outcome==='accepted')b.style.display='none';}catch(_){}return;}
-   alert('برای نصب: در Chrome اندروید منوی ⋮ را باز کن و گزینه «Install app» یا «Add to Home screen» را بزن.');
+   if(p){window.__pgPrompt=null;p.prompt();try{var r=await p.userChoice;}catch(_){}return;}
+   alert('اگر برنامه را قبلاً نصب کرده‌ای، آن را از صفحه اصلی گوشی باز کن. در غیر این صورت در Chrome اندروید منوی ⋮ را باز کن و گزینه «Install app» یا «Add to Home screen» را بزن.');
   });
  }
  // New-game notifications: only inside the installed app, never for the admin.
