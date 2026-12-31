@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:50:52.899Z",
+  "updatedAt": "2026-12-31T09:53:12.442Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1340,6 +1340,8 @@
       "name": "Resident Evil 6",
       "platform": "PS4 / Xbox",
       "genre": "ترس و بقا",
+      "volumeGB": null,
+      "players": "",
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -1349,19 +1351,17 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
-      "cover": "./images/ps4/resident-evil-6.webp",
-      "created": 1799999999849,
-      "source": "user-list",
-      "coverLookup": "Resident Evil 6",
-      "year": "",
-      "players": "",
-      "coop": "",
-      "xboxListed": true,
-      "volumeGB": null,
       "warningNote": "",
       "infoNote": "",
       "importantNote": "",
-      "importantNoteType": ""
+      "importantNoteType": "",
+      "cover": "./images/ps4/resident-evil-6.webp",
+      "created": 1799999999849,
+      "coop": "",
+      "source": "user-list",
+      "coverLookup": "Resident Evil 6",
+      "year": "",
+      "xboxListed": true
     },
     {
       "id": "list:153",
@@ -2497,7 +2497,8 @@
         "#پلتفرمر",
         "#PS4",
         "#PlayStation",
-        "#Xbox"
+        "#Xbox",
+        "#XboxGame"
       ],
       "description": "ماجرایی دونفره و داستان‌محور؛ دو بازیکن باید با همکاری و هماهنگی مسیر فرار و ادامه داستان را پیش ببرند.",
       "warningNote": "",
@@ -2505,7 +2506,10 @@
       "importantNote": "",
       "importantNoteType": "",
       "cover": "./images/a-way-out-1798499309924.jpg",
-      "created": 1799999999999
+      "created": 1799999999999,
+      "coop": "local2",
+      "coverLookup": "A Way Out",
+      "xboxListed": true
     },
     {
       "id": "list:20",
@@ -6032,8 +6036,9 @@
       "id": "ps5:resident_evil_7",
       "name": "Resident Evil 7",
       "platform": "PS5",
-      "genre": "ترس و بقا",
+      "genre": "ترسناک، بقا",
       "volumeGB": 31.4,
+      "players": 1,
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -6041,12 +6046,12 @@
         "#PlayStation5"
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
-      "cover": null,
-      "coverLookup": "Resident Evil 7",
-      "created": 1798502282534,
-      "source": "ps5-list",
-      "players": 1,
-      "coop": ""
+      "warningNote": "",
+      "infoNote": "",
+      "importantNote": "",
+      "importantNoteType": "",
+      "cover": "./images/resident-evil-7-1798710791020.webp",
+      "created": 1798502282534
     },
     {
       "id": "ps5:returnal",
