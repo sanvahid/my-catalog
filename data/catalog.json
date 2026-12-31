@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:45:50.917Z",
+  "updatedAt": "2026-12-31T23:06:56.299Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -17,6 +17,22 @@
       "created": 1798379461495,
       "players": 1,
       "coop": ""
+    },
+    {
+      "id": "9609a990-0841-4c43-b2c8-5b0d4fe52a0b",
+      "name": "vahid",
+      "platform": "PS5",
+      "genre": "",
+      "volumeGB": null,
+      "players": 1,
+      "tags": [],
+      "description": "",
+      "warningNote": "",
+      "infoNote": "",
+      "importantNote": "",
+      "importantNoteType": "",
+      "cover": null,
+      "created": 1800000000001
     },
     {
       "id": "d1444493-35f9-45c6-b679-28be4cf871b6",
@@ -1356,7 +1372,12 @@
       "importantNote": "",
       "importantNoteType": "",
       "cover": "./images/resident-evil-6-1798717549097.webp",
-      "created": 1799999999849
+      "created": 1799999999849,
+      "coop": "",
+      "source": "user-list",
+      "coverLookup": "Resident Evil 6",
+      "year": "",
+      "xboxListed": true
     },
     {
       "id": "list:153",
@@ -4611,6 +4632,8 @@
       "name": "It Takes Two",
       "platform": "PS4 / PS5",
       "genre": "خانوادگی و پلتفرمر",
+      "volumeGB": 42.3,
+      "players": "",
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -4619,14 +4642,16 @@
         "#PS5"
       ],
       "description": "ماجراجویی دونفره خلاقانه با معماها و مراحل متنوع؛ تجربه بازی بر همکاری دو نفره تکیه دارد.",
+      "warningNote": "",
+      "infoNote": "زیرنویس فارسی",
+      "importantNote": "",
+      "importantNoteType": "",
       "cover": "./images/ps4/it-takes-two.webp",
       "created": 1799999999902,
-      "source": "user-list",
-      "coverLookup": "It Takes Two",
-      "year": "",
-      "players": "",
       "coop": "local2",
-      "volumeGB": 42.3
+      "coverLookup": "It Takes Two",
+      "source": "user-list",
+      "year": ""
     },
     {
       "id": "ps5:007_firstlight",
