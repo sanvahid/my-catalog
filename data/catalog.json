@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T10:02:19.097Z",
+  "updatedAt": "2026-12-31T10:59:43.250Z",
   "games": [
+    {
+      "id": "56712416-a720-4087-9f98-53dc39c91c8f",
+      "name": "aa",
+      "platform": "PS5",
+      "genre": "",
+      "volumeGB": null,
+      "players": 1,
+      "tags": [],
+      "description": "",
+      "warningNote": "",
+      "infoNote": "",
+      "importantNote": "",
+      "importantNoteType": "",
+      "cover": null,
+      "created": 1800000000001
+    },
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
       "name": "cod vanguard",
@@ -1340,8 +1356,6 @@
       "name": "Resident Evil 6",
       "platform": "PS4 / Xbox",
       "genre": "ترس و بقا",
-      "volumeGB": null,
-      "players": "",
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -1351,16 +1365,18 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
+      "cover": "./images/ps4/resident-evil-6.webp",
+      "created": 1799999999849,
+      "source": "user-list",
+      "coverLookup": "Resident Evil 6",
+      "year": "",
+      "players": "",
+      "coop": "",
+      "volumeGB": null,
       "warningNote": "",
       "infoNote": "",
       "importantNote": "",
       "importantNoteType": "",
-      "cover": "./images/ps4/resident-evil-6.webp",
-      "created": 1799999999849,
-      "coop": "",
-      "source": "user-list",
-      "coverLookup": "Resident Evil 6",
-      "year": "",
       "xboxListed": true
     },
     {
@@ -2009,8 +2025,6 @@
       "name": "Assassin's Creed Mirage",
       "platform": "PS4 / PS5 / Xbox",
       "genre": "اکشن، ماجراجویی",
-      "volumeGB": 65.5,
-      "players": 1,
       "tags": [
         "#جهان_باز",
         "#ماجراجویی",
@@ -2021,12 +2035,19 @@
         "#PS5"
       ],
       "description": "ترکیبی از اکشن و اکتشاف با مأموریت‌های متنوع، پیشروی داستانی و محیط‌های قابل گشت‌وگذار.",
+      "cover": "./images/ps4/assassin-s-creed-mirage.webp",
+      "created": 1799999999983,
+      "source": "user-list",
+      "coverLookup": "Assassin's Creed Mirage",
+      "year": "",
+      "players": 1,
+      "coop": "",
+      "volumeGB": 65.5,
       "warningNote": "",
       "infoNote": "",
       "importantNote": "",
       "importantNoteType": "",
-      "cover": "./images/ps4/assassin-s-creed-mirage.webp",
-      "created": 1799999999983
+      "xboxListed": true
     },
     {
       "id": "list:180",
@@ -2485,8 +2506,6 @@
       "name": "A Way Out",
       "platform": "PS4 / Xbox",
       "genre": "پلتفرمر، خانوادگی و مهمانی",
-      "volumeGB": null,
-      "players": 1,
       "tags": [
         "#خانوادگی",
         "#پلتفرمر",
@@ -2496,14 +2515,18 @@
         "#XboxGame"
       ],
       "description": "ماجرایی دونفره و داستان‌محور؛ دو بازیکن باید با همکاری و هماهنگی مسیر فرار و ادامه داستان را پیش ببرند.",
+      "cover": "./images/a-way-out-1798499309924.jpg",
+      "created": 1799999999999,
+      "source": "user-list",
+      "coverLookup": "A Way Out",
+      "year": "",
+      "players": 1,
+      "coop": "local2",
+      "volumeGB": null,
       "warningNote": "",
       "infoNote": "",
       "importantNote": "",
       "importantNoteType": "",
-      "cover": "./images/a-way-out-1798499309924.jpg",
-      "created": 1799999999999,
-      "coop": "local2",
-      "coverLookup": "A Way Out",
       "xboxListed": true
     },
     {
