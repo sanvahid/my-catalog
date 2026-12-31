@@ -1,4 +1,5 @@
-const CACHE_NAME = 'platgame-v1.0.9-cache';
+const CACHE_NAME = 'platgame-v1.0.10-cache';
+const IMG_CACHE = 'platgame-img-v1';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
@@ -17,7 +18,22 @@ self.addEventListener('fetch', event => {
     return;
   }
   const url = new URL(request.url);
+  if (/\.(?:webp|png|jpe?g|svg|ico)$/i.test(url.pathname) && url.pathname.includes('/images/')) {
+    event.respondWith(caches.open(IMG_CACHE).then(cache => cache.match(request).then(cached => {
+      const net = fetch(request).then(res => { if (res.ok) cache.put(request, res.clone()); return res; }).catch(() => cached);
+      return cached || net;
+    })));
+    return;
+  }
   if (url.pathname.endsWith('/manifest.webmanifest') || /\/icons\/icon-(192|512)\.png$/.test(url.pathname)) {
     event.respondWith(caches.match(request).then(cached => cached || fetch(request)));
   }
+});
+
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => {
+    for (const c of list) { if ('focus' in c) return c.focus(); }
+    return self.clients.openWindow('./');
+  }));
 });
