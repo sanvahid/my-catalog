@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:44:11.802Z",
+  "updatedAt": "2026-12-31T11:44:57.707Z",
   "games": [
     {
       "id": "62bacc65-dfe2-48c3-8699-a30f7ce40b9f",
@@ -1339,7 +1339,9 @@
       "id": "list:152",
       "name": "Resident Evil 6",
       "platform": "PS4 / Xbox",
-      "genre": "ترس و بقا",
+      "genre": "ترسناک، بقا",
+      "volumeGB": null,
+      "players": 1,
       "tags": [
         "#ترسناک",
         "#بقا",
@@ -1349,19 +1351,12 @@
         "#XboxGame"
       ],
       "description": "تجربه‌ای داستانی با فضای دلهره‌آور؛ اکتشاف محیط، حل معما و مدیریت منابع بخش مهمی از بازی است.",
-      "cover": "./images/ps4/resident-evil-6.webp",
-      "created": 1799999999849,
-      "source": "user-list",
-      "coverLookup": "Resident Evil 6",
-      "year": "",
-      "players": "",
-      "coop": "",
-      "volumeGB": null,
       "warningNote": "",
       "infoNote": "",
       "importantNote": "",
       "importantNoteType": "",
-      "xboxListed": true
+      "cover": null,
+      "created": 1799999999849
     },
     {
       "id": "list:153",
