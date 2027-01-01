@@ -13,7 +13,7 @@ window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();win
 window.addEventListener('appinstalled',function(){window.__pgPrompt=null;});
 </script>
 <link rel="apple-touch-icon" href="./icons/icon-192.png">
-<title>کاتالوگ بازی‌ها | نسخه 1.0.13</title>
+<title>کاتالوگ بازی‌ها | نسخه 1.0.14</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1020;--panel:#151d30;--panel2:#1d2940;--line:#2b3852;--txt:#f4f6fb;--muted:#a8b3c7;--accent:#69a7ff;--danger:#ff6b78}
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#0b1020,#111a2d);color:var(--txt);font-family:Tahoma,Arial,sans-serif}
@@ -60,6 +60,17 @@ button.danger{background:#542633;color:#ffdce0;border:1px solid #85404c}
 .placeholder{aspect-ratio:3/4;display:grid;place-items:center;background:#202b40;color:#8291aa;font-size:42px}
 .info{padding:10px}.name{font-weight:bold;font-size:14px;line-height:1.6;overflow-wrap:anywhere}.meta{color:var(--muted);font-size:11px;margin-top:5px;line-height:1.7}
 .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px}.tag{cursor:pointer;font-size:10px;background:#243957;color:#c9e0ff;border-radius:20px;padding:4px 7px}
+.description-preview{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;overflow-wrap:anywhere;white-space:normal}
+.description-more{display:inline-flex;align-items:center;gap:6px;margin-top:5px;padding:4px 9px;border:1px solid #456b9d;border-radius:20px;background:rgba(48,103,166,.14);color:#8fc5ff;font-size:10px;cursor:pointer}
+.description-more:active{transform:scale(.97)}
+.description-dialog{width:min(620px,calc(100% - 28px));max-height:min(82vh,760px);overflow:hidden;border:1px solid rgba(120,165,220,.38);border-radius:20px;background:linear-gradient(160deg,var(--panel),var(--panel2));box-shadow:0 24px 80px #0008}
+.description-dialog[open]{animation:descriptionPop .2s ease-out}
+@keyframes descriptionPop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.description-head{position:sticky;top:0;background:var(--panel);gap:12px}
+.description-head strong{font-size:14px;line-height:1.7}
+.description-dialog-body{padding:18px 20px;max-height:calc(82vh - 125px);overflow-y:auto}
+.description-full-text{font-size:13px;line-height:2.15;color:var(--txt);white-space:pre-wrap;overflow-wrap:anywhere;text-align:right}
+.description-dialog-foot{padding:0 18px 16px;display:flex;justify-content:flex-end}
 .actions{display:flex;gap:6px;margin-top:9px}.actions button{font-size:11px;padding:7px 9px;flex:1}
 /* Grid view: keep all card actions inside one neat vertical panel. */
 .grid .actions{display:flex;flex-direction:column;align-items:stretch;gap:7px;margin-top:11px;padding:9px;border:1px solid var(--line);border-radius:11px;background:var(--panel2);width:100%;min-width:0;overflow:hidden}
@@ -97,7 +108,7 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <body>
 <div id="loadingOverlay" role="status" aria-live="polite"><div class="loader-ring"></div><span id="loadingText">در حال بارگذاری کاتالوگ…</span></div>
 <button id="scrollTopBtn" type="button" title="رفتن به بالای صفحه" aria-label="رفتن به بالای صفحه">↑</button>
-<header><div class="brandhead"><h1>🎮 کاتالوگ بازی‌های فروشگاه پلات گیم <span class="site-version" title="نسخه فعلی سایت">نسخه 1.0.13</span></h1><p>انتخاب و مشاهده بازی‌های فروشگاه</p><div class="store-contact"><a class="contact-link" id="phoneLink" href="tel:"><span>☎</span><span id="phoneText">ثبت شماره تماس</span></a><a class="contact-link" id="emailLink" href="mailto:"><span>✉</span><span id="emailText">ثبت ایمیل</span></a><div class="contact-address"><span>📍</span><span id="addressText">آدرس فروشگاه ثبت نشده</span></div><button type="button" class="contact-edit admin-only" id="editStoreInfo">✎ ویرایش اطلاعات</button><button type="button" class="secondary" id="githubLoginBtn">ورود مدیریت با GitHub</button><button type="button" class="secondary admin-only" id="githubLogoutBtn">خروج مدیریت</button><span class="admin-only" id="adminStatus">حالت مدیریت فعال است</span></div></div></header>
+<header><div class="brandhead"><h1>🎮 کاتالوگ بازی‌های فروشگاه پلات گیم <span class="site-version" title="نسخه فعلی سایت">نسخه 1.0.14</span></h1><p>انتخاب و مشاهده بازی‌های فروشگاه</p><div class="store-contact"><a class="contact-link" id="phoneLink" href="tel:"><span>☎</span><span id="phoneText">ثبت شماره تماس</span></a><a class="contact-link" id="emailLink" href="mailto:"><span>✉</span><span id="emailText">ثبت ایمیل</span></a><div class="contact-address"><span>📍</span><span id="addressText">آدرس فروشگاه ثبت نشده</span></div><button type="button" class="contact-edit admin-only" id="editStoreInfo">✎ ویرایش اطلاعات</button><button type="button" class="secondary" id="githubLoginBtn">ورود مدیریت با GitHub</button><button type="button" class="secondary admin-only" id="githubLogoutBtn">خروج مدیریت</button><span class="admin-only" id="adminStatus">حالت مدیریت فعال است</span></div></div></header>
 <main>
 <section class="toolbar">
 <div class="search-wrap"><input id="search" placeholder="جست‌وجوی نام بازی، ژانر یا هشتگ…" autocomplete="off"><button type="button" id="clearSearch" aria-label="پاک‌کردن جست‌وجو" title="پاک‌کردن جست‌وجو">×</button></div>
@@ -175,6 +186,11 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <dialog id="reportDialog"><form id="reportForm"><div class="modalhead"><strong>گزارش مشکل این بازی</strong><button type="button" class="secondary" id="closeReport">✕</button></div><div class="modalbody"><p id="reportGameLabel" class="note"></p><label>بازی موردنظر<select id="reportGameSelect" required></select></label><fieldset class="platform-picker"><legend>موارد مشکل‌دار را انتخاب کن</legend><label class="platform-choice"><input type="checkbox" name="reportCategory" value="عکس اشتباه یا نامناسب"> عکس اشتباه یا نامناسب</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="کیفیت عکس پایین است"> کیفیت عکس پایین است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="حجم بازی اشتباه است"> حجم بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="نام بازی اشتباه است"> نام بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="پلتفرم بازی اشتباه است"> پلتفرم بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="ژانر بازی اشتباه است"> ژانر بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="اطلاعات ناقص است"> اطلاعات ناقص است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="سایر موارد"> سایر موارد</label></fieldset><label>توضیحات تکمیلی (اختیاری)<textarea id="reportDescription" rows="3" maxlength="1200" placeholder="اگر لازم است توضیح بده…"></textarea></label><div id="reportStatus" class="note"></div></div><div class="modalfoot"><button type="button" class="secondary" id="cancelReport">انصراف</button><button type="submit">ارسال گزارش</button></div></form></dialog>
 <dialog id="reportsDialog"><div class="modalhead"><strong>گزارشات</strong><button type="button" class="secondary" id="closeReports">✕</button></div><div class="rep-tabs"><button type="button" class="secondary active" id="repTabProblems">مشکلات کاربران</button><button type="button" class="secondary" id="repTabPush">اعلان‌ها</button></div><div class="modalbody" id="reportsList">در حال دریافت گزارش‌ها…</div><div class="modalbody" id="pushReport" hidden></div></dialog>
 <dialog id="viewer"><button class="closeview" id="closeViewer">✕ بستن</button><img id="viewerImg" alt="کاور بازی"><div id="viewerName" style="padding:8px"></div></dialog>
+<dialog id="descriptionDialog" class="description-dialog" aria-labelledby="descriptionTitle">
+ <div class="modalhead description-head"><strong id="descriptionTitle">توضیحات بازی</strong><button type="button" class="secondary" id="closeDescription" aria-label="بستن توضیحات">✕</button></div>
+ <div class="description-dialog-body"><div id="descriptionText" class="description-full-text"></div></div>
+ <div class="description-dialog-foot"><button type="button" id="doneDescription">متوجه شدم</button></div>
+</dialog>
 
 <script>
 const DB='game-catalog-db', STORE='games'; let db, coverData=null, currentView='grid';
@@ -233,18 +249,15 @@ async function loadRemoteCatalog(opts){
   const data=await apiCall('/api/catalog',{method:'GET'});
   if(!Array.isArray(data.games))return false;
    const stamp=String(data.updatedAt||'')+'|'+data.games.length;
-   if(opts.onlyIfChanged&&localStorage.getItem('platgame_catalog_stamp')===stamp){setSyncBanner(false);return 'same';}
-  // Keep locally-added entries as well as the remote catalog. Remote values win
-  // on matching IDs, while missing local entries (including PS5-only titles) survive.
-  const localGames=await allGames();
-  const merged=new Map(localGames.map(g=>[String(g.id),g]));
-  for(const remote of data.games){
-   const key=String(remote.id),local=merged.get(key)||{};
-   merged.set(key,{...local,...remote,cover:remote.cover||local.cover||null,
-    genre:remote.genre||local.genre||'',description:remote.description||local.description||'',
-    tags:(Array.isArray(remote.tags)&&remote.tags.length)?remote.tags:(local.tags||[])});
-  }
-  await replaceAllGames([...merged.values()]);
+   // One-time migration: older app versions merged local games into the remote
+  // catalog, which caused remotely deleted games to reappear on Android.
+  // From v1.0.14 onward the server catalog is authoritative for every device.
+  const authoritativeSyncKey='platgame_catalog_authoritative_v114';
+  if(opts.onlyIfChanged&&localStorage.getItem('platgame_catalog_stamp')===stamp&&localStorage.getItem(authoritativeSyncKey)==='1'){setSyncBanner(false);return 'same';}
+  // Replace the local database with the exact server snapshot. This removes
+  // games deleted by the admin while keeping the last snapshot for offline use.
+  await replaceAllGames(data.games);
+  try{localStorage.setItem(authoritativeSyncKey,'1');}catch(_){}
   const c=data.contact||{};
   localStorage.setItem('platgame_phone',c.phone||'');
   localStorage.setItem('platgame_address',c.address||'');
@@ -396,6 +409,9 @@ function persianDescription(name,genre){
  return desc[genre]||'یک بازی سرگرم‌کننده با مراحل و چالش‌های متنوع برای علاقه‌مندان بازی‌های ویدیویی.'
 }
 async function seedCatalog(){
+ // Once a device has received an authoritative server snapshot, never restore
+ // built-in seed titles on later launches; deleted games must stay deleted offline too.
+ if(localStorage.getItem('platgame_catalog_authoritative_v114')==='1')return;
  const current=await allGames();
  for(const old of current){if(old.source==='public-catalog') await deleteGame(old.id);}
  const have=new Set(current.filter(g=>g.source!=='public-catalog').map(g=>g.id));
@@ -495,11 +511,12 @@ async function render(){
  root.innerHTML=games.length?games.map(g=>`<article class="card">
  ${g.cover?`<img class="cover" src="${g.cover}" alt="${esc(g.name)}" loading="lazy" decoding="async" data-view="${g.id}">`:`<div class="placeholder">🎮</div>`}
  <div class="info"><div class="name">${esc(g.name)}</div><div class="meta">${esc(g.platform)}${g.genre?' · '+esc(canonicalGenres(g.genre).join('، ')):''}${g.year?' · '+esc(g.year):''}${' · '+(Number(g.players)===2?'دو نفره آفلاین':'یک نفره')}${Number(g.volumeGB)>0?' · حجم '+esc(g.volumeGB)+' گیگابایت':''}</div>
- ${g.description?`<div class="meta">${esc(g.description)}</div>`:''}
+ ${g.description?`<div class="meta description-preview">${esc(g.description)}</div>${String(g.description).trim().length>145?`<button type="button" class="description-more" data-description="${esc(g.id)}">ادامه توضیحات <span aria-hidden="true">←</span></button>`:''}`:''}
  ${(g.warningNote|| (g.importantNote&&g.importantNoteType!=='info'))?`<div class="important-note warning">⚠ ${esc(g.warningNote||g.importantNote)}</div>`:''}${(g.infoNote|| (g.importantNote&&g.importantNoteType==='info'))?`<div class="important-note info">● ${esc(g.infoNote||g.importantNote)}</div>`:''}
  <div class="tags">${(g.tags||[]).map(t=>`<span class="tag" role="button" tabindex="0" data-tag="${esc(t)}">${esc(t)}</span>`).join('')}</div>
  <div class="actions">${isAdmin?`<button class="secondary" data-edit="${g.id}">ویرایش</button><button class="danger" data-del="${g.id}">حذف</button>`:''}${!isAdmin?`<button type="button" class="secondary report-btn" data-report="${g.id}">⚑ گزارش مشکل این بازی</button>`:''}<button class="secondary" data-gameplay="${g.id}">▶ گیم‌پلی بازی</button>${isAdmin&&!g.cover?`<button class="secondary" data-google="${g.id}">جست‌وجوی کاور در گوگل</button>`:''}${g.storeUrl?`<button class="secondary" data-store="${g.id}">فروشگاه</button>`:''}</div></div></article>`).join(''):'<div class="empty">هنوز بازی‌ای اضافه نکرده‌ای.<br>از «افزودن بازی» شروع کن.</div>';
  root.querySelectorAll('[data-view]').forEach(el=>el.onclick=()=>{let g=games.find(x=>x.id===el.dataset.view);$('viewerImg').src=g.cover;$('viewerName').textContent=g.name;$('viewer').showModal()});
+ root.querySelectorAll('[data-description]').forEach(el=>el.onclick=()=>{const g=games.find(x=>String(x.id)===String(el.dataset.description));if(!g)return;$('descriptionTitle').textContent=g.name;$('descriptionText').textContent=g.description||'';$('descriptionDialog').showModal();});
  root.querySelectorAll('[data-edit]').forEach(el=>el.onclick=()=>editGame(games.find(x=>x.id===el.dataset.edit)));
  root.querySelectorAll('[data-del]').forEach(el=>el.onclick=async()=>{let g=games.find(x=>x.id===el.dataset.del);if(confirm(`بازی «${g.name}» حذف شود؟`)){await deleteGame(g.id);await render();try{await persistRemoteCatalog()}catch(err){alert('ذخیره حذف در GitHub انجام نشد: '+err.message)}}});
  root.querySelectorAll('[data-report]').forEach(el=>el.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();const g=games.find(x=>String(x.id)===String(el.dataset.report));if(g)openReport(g);}));
@@ -736,6 +753,10 @@ $('importFile').onchange=async e=>{
  finally{e.target.value='';}
 };
 
+// Full game-description modal: opening it never changes the card layout.
+$('closeDescription').onclick=$('doneDescription').onclick=()=>$('descriptionDialog').close();
+$('descriptionDialog').addEventListener('click',e=>{if(e.target===$('descriptionDialog'))$('descriptionDialog').close();});
+
 async function initializePlatGame(){
  const loading=$('loadingOverlay');if(loading)loading.classList.remove('hidden');
  await openDB();
@@ -748,8 +769,12 @@ async function initializePlatGame(){
  // This prevents a cloud catalog from wiping the PS5 titles during startup.
  await loadRemoteCatalog();
  await render();
- await seedPS5Catalog();
- await seedXboxCatalog();
+ // Embedded legacy lists are only an offline/first-install fallback. Once the
+ // server catalog has loaded, do not re-add entries intentionally deleted online.
+ if(!remoteReady&&localStorage.getItem('platgame_catalog_authoritative_v114')!=='1'){
+  await seedPS5Catalog();
+  await seedXboxCatalog();
+ }
  const current=await allGames(),supported=[];
  for(const game of current){
   const platform=normalizePlatformText(game.platform);
