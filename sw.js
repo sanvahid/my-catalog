@@ -1,4 +1,4 @@
-const CACHE_NAME = 'platgame-v1.0.12-cache';
+const CACHE_NAME = 'platgame-v1.0.13-cache';
 const PUSH_API = 'https://platgame-api.san-vahid1991.workers.dev';
 const IMG_CACHE = 'platgame-img-v1';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];

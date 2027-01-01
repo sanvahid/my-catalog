@@ -13,7 +13,7 @@ window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();win
 window.addEventListener('appinstalled',function(){window.__pgPrompt=null;});
 </script>
 <link rel="apple-touch-icon" href="./icons/icon-192.png">
-<title>کاتالوگ بازی‌ها | نسخه 1.0.12</title>
+<title>کاتالوگ بازی‌ها | نسخه 1.0.13</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1020;--panel:#151d30;--panel2:#1d2940;--line:#2b3852;--txt:#f4f6fb;--muted:#a8b3c7;--accent:#69a7ff;--danger:#ff6b78}
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#0b1020,#111a2d);color:var(--txt);font-family:Tahoma,Arial,sans-serif}
@@ -80,6 +80,7 @@ body.admin-mode .customer-only{display:none!important}
 body:not(.admin-mode) #reportsBtn{display:none!important}
 html.pg-standalone #githubLoginBtn,html.pg-standalone #githubLogoutBtn,html.pg-standalone #androidDownloadBtn{display:none!important}
 .sync-banner{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0;padding:10px 12px;border-radius:12px;background:#3b2a12;border:1px solid #8a5a1a;color:#ffd9a0;font-size:13px;line-height:1.7}.sync-banner[hidden]{display:none}.sync-banner button{background:#ffb454;color:#2a1a00;border:0;border-radius:10px;padding:7px 14px;font-weight:700;cursor:pointer}
+.rep-tabs{display:flex;gap:8px;padding:0 14px 10px}.rep-tabs button{flex:1}.rep-tabs button.active{background:#2f6fed!important;color:#fff!important;border-color:#2f6fed!important}#reportsList[hidden],#pushReport[hidden]{display:none!important}.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}.stat{background:#17263d;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;font-size:12px;color:var(--muted)}.stat b{display:block;font-size:20px;color:#fff;margin-bottom:2px}.push-item{border:1px solid var(--line);border-radius:12px;padding:10px;margin-top:8px;font-size:13px;line-height:1.9}.push-item .st{float:left;font-size:11px;padding:1px 8px;border-radius:20px;background:#243957;color:#c9e0ff}
 .rep-badge{background:#e5484d;color:#fff;border-radius:20px;padding:1px 8px;margin-inline-start:6px;font-size:12px}
 body.admin-mode #reportsBtn{display:inline-flex!important}
 .admin-only{display:none!important}
@@ -96,14 +97,14 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <body>
 <div id="loadingOverlay" role="status" aria-live="polite"><div class="loader-ring"></div><span id="loadingText">در حال بارگذاری کاتالوگ…</span></div>
 <button id="scrollTopBtn" type="button" title="رفتن به بالای صفحه" aria-label="رفتن به بالای صفحه">↑</button>
-<header><div class="brandhead"><h1>🎮 کاتالوگ بازی‌های فروشگاه پلات گیم <span class="site-version" title="نسخه فعلی سایت">نسخه 1.0.12</span></h1><p>انتخاب و مشاهده بازی‌های فروشگاه</p><div class="store-contact"><a class="contact-link" id="phoneLink" href="tel:"><span>☎</span><span id="phoneText">ثبت شماره تماس</span></a><a class="contact-link" id="emailLink" href="mailto:"><span>✉</span><span id="emailText">ثبت ایمیل</span></a><div class="contact-address"><span>📍</span><span id="addressText">آدرس فروشگاه ثبت نشده</span></div><button type="button" class="contact-edit admin-only" id="editStoreInfo">✎ ویرایش اطلاعات</button><button type="button" class="secondary" id="githubLoginBtn">ورود مدیریت با GitHub</button><button type="button" class="secondary admin-only" id="githubLogoutBtn">خروج مدیریت</button><span class="admin-only" id="adminStatus">حالت مدیریت فعال است</span></div></div></header>
+<header><div class="brandhead"><h1>🎮 کاتالوگ بازی‌های فروشگاه پلات گیم <span class="site-version" title="نسخه فعلی سایت">نسخه 1.0.13</span></h1><p>انتخاب و مشاهده بازی‌های فروشگاه</p><div class="store-contact"><a class="contact-link" id="phoneLink" href="tel:"><span>☎</span><span id="phoneText">ثبت شماره تماس</span></a><a class="contact-link" id="emailLink" href="mailto:"><span>✉</span><span id="emailText">ثبت ایمیل</span></a><div class="contact-address"><span>📍</span><span id="addressText">آدرس فروشگاه ثبت نشده</span></div><button type="button" class="contact-edit admin-only" id="editStoreInfo">✎ ویرایش اطلاعات</button><button type="button" class="secondary" id="githubLoginBtn">ورود مدیریت با GitHub</button><button type="button" class="secondary admin-only" id="githubLogoutBtn">خروج مدیریت</button><span class="admin-only" id="adminStatus">حالت مدیریت فعال است</span></div></div></header>
 <main>
 <section class="toolbar">
 <div class="search-wrap"><input id="search" placeholder="جست‌وجوی نام بازی، ژانر یا هشتگ…" autocomplete="off"><button type="button" id="clearSearch" aria-label="پاک‌کردن جست‌وجو" title="پاک‌کردن جست‌وجو">×</button></div>
 <a class="secondary android-download customer-only" id="androidDownloadBtn" href="#" aria-label="نصب برنامه اندروید PlatGame">⬇ نصب برنامه اندروید</a>
 <button class="admin-only" id="addBtn">＋ افزودن بازی</button>
 <button class="secondary admin-only" id="loadAllBtn">🖼 دریافت عکس کاورها (PS4 و PS5)</button>
-<div class="quick-actions"><button type="button" class="secondary admin-only" id="backupBtn">⬇ پشتیبان‌گرفتن</button><button type="button" class="secondary admin-only" id="importBtn">♻ بازیابی اطلاعات</button><button type="button" class="secondary report-btn admin-only" id="reportsBtn">✉ گزارش کاربران</button><input id="importFile" type="file" accept="application/json" hidden></div>
+<div class="quick-actions"><button type="button" class="secondary admin-only" id="backupBtn">⬇ پشتیبان‌گرفتن</button><button type="button" class="secondary admin-only" id="importBtn">♻ بازیابی اطلاعات</button><button type="button" class="secondary report-btn admin-only" id="reportsBtn">📊 گزارشات</button><input id="importFile" type="file" accept="application/json" hidden></div>
 </section>
 <div class="filters">
 <select id="sort"><option value="new">جدیدترین اضافه‌شده</option><option value="az">نام انگلیسی: A تا Z</option><option value="za">نام انگلیسی: Z تا A</option><option value="sizeAsc">حجم: کم به زیاد</option><option value="sizeDesc">حجم: زیاد به کم</option></select>
@@ -114,7 +115,7 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 <label class="size-control" id="sizeControl">اندازه کاور <input id="size" type="range" min="110" max="260" value="155" disabled></label>
 
 </div>
-<div id="syncBanner" class="sync-banner" role="alert" hidden><span>به‌روزرسانی فهرست بازی‌ها با سرور انجام نشد؛ ممکن است بازی‌های جدید هنوز نمایش داده نشوند. اتصال اینترنت را بررسی کن و دوباره تلاش کن.</span><button id="syncRetry" type="button">تلاش دوباره</button></div><div id="loadStatus" class="note">فهرست بازی‌های PS4 و PS5 آماده است.</div><div id="syncStatus" class="note admin-only" aria-live="polite"></div><div id="saveQueueStatus" class="note admin-only" aria-live="polite">صف ذخیره‌سازی آماده است.</div><div id="count"></div><section id="catalog" class="grid"></section>
+<div id="syncBanner" class="sync-banner" role="alert" hidden><span>به‌روزرسانی فهرست بازی‌ها با سرور انجام نشد؛ ممکن است بازی‌های جدید هنوز نمایش داده نشوند. اتصال اینترنت را بررسی کن و دوباره تلاش کن.</span><button id="syncRetry" type="button">تلاش دوباره</button><small id="syncDetail" style="flex-basis:100%;opacity:.7;font-size:11px;direction:ltr;text-align:left"></small></div><div id="loadStatus" class="note">فهرست بازی‌های PS4 و PS5 آماده است.</div><div id="syncStatus" class="note admin-only" aria-live="polite"></div><div id="saveQueueStatus" class="note admin-only" aria-live="polite">صف ذخیره‌سازی آماده است.</div><div id="count"></div><section id="catalog" class="grid"></section>
 <p class="note">برای هر بازی می‌توانی حجم را به گیگابایت وارد کنی و فهرست را بر اساس حجم مرتب کنی. از فیلتر پلتفرم می‌توانی بازی‌های PS4 و PS5 را جداگانه ببینی. فیلتر دونفره فقط بازی‌هایی را نشان می‌دهد که دو نفر می‌توانند آفلاین روی یک دستگاه بازی کنند؛ بازی آنلاین در این فهرست حساب نمی‌شود. حجم بازی‌های قبلی خالی است و هر زمان خواستی با ویرایش بازی واردش کن. بازی‌های PS4 و PS5 فهرست شما اضافه شده‌اند؛ موارد تکراری یکی شده و در صورت وجود چند حجم، حجم بزرگ‌تر ثبت شده است. کاورها ابتدا از فروشگاه رسمی پلی‌استیشن یا ایکس‌باکس و در صورت پیدا نشدن از ویکی‌پدیا دریافت می‌شوند؛ برای دریافت اولیه اینترنت لازم است. دکمه «گیم‌پلی بازی» هم جست‌وجوی گوگل را با نام انگلیسی بازی باز می‌کند.</p>
 </main>
 
@@ -172,7 +173,7 @@ body.admin-mode label.admin-only{display:inline-flex!important}
 </form>
 </dialog>
 <dialog id="reportDialog"><form id="reportForm"><div class="modalhead"><strong>گزارش مشکل این بازی</strong><button type="button" class="secondary" id="closeReport">✕</button></div><div class="modalbody"><p id="reportGameLabel" class="note"></p><label>بازی موردنظر<select id="reportGameSelect" required></select></label><fieldset class="platform-picker"><legend>موارد مشکل‌دار را انتخاب کن</legend><label class="platform-choice"><input type="checkbox" name="reportCategory" value="عکس اشتباه یا نامناسب"> عکس اشتباه یا نامناسب</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="کیفیت عکس پایین است"> کیفیت عکس پایین است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="حجم بازی اشتباه است"> حجم بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="نام بازی اشتباه است"> نام بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="پلتفرم بازی اشتباه است"> پلتفرم بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="ژانر بازی اشتباه است"> ژانر بازی اشتباه است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="اطلاعات ناقص است"> اطلاعات ناقص است</label><label class="platform-choice"><input type="checkbox" name="reportCategory" value="سایر موارد"> سایر موارد</label></fieldset><label>توضیحات تکمیلی (اختیاری)<textarea id="reportDescription" rows="3" maxlength="1200" placeholder="اگر لازم است توضیح بده…"></textarea></label><div id="reportStatus" class="note"></div></div><div class="modalfoot"><button type="button" class="secondary" id="cancelReport">انصراف</button><button type="submit">ارسال گزارش</button></div></form></dialog>
-<dialog id="reportsDialog"><div class="modalhead"><strong>گزارش‌های کاربران</strong><button type="button" class="secondary" id="closeReports">✕</button></div><div class="modalbody" id="reportsList">در حال دریافت گزارش‌ها…</div></dialog>
+<dialog id="reportsDialog"><div class="modalhead"><strong>گزارشات</strong><button type="button" class="secondary" id="closeReports">✕</button></div><div class="rep-tabs"><button type="button" class="secondary active" id="repTabProblems">مشکلات کاربران</button><button type="button" class="secondary" id="repTabPush">اعلان‌ها</button></div><div class="modalbody" id="reportsList">در حال دریافت گزارش‌ها…</div><div class="modalbody" id="pushReport" hidden></div></dialog>
 <dialog id="viewer"><button class="closeview" id="closeViewer">✕ بستن</button><img id="viewerImg" alt="کاور بازی"><div id="viewerName" style="padding:8px"></div></dialog>
 
 <script>
@@ -193,7 +194,7 @@ async function apiCall(route, options={}){
  if(!API_CONFIGURED) throw new Error('آدرس API هنوز تنظیم نشده است.');
  const session=localStorage.getItem('platgame_admin_session')||'';
  const headers={'Content-Type':'application/json',...(session?{Authorization:'Bearer '+session}:{}),...(options.headers||{})};
- let response;try{response=await fetch(API_BASE+route,{...options,credentials:'omit',headers});}catch(netErr){throw new Error('ارتباط با سرور برقرار نشد ('+((netErr&&netErr.message)||'network')+'). اینترنت را بررسی کن و دوباره تلاش کن.');}
+ let response;const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),25000);try{response=await fetch(API_BASE+route,{...options,credentials:'omit',headers,signal:ac.signal});}catch(netErr){throw new Error('ارتباط با سرور برقرار نشد ('+((netErr&&netErr.name==='AbortError')?'timeout':((netErr&&netErr.message)||'network'))+'). اینترنت را بررسی کن و دوباره تلاش کن.');}finally{clearTimeout(tm);}
  const data=await response.json().catch(()=>({}));
  if(!response.ok) throw new Error(data.error||('HTTP '+response.status));
  return data;
@@ -222,14 +223,17 @@ function normalizePlatformText(value){
  if(hasXbox)out.push('Xbox');
  return out.join(' / ');
 }
-function setSyncBanner(show){const b=document.getElementById('syncBanner');if(b)b.hidden=!show;}
+function setSyncBanner(show,detail){const b=document.getElementById('syncBanner');if(b)b.hidden=!show;const d=document.getElementById('syncDetail');if(d)d.textContent=show&&detail?String(detail).slice(0,160):'';}
 let __refreshing=false,__lastRefresh=0;
-async function refreshCatalog(){if(__refreshing)return;__refreshing=true;try{if(await loadRemoteCatalog()){await render();}__lastRefresh=Date.now();}catch(e){console.warn('Refresh failed',e);}finally{__refreshing=false;}}
-async function loadRemoteCatalog(){
+async function refreshCatalog(){if(__refreshing)return;__refreshing=true;try{const r=await loadRemoteCatalog({onlyIfChanged:true});if(r===true){await render();}__lastRefresh=Date.now();}catch(e){console.warn('Refresh failed',e);}finally{__refreshing=false;}}
+async function loadRemoteCatalog(opts){
+ opts=opts||{};
  if(!API_CONFIGURED)return false;
  try{
   const data=await apiCall('/api/catalog',{method:'GET'});
   if(!Array.isArray(data.games))return false;
+   const stamp=String(data.updatedAt||'')+'|'+data.games.length;
+   if(opts.onlyIfChanged&&localStorage.getItem('platgame_catalog_stamp')===stamp){setSyncBanner(false);return 'same';}
   // Keep locally-added entries as well as the remote catalog. Remote values win
   // on matching IDs, while missing local entries (including PS5-only titles) survive.
   const localGames=await allGames();
@@ -245,8 +249,8 @@ async function loadRemoteCatalog(){
   localStorage.setItem('platgame_phone',c.phone||'');
   localStorage.setItem('platgame_address',c.address||'');
   localStorage.setItem('platgame_email',c.email||'');
-  loadStoreInfo();remoteReady=true;setSyncBanner(false);return true;
- }catch(e){if(!String(e.message).includes('404')){console.warn('Remote catalog load:',e.message);setSyncBanner(true);}return false;}
+  loadStoreInfo();remoteReady=true;try{localStorage.setItem('platgame_catalog_stamp',stamp)}catch(_){}setSyncBanner(false);return true;
+ }catch(e){if(!String(e.message).includes('404')){console.warn('Remote catalog load:',e.message);setSyncBanner(true,e&&e.message);}return false;}
 }
 function safeGameSlug(value){
  const s=String(value||'game').normalize('NFKC').toLowerCase().trim().replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-+|-+$/g,'').slice(0,90);
@@ -650,9 +654,23 @@ $('reportGameSelect').onchange=()=>{reportGame=(window.__allGames||[]).find(x=>S
 $('closeReport').onclick=$('cancelReport').onclick=()=>$('reportDialog').close();
 $('reportForm').onsubmit=async e=>{e.preventDefault();if(!reportGame)return;const categories=[...document.querySelectorAll('input[name=reportCategory]:checked')].map(x=>x.value);if(!categories.length){$('reportStatus').textContent='حداقل یک مورد را انتخاب کن.';return;}const btn=$('reportForm').querySelector('button[type=submit]');btn.disabled=true;$('reportStatus').textContent='در حال ارسال…';try{const response=await fetch(API_BASE+'/api/reports',{method:'POST',mode:'cors',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify({gameId:reportGame.id,gameName:reportGame.name,platform:reportGame.platform,categories,description:$('reportDescription').value.trim()})});const data=await response.json().catch(()=>({}));if(!response.ok)throw new Error(data.error||('HTTP '+response.status));$('reportStatus').textContent='گزارش ثبت شد و در پنل مدیریت قابل مشاهده است. کد پیگیری: '+(data.id||'ثبت‌شده');setTimeout(()=>$('reportDialog').close(),1400);}catch(err){$('reportStatus').textContent='ارسال گزارش انجام نشد: '+err.message+' — اتصال Worker و تنظیمات CORS را بررسی کن.';}finally{btn.disabled=false;}};
 $('deleteCoverBtn').onclick=()=>{if(!isAdmin)return;if(!confirm('کاور فعلی این بازی از سایت حذف شود؟'))return;coverData=null;coverDeleteRequested=true;$('coverFile').value='';$('imageHint').textContent='کاور حذف خواهد شد؛ برای این بازی تصویری نمایش داده نمی‌شود.';$('deleteCoverBtn').style.display='none';};
-function setReportsBadge(list){const b=$('reportsBtn');if(!b)return;const n=(list||[]).filter(r=>r.status!=='resolved').length;b.innerHTML='✉ گزارش کاربران'+(n?`<span class="rep-badge">${n}</span>`:'');}
+function setReportsBadge(list){const b=$('reportsBtn');if(!b)return;const n=(list||[]).filter(r=>r.status!=='resolved').length;b.innerHTML='📊 گزارشات'+(n?`<span class="rep-badge">${n}</span>`:'');}
 async function loadReports(){const data=await apiCall('/api/reports',{method:'GET'});setReportsBadge(data.reports);const list=$('reportsList');if(!data.reports?.length){list.textContent='هنوز گزارشی ثبت نشده است.';return;}list.innerHTML=data.reports.sort((a,b)=>(b.created||0)-(a.created||0)).map(r=>`<article class="card" style="margin-bottom:10px;padding:12px"><strong>${esc(r.gameName||'بازی نامشخص')}</strong><div class="meta">${esc(r.platform||'')} · ${new Date(r.created).toLocaleString('fa-IR')} · ${esc(r.status||'جدید')}</div><p>${(r.categories||[]).map(esc).join('، ')}</p>${r.description?`<p>${esc(r.description)}</p>`:''}<div class="actions"><button class="secondary" data-resolve-report="${esc(r.id)}">${r.status==='resolved'?'بازگشایی':'علامت‌گذاری به‌عنوان رسیدگی‌شده'}</button><button class="danger" data-delete-report="${esc(r.id)}">حذف گزارش</button></div></article>`).join('');list.querySelectorAll('[data-resolve-report]').forEach(b=>b.onclick=async()=>{try{await apiCall('/api/reports',{method:'PATCH',body:JSON.stringify({id:b.dataset.resolveReport,status:b.textContent==='بازگشایی'?'new':'resolved'})});await loadReports();}catch(e){alert(e.message)}});list.querySelectorAll('[data-delete-report]').forEach(b=>b.onclick=async()=>{if(!confirm('این گزارش حذف شود؟'))return;try{await apiCall('/api/reports',{method:'DELETE',body:JSON.stringify({id:b.dataset.deleteReport})});await loadReports();}catch(e){alert(e.message)}});}
-$('reportsBtn').onclick=async()=>{$('reportsDialog').showModal();$('reportsList').textContent='در حال دریافت گزارش‌ها…';try{await loadReports()}catch(e){$('reportsList').textContent='دریافت گزارش‌ها ناموفق بود: '+e.message}};$('closeReports').onclick=()=>$('reportsDialog').close();
+function showRepTab(name){const p=name==='push';$('repTabProblems').classList.toggle('active',!p);$('repTabPush').classList.toggle('active',p);$('reportsList').hidden=p;$('pushReport').hidden=!p;if(p)loadPushReport();}
+async function loadPushReport(){
+ const box=$('pushReport');box.textContent='در حال دریافت آمار اعلان‌ها…';
+ try{
+  const d=await apiCall('/api/push/stats',{method:'GET'}),t=d.totals||{},log=d.log||[],fa=n=>Number(n||0).toLocaleString('fa-IR');
+  const last=log[0];
+  box.innerHTML=`<div class="stat-grid"><div class="stat"><b>${fa(d.devices)}</b>دستگاه فعال برای اعلان</div><div class="stat"><b>${fa(t.notifications)}</b>اعلان ارسال‌شده</div><div class="stat"><b>${fa(t.sends)}</b>مجموع ارسال به دستگاه‌ها</div><div class="stat"><b>${fa((t.failed||0)+(t.removed||0))}</b>ناموفق یا غیرفعال</div></div>`
+  +(last?`<div class="note">آخرین اعلان: ${new Date(last.ts).toLocaleString('fa-IR')}</div>`:'<div class="note">هنوز اعلانی ارسال نشده است. اعلان بعد از ذخیره‌ی بازی جدید ارسال می‌شود.</div>')
+  +log.map(x=>`<div class="push-item"><span class="st">${x.status==='done'?'کامل شد':'در حال ارسال'}</span><strong>${esc(x.body||'')}</strong><div class="meta">${new Date(x.ts).toLocaleString('fa-IR')} · ${fa(x.newGames)} بازی جدید</div><div>ارسال شد به ${fa(x.sent)} از ${fa(x.processed)} دستگاه · ناموفق ${fa(x.failed)} · غیرفعال‌شده ${fa(x.removed)}</div></div>`).join('')
+  +'<div class="note" style="margin-top:10px">«ارسال شد» یعنی سرویس اعلان گوشی، اعلان را پذیرفته؛ اینکه کاربر آن را دیده یا نه قابل اندازه‌گیری نیست.</div><div class="actions" style="margin-top:8px"><button type="button" class="secondary" id="pushRefresh">به‌روزرسانی آمار</button></div>';
+  const rf=$('pushRefresh');if(rf)rf.onclick=loadPushReport;
+ }catch(e){box.textContent='دریافت آمار اعلان‌ها ناموفق بود: '+e.message;}
+}
+$('repTabProblems').onclick=()=>showRepTab('problems');$('repTabPush').onclick=()=>showRepTab('push');
+$('reportsBtn').onclick=async()=>{$('reportsDialog').showModal();showRepTab('problems');$('reportsList').textContent='در حال دریافت گزارش‌ها…';try{await loadReports()}catch(e){$('reportsList').textContent='دریافت گزارش‌ها ناموفق بود: '+e.message}};$('closeReports').onclick=()=>$('reportsDialog').close();
 $('resetFiltersBtn').onclick=()=>{$('sort').value='new';$('platformFilter').value='';$('genreFilter').value='';$('coopFilter').value='';render()};
 let __srT=null;$('search').oninput=()=>{ $('clearSearch').classList.toggle('visible',!!$('search').value);clearTimeout(__srT);__srT=setTimeout(render,180);};
 $('clearSearch').onclick=()=>{$('search').value='';$('clearSearch').classList.remove('visible');render();$('search').focus();};
@@ -755,7 +773,7 @@ if ('serviceWorker' in navigator) {
 </script>
 <script>
 (function(){
- var rb=document.getElementById('syncRetry');if(rb)rb.addEventListener('click',function(){refreshCatalog();});
+ var rb=document.getElementById('syncRetry');if(rb)rb.addEventListener('click',async function(){rb.disabled=true;var t=rb.textContent;rb.textContent='در حال بررسی…';try{await refreshCatalog();}finally{rb.disabled=false;rb.textContent=t;}});
  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&window.__pgReady&&Date.now()-__lastRefresh>20000)refreshCatalog();});
  window.addEventListener('online',function(){if(window.__pgReady)refreshCatalog();});
  if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('message',function(e){if(e.data&&e.data.type==='catalog-updated'){setTimeout(refreshCatalog,1500);setTimeout(refreshCatalog,40000);}});
